@@ -94,6 +94,15 @@
       "play": "Play video",
       "windows": "Watch the Windows video",
       "mac": "Watch the Mac video"
+    },
+    "install": {
+      "metaTitle": "Get Tether Link Utility: Tether Link Utility",
+      "metaDescription": "Install the app on this phone or tablet, then scan the code shown on the sharing phone.",
+      "title": "Install Tether Link Utility",
+      "intro": "Install the app on this phone or tablet, then scan the code shown on the sharing phone.",
+      "ios": "iPhone or iPad: App Store",
+      "android": "Android: Google Play",
+      "fallback": "We could not tell which device this is. Pick your store:"
     }
   },
   "tr": {
@@ -192,6 +201,15 @@
       "play": "Videoyu oynat",
       "windows": "Windows videosunu izle",
       "mac": "Mac videosunu izle"
+    },
+    "install": {
+      "metaTitle": "Tether Link Utility'yi indir",
+      "metaDescription": "Uygulamayı bu telefona veya tablete kur, sonra paylaşan telefondaki kodu tara.",
+      "title": "Tether Link Utility'yi kur",
+      "intro": "Uygulamayı bu telefona veya tablete kur, sonra paylaşan telefondaki kodu tara.",
+      "ios": "iPhone veya iPad: App Store",
+      "android": "Android: Google Play",
+      "fallback": "Hangi cihaz olduğunu anlayamadık. Mağazanı seç:"
     }
   },
   "hi": {
@@ -290,6 +308,15 @@
       "windows": "Windows वाला वीडियो देखें",
       "mac": "Mac वाला वीडियो देखें",
       "note": "अंग्रेज़ी में"
+    },
+    "install": {
+      "metaTitle": "Tether Link Utility पाएँ: Tether Link Utility",
+      "metaDescription": "इस फ़ोन या टैबलेट पर ऐप इंस्टॉल करें, फिर शेयर करने वाले फ़ोन पर दिखा कोड स्कैन करें।",
+      "title": "Tether Link Utility इंस्टॉल करें",
+      "intro": "इस फ़ोन या टैबलेट पर ऐप इंस्टॉल करें, फिर शेयर करने वाले फ़ोन पर दिखा कोड स्कैन करें।",
+      "ios": "iPhone या iPad: App Store",
+      "android": "Android: Google Play",
+      "fallback": "हम पहचान नहीं पाए कि यह कौन सा डिवाइस है। अपना स्टोर चुनें:"
     }
   },
   "es": {
@@ -392,6 +419,15 @@
       "windows": "Ver el video para Windows",
       "mac": "Ver el video para Mac",
       "note": "en inglés"
+    },
+    "install": {
+      "metaTitle": "Descarga Tether Link Utility: Tether Link Utility",
+      "metaDescription": "Instala la app en este teléfono o tableta y escanea el código que muestra el teléfono que comparte.",
+      "title": "Instala Tether Link Utility",
+      "intro": "Instala la app en este teléfono o tableta y escanea el código que muestra el teléfono que comparte.",
+      "ios": "iPhone o iPad: App Store",
+      "android": "Android: Google Play",
+      "fallback": "No pudimos saber qué dispositivo es. Elige tu tienda:"
     }
   },
   "pt": {
@@ -493,6 +529,15 @@
       "windows": "Assista ao vídeo para Windows",
       "mac": "Assista ao vídeo para Mac",
       "note": "em inglês"
+    },
+    "install": {
+      "metaTitle": "Baixe o Tether Link Utility: Tether Link Utility",
+      "metaDescription": "Instale o app neste celular ou tablet e escaneie o código mostrado no celular que compartilha.",
+      "title": "Instale o Tether Link Utility",
+      "intro": "Instale o app neste celular ou tablet e escaneie o código mostrado no celular que compartilha.",
+      "ios": "iPhone ou iPad: App Store",
+      "android": "Android: Google Play",
+      "fallback": "Não conseguimos identificar o dispositivo. Escolha sua loja:"
     }
   }
 }
