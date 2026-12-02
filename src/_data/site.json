@@ -5,6 +5,8 @@
   "whatsapp": "https://wa.me/905512507661?text=Hi%2C%20I%20need%20help%20with%20Tether%20Link%20Utility.",
   "publisherUrl": "https://steadylinelabs.com",
   "playUrl": "https://play.google.com/store/apps/details?id=com.alparslan.tetherlinkutility",
+  "appStoreUrl": "https://apps.apple.com/app/id6821497184",
+  "iosLive": false,
   "twitter": "steadylinelabs_",
   "languages": ["en", "es", "hi", "pt", "tr"]
 }
