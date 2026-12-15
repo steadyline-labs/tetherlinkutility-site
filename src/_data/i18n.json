@@ -20,7 +20,7 @@
       "getApp": "Get the app",
       "findUsOn": "Find us on",
       "sticky": "Share your phone's mobile data in one tap",
-      "stickyButton": "Get it on Google Play",
+      "stickyButton": "Get the app",
       "videoTitle": "Tether Link Utility demo video"
     },
     "post": {
@@ -251,7 +251,7 @@
       "getApp": "ऐप पाएं",
       "findUsOn": "हमें यहां देखें",
       "sticky": "एक टैप में अपने फ़ोन का मोबाइल डेटा शेयर करें",
-      "stickyButton": "Google Play पर पाएं",
+      "stickyButton": "ऐप पाएं",
       "videoTitle": "Tether Link Utility डेमो वीडियो"
     },
     "post": {
@@ -366,7 +366,7 @@
       "getApp": "Descargar la app",
       "findUsOn": "Encuéntranos en",
       "sticky": "Comparte los datos móviles de tu teléfono con un toque",
-      "stickyButton": "Disponible en Google Play",
+      "stickyButton": "Descargar la app",
       "videoTitle": "Video de demostración de Tether Link Utility"
     },
     "post": {
@@ -483,7 +483,7 @@
       "getApp": "Baixar o app",
       "findUsOn": "Encontre-nos no",
       "sticky": "Compartilhe os dados móveis do seu celular com um toque",
-      "stickyButton": "Disponível no Google Play",
+      "stickyButton": "Baixar o app",
       "videoTitle": "Vídeo de demonstração do Tether Link Utility"
     },
     "post": {
