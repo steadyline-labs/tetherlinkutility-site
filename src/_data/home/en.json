@@ -29,7 +29,7 @@
     "steps": [
       {
         "name": "Tap START SHARING",
-        "text": "The Wi-Fi hotspot turns on automatically and the app starts a local SOCKS5 proxy on the phone. The first time, tap Allow, then OK in the phone's Connection request window."
+        "text": "The Wi-Fi hotspot turns on automatically and the app starts a local SOCKS5 proxy on the phone. The first time, tap Allow, then OK in the phone's Connection request window. On iPhone, switch Personal Hotspot on in Settings first."
       },
       {
         "name": "Pick the other device",
@@ -61,7 +61,7 @@
   "hero": {
     "h1": "Bypass carrier hotspot limits ",
     "h1Accent": "on every device.",
-    "body": "No root. No tether fees. Tether Link Utility runs a local SOCKS5 proxy on your phone and shares it over Wi-Fi hotspot, so your laptop, tablet or another phone can use your mobile data. Everything runs on your device.",
+    "body": "No root. No tether fees. Tether Link Utility runs a local SOCKS5 proxy on your iPhone or Android phone and shares it over Wi-Fi hotspot, so your laptop, tablet or another phone can use your mobile data. Everything runs on your device.",
     "playLabel": "Get it on Google Play",
     "playEyebrow": "GET IT ON",
     "playWord": "Google Play",
@@ -91,7 +91,8 @@
           "kind": "share",
           "title": "This phone",
           "lines": [
-            "Turn on mobile data. Open the app in <span class=\"app-ui\">Share mode</span>, tap <span class=\"app-ui\">START SHARING</span> and tap the device you want to connect."
+            "Turn on mobile data. Open the app in <span class=\"app-ui\">Share mode</span>, tap <span class=\"app-ui\">START SHARING</span> and tap the device you want to connect.",
+            "<b>On iPhone:</b> first switch on <span class=\"app-ui\">Personal Hotspot</span> in Settings (iOS apps cannot do it for you), then tap <span class=\"app-ui\">START SHARING</span>. Add your hotspot Wi-Fi details once so the QR code lets other devices join."
           ]
         },
         {
@@ -101,7 +102,7 @@
           "lines": [
             "<b>Android phone:</b> no app yet? The sharing phone shows how to install it, even without internet. Then tap <span class=\"app-ui\">Use another phone's internet</span> and <span class=\"app-ui\">Scan QR code</span>.",
             "<b>Windows PC, Mac or Linux:</b> while it still has internet, download the <a href=\"/downloads/TLU-Windows-Setup.cmd\">Windows setup file</a>, the <a href=\"/downloads/tlu-mac-tunnel.zip\">Mac script</a> or the <a href=\"/downloads/tlu-linux-tunnel.sh\">Linux script</a>, then join the Wi-Fi shown on the sharing phone and type the two values.",
-            "<b>iPhone:</b> install Tether Link Utility from the App Store, or any SOCKS5 app such as Potatso, then join the Wi-Fi shown and enter the two values."
+            "<b>iPhone:</b> install Tether Link Utility from the App Store, tap <span class=\"app-ui\">Connect to another phone</span> and scan the QR code on the sharing phone. With a SOCKS5 app such as Potatso instead, join the Wi-Fi shown and enter the two values."
           ]
         }
       ],
@@ -110,7 +111,7 @@
     "steps": [
       {
         "title": "Tap START SHARING",
-        "text": "The hotspot turns on automatically and the proxy starts."
+        "text": "The hotspot turns on automatically and the proxy starts. On iPhone, switch Personal Hotspot on in Settings first."
       },
       {
         "title": "Pick the other device",
@@ -192,7 +193,7 @@
       {
         "mono": "iOS",
         "name": "iOS",
-        "text": "Install Tether Link Utility from the App Store. Any SOCKS5 app, like Potatso, also works, for that app's own traffic.",
+        "text": "Install Tether Link Utility from the App Store, tap Connect to another phone and scan the QR code. Any SOCKS5 app, like Potatso, also works, for that app's own traffic.",
         "chip": "SOCKS5"
       }
     ]
@@ -231,7 +232,7 @@
     "items": [
       {
         "q": "How does Tether Link Utility work?",
-        "a": "It runs a local SOCKS5 proxy on your phone, using Android's VpnService API, and shares it over the phone's Wi-Fi hotspot (no USB cable involved). Your other devices send their traffic to that proxy, and the phone forwards it over its mobile data connection. There's no remote server in between."
+        "a": "It runs a local SOCKS5 proxy on your phone, using Android's VpnService API, and shares it over the phone's Wi-Fi hotspot (no USB cable involved). Your other devices send their traffic to that proxy, and the phone forwards it over its mobile data connection. There's no remote server in between. On iPhone the same proxy runs through a Network Extension packet tunnel, and you switch Personal Hotspot on in Settings first, because iOS apps cannot turn it on."
       },
       {
         "q": "Do I need root access?",
@@ -252,6 +253,10 @@
       {
         "q": "Does it work with iPhone?",
         "a": "Yes. Tether Link Utility is on the App Store for iPhone. Install it, then share your iPhone's mobile data or use another phone's internet from the app. Any SOCKS5 app, like Potatso or Shadowrocket, also connects to the proxy, but only for that app's own traffic."
+      },
+      {
+        "q": "How do I share my iPhone's data with other devices?",
+        "a": "Turn on Personal Hotspot in Settings > Personal Hotspot (iPhone apps cannot switch it on), open Tether Link Utility and tap START SHARING, then pick the device that will connect. Optional: tap Add hotspot Wi-Fi details once, so the QR code carries your hotspot name and password and other devices join with a scan. The iPhone can also be the one that connects: tap Connect to another phone and scan the QR code shown on the sharing phone. Data used by connected devices still counts toward your plan, so check your carrier's tethering terms."
       },
       {
         "q": "How many devices can connect at once?",
@@ -278,7 +283,7 @@
         "a": "On another Android phone or tablet you don't need the Wi-Fi list: open Tether Link Utility there, tap <strong>Use another phone's internet</strong>, then <strong>Scan QR code</strong>, and point the camera at the code on the sharing phone. It joins the Wi-Fi by itself. On an iPhone or a computer, keep the sharing phone's screen on and close by, then refresh the Wi-Fi list, or add the network by hand with the name and password shown in the app. Still not there? That device can't see this kind of Wi-Fi. On the sharing phone, tap <strong>STOP</strong>, turn on the phone's own hotspot in its settings, then tap <strong>Add hotspot Wi-Fi details</strong> in the app, type that hotspot's name and password and start sharing again."
       }
     ],
-    "more": "All 12 questions &rarr;",
+    "more": "All 13 questions &rarr;",
     "less": "Show fewer questions"
   },
   "closing": {
