@@ -19,7 +19,8 @@ for (const lang of LANGS) {
     assert.ok(hrefs.includes(site.playUrl), "Google Play link");
     const head = html.slice(0, html.indexOf("</head>"));
     assert.ok(head.includes(`location.replace("${site.appStoreUrl}")`), "iOS redirect");
-    assert.ok(head.includes(`location.replace("${site.playUrl}")`), "Android redirect");
+    assert.ok(head.includes(site.playUrl) && head.includes("location.replace(play)"), "Android redirect");
+    assert.match(head, /utm_medium=indir&utm_campaign=" \+ src/, "source params on the Play referrer");
     assert.match(head, /iPhone\|iPad\|iPod/);
     assert.match(head, /Android/);
   });

@@ -35,10 +35,13 @@ const permalink = (data) => (data.site.iosLive ? `${data.i18n[data.lang].prefix}
 
   <script>
     (function () {
+      var src = (new URLSearchParams(location.search).get("src") || "direct").replace(/[^a-z0-9_-]/gi, "").slice(0, 30) || "direct";
+      var play = "{{ site.playUrl }}&referrer=" + encodeURIComponent("utm_source=tetherlinkutility.com&utm_medium=indir&utm_campaign=" + src + "&utm_content={{ lang }}");
       var ua = navigator.userAgent || "";
       var iPadOS = /Macintosh/.test(ua) && navigator.maxTouchPoints > 1;
       if (/iPhone|iPad|iPod/.test(ua) || iPadOS) location.replace("{{ site.appStoreUrl }}");
-      else if (/Android/.test(ua)) location.replace("{{ site.playUrl }}");
+      else if (/Android/.test(ua)) location.replace(play);
+      document.addEventListener("DOMContentLoaded", function () { document.getElementById("storeAndroid").href = play; });
     })();
   </script>
 
