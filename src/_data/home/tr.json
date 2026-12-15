@@ -48,7 +48,7 @@
     ]
   },
   "app": {
-    "description": "Operatörün hotspot sınırlarını aş. telefonunun mobil verisini yerel bir SOCKS5 proxy ile Wi-Fi üzerinden diğer cihazlarınla paylaştırır. Root yok, hesap yok, uzak sunucu yok.",
+    "description": "iPhone veya Android telefonundan operatörün hotspot sınırlarını aş. Telefonunun mobil verisini yerel bir SOCKS5 proxy ile Wi-Fi üzerinden diğer cihazlarınla paylaştırır. Root yok, hesap yok, uzak sunucu yok.",
     "featureList": [
       "Mobil veriyi dizüstü bilgisayar, tablet ve telefonlarla Wi-Fi üzerinden paylaşma",
       "Ücretsiz katman root gerektirmeden bağlantıyı 1 cihazla paylaşır",
@@ -58,18 +58,16 @@
       "Windows, macOS, Linux ve iOS istemcileri için SOCKS5 proxy desteği"
     ],
     "freeName": "Ücretsiz",
-    "proDescription": "Aylık 109,99 TL, yıllık 609,99 TL. Kesin fiyat Google Play'de gösterilir, platforma göre değişebilir."
+    "proDescription": "Aylık 109,99 TL, yıllık 609,99 TL. Kesin fiyat Google Play ve App Store'da gösterilir, platforma göre değişebilir."
   },
   "hero": {
-    "iosPill": "çok yakında",
     "h1": "Operatörün hotspot sınırlarını aş, ",
     "h1Accent": "tüm cihazlarında.",
     "body": "Root yok. Ek hotspot ücreti yok. Tether Link Utility, telefonunda yerel bir SOCKS5 proxy çalıştırır ve bunu Wi-Fi hotspot üzerinden paylaşır; böylece dizüstü bilgisayarın, tabletin veya başka bir telefon mobil verini kullanabilir. Her şey cihazında çalışır.",
     "playLabel": "Google Play'den Hemen İndir",
     "playEyebrow": "GOOGLE PLAY'DE",
     "playWord": "Hemen İndir",
-    "iosLabel": "iOS sürümü çok yakında",
-    "iosEyebrow": "ÇOK YAKINDA",
+    "iosLabel": "App Store'dan indir",
     "trustNoRoot": "Root yok",
     "trust": [
       "Kurulumu ücretsiz",
@@ -105,7 +103,7 @@
           "lines": [
             "<b>Android telefon:</b> uygulama yok mu? Paylaşan telefon, internet olmasa bile nasıl kuracağını gösterir. Sonra <span class=\"app-ui\">Başka bir telefonun internetini kullan</span>'a ve <span class=\"app-ui\">QR kodu tara</span>'ya dokun.",
             "<b>Windows bilgisayar, Mac veya Linux:</b> cihazda internet hâlâ varken <a href=\"/downloads/TLU-Windows-Setup.cmd\">Windows kurulum dosyasını</a>, <a href=\"/downloads/tlu-mac-tunnel.zip\">Mac betiğini</a> ya da <a href=\"/downloads/tlu-linux-tunnel.sh\">Linux betiğini</a> indir, sonra paylaşan telefonda gösterilen Wi-Fi'ye bağlanıp iki değeri yaz.",
-            "<b>iPhone:</b> önce Potatso'yu kur, sonra gösterilen Wi-Fi'ye bağlan ve iki değeri gir."
+            "<b>iPhone:</b> önce App Store'dan Tether Link Utility'yi (veya Potatso gibi bir SOCKS5 uygulamasını) kur, sonra gösterilen Wi-Fi'ye bağlan ve iki değeri gir."
           ]
         }
       ],
@@ -166,7 +164,7 @@
   "platforms": {
     "label": "Platformlar",
     "title": "Zaten kullandığın cihazlarla çalışır",
-    "text": "Windows bilgisayarlar, Mac'ler ve Linux: tek bir dosya <strong>sing-box</strong>'ı senin için kurup çalıştırır; bilgisayardaki tüm uygulamalar, DNS dahil, telefonun internetini kullanır. iPhone'lar ücretsiz Potatso uygulamasıyla bağlanır.",
+    "text": "Windows bilgisayarlar, Mac'ler ve Linux: tek bir dosya <strong>sing-box</strong>'ı senin için kurup çalıştırır; bilgisayardaki tüm uygulamalar, DNS dahil, telefonun internetini kullanır. iPhone'da App Store'dan Tether Link Utility uygulaması kullanılır; Potatso gibi herhangi bir SOCKS5 uygulaması da çalışır.",
     "guideLink": "Tam kurulum rehberi &rarr;",
     "items": [
       {
@@ -196,7 +194,7 @@
       {
         "mono": "iOS",
         "name": "iOS",
-        "text": "Potatso (ücretsiz) veya Shadowrocket (ücretli), yalnızca o uygulamanın kendi trafiği için.",
+        "text": "App Store'dan Tether Link Utility'yi kur. Potatso gibi herhangi bir SOCKS5 uygulaması da çalışır, yalnızca o uygulamanın kendi trafiği için.",
         "chip": "SOCKS5"
       }
     ]
@@ -226,7 +224,7 @@
         ]
       }
     ],
-    "note": "Yıllık plan 609,99 TL. Kesin fiyat Google Play'de gösterilir."
+    "note": "Yıllık plan 609,99 TL. Kesin fiyat Google Play ve App Store'da gösterilir."
   },
   "faq": {
     "title": "Sıkça sorulan sorular",
@@ -254,11 +252,11 @@
       },
       {
         "q": "iPhone ile çalışıyor mu?",
-        "a": "iOS'ta yerleşik bir SOCKS5 ayarı yok, ancak Potatso veya Shadowrocket gibi uygulamalar aynı şekilde proxy'ye bağlanabilir, sadece o uygulamanın kendi trafiği için, tüm cihaz için değil. iOS'ta doğrulanmış, tam cihaz kapsayan bir seçenek şu an mevcut değil. Yerel bir iOS uygulaması geliştiriliyor, çok yakında yayında."
+        "a": "Evet. Tether Link Utility iPhone için App Store'da. Kur, sonra iPhone'unun mobil verisini paylaş ya da uygulamadan başka bir telefonun internetini kullan. Potatso veya Shadowrocket gibi SOCKS5 uygulamaları da proxy'ye bağlanabilir, ancak yalnızca o uygulamanın kendi trafiği için."
       },
       {
         "q": "Aynı anda kaç cihaz bağlanabilir?",
-        "a": "Ücretsiz katman aynı anda 1 cihaz bağlar; Pro bunu 5 cihaza çıkarır. Pro aylık 109,99 TL veya yıllık 609,99 TL'dir. Kesin fiyat Google Play'de gösterilir."
+        "a": "Ücretsiz katman aynı anda 1 cihaz bağlar; Pro bunu 5 cihaza çıkarır. Pro aylık 109,99 TL veya yıllık 609,99 TL'dir. Kesin fiyat Google Play ve App Store'da gösterilir."
       },
       {
         "q": "5G ve 4G/LTE ile çalışıyor mu?",
@@ -285,7 +283,7 @@
     "less": "Daha az soru göster"
   },
   "closing": {
-    "title": "Google Play'den ücretsiz indir"
+    "title": "iPhone ve Android'de ücretsiz kur"
   },
   "ogImageAlt": "Tether Link Utility: Operatörün hotspot sınırlarını aş ve telefonunun mobil verisini paylaş"
 }

@@ -47,7 +47,7 @@
     ]
   },
   "app": {
-    "description": "Contorne os limites de roteamento da sua operadora. Compartilha os dados móveis do seu celular com seus outros dispositivos por Wi-Fi por meio de um proxy SOCKS5 local. Sem root, sem conta, sem servidor remoto.",
+    "description": "Contorne os limites de roteamento da sua operadora no iPhone ou no Android. Compartilha os dados móveis do seu celular com seus outros dispositivos por Wi-Fi por meio de um proxy SOCKS5 local. Sem root, sem conta, sem servidor remoto.",
     "featureList": [
       "Compartilhe dados móveis com computadores, tablets e celulares por Wi-Fi",
       "O plano gratuito compartilha sua conexão com 1 dispositivo por vez, sem precisar de root",
@@ -57,18 +57,16 @@
       "Suporte a proxy SOCKS5 para clientes Windows, macOS e iOS"
     ],
     "freeName": "Grátis",
-    "proDescription": "A partir de $3.99 por mês. O preço exato, na moeda local e com o plano anual, aparece no Google Play e varia conforme o país e a plataforma."
+    "proDescription": "A partir de $3.99 por mês. O preço exato, na moeda local e com o plano anual, aparece no Google Play e na App Store e varia conforme o país e a plataforma."
   },
   "hero": {
-    "iosPill": "em breve",
     "h1": "Contorne o limite da sua operadora em ",
     "h1Accent": "todos os dispositivos.",
     "body": "Sem root. Sem taxa de roteamento. O Tether Link Utility roda um proxy SOCKS5 local no seu celular e o compartilha pelo ponto de acesso Wi-Fi, para que seu computador, seu tablet ou outro celular possam usar seus dados móveis. Tudo funciona no seu dispositivo.",
     "playLabel": "Disponível no Google Play",
     "playEyebrow": "DISPONÍVEL NO",
     "playWord": "Google Play",
-    "iosLabel": "A versão para iOS chega em breve",
-    "iosEyebrow": "EM BREVE",
+    "iosLabel": "Baixar na App Store",
     "trustNoRoot": "Sem root",
     "trust": [
       "Instalação gratuita",
@@ -104,7 +102,7 @@
           "lines": [
             "<b>Celular Android:</b> ainda sem o app? O celular que compartilha mostra como instalar, mesmo sem internet. Depois toque em <span class=\"app-ui\">Use another phone's internet</span> e em <span class=\"app-ui\">Scan QR code</span>.",
             "<b>PC com Windows, Mac ou Linux:</b> enquanto ainda tiver internet, baixe o <a href=\"/downloads/TLU-Windows-Setup.cmd\">arquivo de instalação para Windows</a>, o <a href=\"/downloads/tlu-mac-tunnel.zip\">script para Mac</a> ou o <a href=\"/downloads/tlu-linux-tunnel.sh\">script para Linux</a>, depois entre no Wi-Fi mostrado no celular que compartilha e digite os dois valores.",
-            "<b>iPhone:</b> primeiro instale o Potatso, depois entre no Wi-Fi mostrado e digite os dois valores."
+            "<b>iPhone:</b> primeiro instale o Tether Link Utility pela App Store (ou um app SOCKS5 como o Potatso), depois entre no Wi-Fi mostrado e digite os dois valores."
           ]
         }
       ],
@@ -165,7 +163,7 @@
   "platforms": {
     "label": "Plataformas",
     "title": "Funciona com o que você já tem",
-    "text": "PCs com Windows, Macs e Linux: um único arquivo instala e roda o <strong>sing-box</strong> para você, então todos os apps do computador usam a internet do celular, DNS incluído. iPhones se conectam pelo app gratuito Potatso.",
+    "text": "PCs com Windows, Macs e Linux: um único arquivo instala e roda o <strong>sing-box</strong> para você, então todos os apps do computador usam a internet do celular, DNS incluído. No iPhone use o app Tether Link Utility da App Store; qualquer app SOCKS5, como o Potatso, também funciona.",
     "guideLink": "Guia completo de configuração &rarr;",
     "items": [
       {
@@ -195,7 +193,7 @@
       {
         "mono": "iOS",
         "name": "iOS",
-        "text": "Potatso (gratuito) ou Shadowrocket (pago), apenas para o tráfego do próprio app.",
+        "text": "Instale o Tether Link Utility pela App Store. Qualquer app SOCKS5, como o Potatso, também funciona, apenas para o tráfego do próprio app.",
         "chip": "SOCKS5"
       }
     ]
@@ -226,7 +224,7 @@
         ]
       }
     ],
-    "note": "O preço exato, na moeda local e com o plano anual, aparece no Google Play."
+    "note": "O preço exato, na moeda local e com o plano anual, aparece no Google Play e na App Store."
   },
   "faq": {
     "title": "Perguntas frequentes",
@@ -254,11 +252,11 @@
       },
       {
         "q": "Funciona com iPhone?",
-        "a": "O iOS não tem uma configuração SOCKS5 nativa, mas apps como o Potatso ou o Shadowrocket podem se conectar ao proxy da mesma forma, apenas para o tráfego do próprio app, não do aparelho inteiro. No momento, não há uma opção verificada para o aparelho inteiro no iOS. Um app nativo para iOS está em desenvolvimento e chega em breve."
+        "a": "Sim. O Tether Link Utility está na App Store para iPhone. Instale e compartilhe os dados móveis do seu iPhone ou use a internet de outro celular pelo app. Qualquer app SOCKS5, como o Potatso ou o Shadowrocket, também se conecta ao proxy, mas apenas para o tráfego do próprio app."
       },
       {
         "q": "Quantos dispositivos podem se conectar ao mesmo tempo?",
-        "a": "O plano gratuito conecta 1 dispositivo por vez; o Pro aumenta para 5. O Pro custa a partir de $3.99 por mês. O preço exato, na moeda local e com o plano anual, aparece no Google Play."
+        "a": "O plano gratuito conecta 1 dispositivo por vez; o Pro aumenta para 5. O Pro custa a partir de $3.99 por mês. O preço exato, na moeda local e com o plano anual, aparece no Google Play e na App Store."
       },
       {
         "q": "Funciona com 5G e 4G/LTE?",
@@ -285,7 +283,7 @@
     "less": "Mostrar menos perguntas"
   },
   "closing": {
-    "title": "Instale grátis pelo Google Play"
+    "title": "Instale grátis no iPhone e no Android"
   },
   "ogImageAlt": "Tether Link Utility: contorne os limites de roteamento da sua operadora e compartilhe a internet do celular"
 }
