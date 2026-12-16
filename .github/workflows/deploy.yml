@@ -2,9 +2,9 @@
 #
 # Runs on pushes to main, daily, or by hand. A manual run on another branch
 # (gh workflow run deploy.yml --ref <branch>) only tests and builds; it never deploys.
-# Visual baselines live on the `visual-baselines` branch: copied into tests/visual/ before the tests,
-# changed ones (new page text, or `-f update_snapshots=true` to re-render all) pushed back after a
-# green run on main. sitemap.xml lastmod comes from git history at build time (tools/git-lastmod.mjs).
+# Visual baselines live in the GitHub Actions cache (no extra branch, the repo keeps only main):
+# restored into tests/visual/ before the tests, changed ones (new page text, first render, or
+# `-f update_snapshots=true` to re-render all) saved as a new cache entry after a green run on main. sitemap.xml lastmod comes from git history at build time (tools/git-lastmod.mjs).
 name: Deploy site
 
 on:
@@ -31,9 +31,6 @@ concurrency:
 
 jobs:
   build:
-    # contents: write only to push changed visual baselines to the visual-baselines branch.
-    permissions:
-      contents: write
     # Pinned, not ubuntu-latest: the visual baselines depend on the runner's fonts and Chrome build.
     runs-on: ubuntu-24.04
     # A normal run takes about a minute; a hung browser test must not hold the pages queue for 6 hours.
@@ -43,11 +40,19 @@ jobs:
         with:
           # Full history: sitemap lastmod is taken from git commit dates.
           fetch-depth: 0
+      # Newest saved baselines (prefix match). A cache miss (first run, or evicted after 7 unused
+      # days, which the daily run prevents) renders fresh baselines; that never fails the test.
       - name: Restore visual baselines
-        run: |
-          git fetch --no-tags origin +visual-baselines:refs/remotes/origin/visual-baselines
-          git checkout origin/visual-baselines -- tests/visual
-          git reset -q -- tests/visual
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            tests/visual/*.png
+            tests/visual/hashes.json
+          key: visual-baselines-${{ github.run_id }}
+          restore-keys: visual-baselines-
+      - name: Fingerprint restored baselines
+        id: baselines_before
+        run: echo "sha=$(cat tests/visual/*.png tests/visual/hashes.json 2>/dev/null | sha256sum | cut -c1-64)" >> "$GITHUB_OUTPUT"
       - uses: actions/setup-node@v5
         with:
           node-version-file: .nvmrc
@@ -60,20 +65,21 @@ jobs:
         env:
           UPDATE_SNAPSHOTS: ${{ inputs.update_snapshots && '1' || '' }}
       # Baselines that changed in this run (new page text, first render, or update_snapshots) are
-      # kept on the visual-baselines branch. Runs are serialized (concurrency: pages), so no push race.
-      - name: Save visual baselines
+      # saved as a new cache entry; the next run restores the newest one. Runs are serialized
+      # (concurrency: pages), so no two runs race for it.
+      - name: Fingerprint baselines after the tests
+        id: baselines_after
         if: github.ref == 'refs/heads/main'
+        run: echo "sha=$(cat tests/visual/*.png tests/visual/hashes.json 2>/dev/null | sha256sum | cut -c1-64)" >> "$GITHUB_OUTPUT"
+      - name: Save visual baselines
+        if: github.ref == 'refs/heads/main' && steps.baselines_after.outputs.sha != steps.baselines_before.outputs.sha
         continue-on-error: true
-        run: |
-          dst="$RUNNER_TEMP/visual-baselines"
-          git worktree add --detach "$dst" origin/visual-baselines
-          cp tests/visual/*.png tests/visual/hashes.json "$dst/tests/visual/"
-          cd "$dst"
-          git add tests/visual
-          if git diff --cached --quiet; then echo "visual baselines unchanged"; exit 0; fi
-          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
-            commit -q -m "Visual baselines for ${GITHUB_SHA::7}"
-          git push origin HEAD:refs/heads/visual-baselines
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            tests/visual/*.png
+            tests/visual/hashes.json
+          key: visual-baselines-${{ github.run_id }}-${{ github.run_attempt }}
       # New baselines, previous renders of changed pages, or the actual and diff images of a failed comparison.
       - uses: actions/upload-artifact@v7
         if: always()

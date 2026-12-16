@@ -2,8 +2,8 @@
 // viewport, compared with baselines in tests/visual/ (pngjs + pixelmatch, small tolerance).
 //
 // Baselines are rendered on the CI runner (Linux; fonts differ on macOS), so this test runs only on
-// Linux unless VISUAL=1 is set. They live on the `visual-baselines` branch, not on main: the deploy
-// workflow copies them into tests/visual/ before the tests and pushes changed ones back after.
+// Linux unless VISUAL=1 is set. They live in the GitHub Actions cache, not in git: the deploy
+// workflow restores them into tests/visual/ before the tests and saves changed ones after.
 //
 // What fails and what does not:
 //   - The page's text or markup changed (hash of the built <body> without <style>/<script>, kept in
