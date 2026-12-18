@@ -32,12 +32,12 @@
         "text": "Wi-Fi हॉटस्पॉट अपने आप ऑन हो जाता है और ऐप फ़ोन पर एक लोकल SOCKS5 प्रॉक्सी शुरू करता है। पहली बार Allow पर टैप करें, फिर फ़ोन की कनेक्शन अनुरोध (Connection request) विंडो में ठीक है (OK) पर। iPhone पर पहले Settings में Personal Hotspot ऑन करें।"
       },
       {
-        "name": "दूसरा डिवाइस चुनें",
-        "text": "वह डिवाइस चुनें जो फ़ोन का इंटरनेट इस्तेमाल करेगा: Android, Windows, iPhone, Mac, Linux या Other (TV, गेम कंसोल)। Windows PC या Mac के लिए ऐप सबसे पहले डाउनलोड करने वाली एक फ़ाइल दिखाता है: यह आपके लिए sing-box इंस्टॉल करके चलाती है, ताकि सभी ऐप्स काम करें। फ़ोन के लिए ऐप पूछता है कि उस पर ऐप पहले से है या नहीं, और इंटरनेट न हो तब भी इंस्टॉल करने का तरीका दिखाता है।"
+        "name": "Show QR code पर टैप करें",
+        "text": "शेयर करने वाला फ़ोन एक QR कोड दिखाता है। न Wi-Fi लिस्ट में खोजना, न पासवर्ड टाइप करना। दूसरे फ़ोन में अभी ऐप नहीं है? No app on the other phone? Send it पर टैप करें।"
       },
       {
-        "name": "अपना डिवाइस कनेक्ट करें",
-        "text": "Android: दूसरे फ़ोन पर Use another phone's internet पर टैप करें, फिर Scan QR code पर। Windows PC या Mac: दिखाए गए Wi-Fi से जुड़ें (यह \"No internet\" दिखा सकता है; यह सामान्य है), सेटअप फ़ाइल (Windows) या स्क्रिप्ट (Mac) खोलें और दो वैल्यू टाइप करें। iPhone या Linux: दो वैल्यू Potatso या Firefox में डालें। डिवाइस जुड़ने तक ऐप की स्क्रीन अपने आप इंतज़ार करती है।"
+        "name": "दूसरे फ़ोन से स्कैन करें",
+        "text": "दूसरे फ़ोन पर Tether Link Utility खोलें, Use another phone's internet पर टैप करें, फिर Scan QR code पर। लैपटॉप या TV: शेयर करने वाले फ़ोन पर Laptop / manual setup खोलें, दिखाए गए Wi-Fi से जुड़ें (यह \"No internet\" दिखा सकता है; यह सामान्य है), फिर सेटअप फ़ाइल (Windows) या स्क्रिप्ट (Mac) इस्तेमाल करें, या होस्ट और पोर्ट टाइप करें (Linux, Potatso वाला iPhone, TV, गेम कंसोल)। डिवाइस जुड़ने तक ऐप की स्क्रीन अपने आप इंतज़ार करती है।"
       },
       {
         "name": "ब्राउज़ करना शुरू करें",
@@ -76,7 +76,7 @@
       "host": "आपका फ़ोन",
       "devices": "आपके दूसरे डिवाइस"
     },
-    "screenshot": "/app-screenshot.png",
+    "screenshot": "/app-screenshot-hi.png",
     "screenshotAlt": "फ़ोन पर चल रहा Tether Link Utility: लाइव डाउनलोड और अपलोड स्पीड, सेशन आंकड़े, 1 डिवाइस कनेक्टेड और SOCKS5 होस्ट व पोर्ट"
   },
   "how": {
@@ -91,7 +91,7 @@
           "kind": "share",
           "title": "यह फ़ोन",
           "lines": [
-            "मोबाइल डेटा ऑन करें। ऐप को <span class=\"app-ui\">Share mode</span> में खोलें, <span class=\"app-ui\">START SHARING</span> पर टैप करें और जिस डिवाइस को जोड़ना है उस पर टैप करें।",
+            "मोबाइल डेटा ऑन करें। ऐप को <span class=\"app-ui\">Share mode</span> में खोलें, <span class=\"app-ui\">START SHARING</span> पर टैप करें, फिर <span class=\"app-ui\">Show QR code</span> पर।",
             "<b>iPhone पर:</b> पहले Settings में <span class=\"app-ui\">Personal Hotspot</span> ऑन करें (iOS ऐप यह आपके लिए नहीं कर सकते), फिर <span class=\"app-ui\">START SHARING</span> पर टैप करें। हॉटस्पॉट की Wi-Fi जानकारी एक बार जोड़ दें, ताकि QR कोड से दूसरे डिवाइस जुड़ सकें।"
           ]
         },
@@ -101,7 +101,7 @@
           "title": "आपके बाकी डिवाइस",
           "lines": [
             "<b>Android फ़ोन:</b> उसमें अभी ऐप नहीं है? शेयर करने वाला फ़ोन इंस्टॉल करने का तरीका दिखाता है, इंटरनेट न हो तब भी। फिर <span class=\"app-ui\">Use another phone's internet</span> और <span class=\"app-ui\">Scan QR code</span> पर टैप करें।",
-            "<b>Windows PC, Mac या Linux:</b> जब तक उस पर इंटरनेट है, <a href=\"/downloads/TLU-Windows-Setup.cmd\">Windows सेटअप फ़ाइल</a>, <a href=\"/downloads/tlu-mac-tunnel.zip\">Mac स्क्रिप्ट</a> या <a href=\"/downloads/tlu-linux-tunnel.sh\">Linux स्क्रिप्ट</a> डाउनलोड कर लें, फिर शेयर करने वाले फ़ोन पर दिखे Wi-Fi से जुड़ें और दो वैल्यू टाइप करें।",
+            "<b>Windows PC, Mac या Linux:</b> जब तक उस पर इंटरनेट है, <a href=\"/downloads/TLU-Windows-Setup.cmd\">Windows सेटअप फ़ाइल</a>, <a href=\"/downloads/tlu-mac-tunnel.zip\">Mac स्क्रिप्ट</a> या <a href=\"/downloads/tlu-linux-tunnel.sh\">Linux स्क्रिप्ट</a> डाउनलोड कर लें, फिर शेयर करने वाले फ़ोन पर <span class=\"app-ui\">Laptop / manual setup</span> में दिखे Wi-Fi से जुड़ें और दो वैल्यू टाइप करें।",
             "<b>iPhone:</b> App Store से Tether Link Utility इंस्टॉल करें, <span class=\"app-ui\">Connect to another phone</span> पर टैप करें और शेयर कर रहे फ़ोन का QR कोड स्कैन करें। इसकी जगह Potatso जैसे SOCKS5 ऐप से जुड़ना हो तो दिखे Wi-Fi से जुड़ें और दो वैल्यू डालें।"
           ]
         }
@@ -114,12 +114,12 @@
         "text": "हॉटस्पॉट अपने आप ऑन हो जाता है और प्रॉक्सी शुरू हो जाती है। iPhone पर पहले Settings में Personal Hotspot ऑन करें।"
       },
       {
-        "title": "दूसरा डिवाइस चुनें",
-        "text": "Wi-Fi से पहले ऐप पूछता है कि उसमें ऐप है या नहीं।"
+        "title": "Show QR code पर टैप करें",
+        "text": "शेयर करने वाले फ़ोन पर एक कोड। न Wi-Fi लिस्ट, न पासवर्ड।"
       },
       {
-        "title": "अपना डिवाइस कनेक्ट करें",
-        "text": "Android QR कोड स्कैन करता है। कंप्यूटर और iPhone Wi-Fi से जुड़कर दो वैल्यू डालते हैं।"
+        "title": "दूसरे फ़ोन से स्कैन करें",
+        "text": "दूसरा फ़ोन स्कैन करके जुड़ जाता है। लैपटॉप या TV Laptop / manual setup से जुड़ते हैं: Wi-Fi से जुड़कर होस्ट और पोर्ट डालते हैं।"
       },
       {
         "title": "ब्राउज़ करना शुरू करें",
@@ -255,7 +255,7 @@
       },
       {
         "q": "अपने iPhone का डेटा दूसरे डिवाइस के साथ कैसे शेयर करूं?",
-        "a": "Settings > Personal Hotspot में Personal Hotspot ऑन करें (iPhone ऐप इसे ऑन नहीं कर सकते), Tether Link Utility खोलें, START SHARING पर टैप करें और जो डिवाइस जुड़ेगा उसे चुनें। वैकल्पिक: एक बार Add hotspot Wi-Fi details पर टैप करें, ताकि QR कोड में आपके हॉटस्पॉट का नाम और पासवर्ड रहे और दूसरे डिवाइस स्कैन करके जुड़ जाएं। iPhone जुड़ने वाला डिवाइस भी हो सकता है: Connect to another phone पर टैप करें और शेयर कर रहे फ़ोन का QR कोड स्कैन करें। जुड़े डिवाइस का डेटा फिर भी आपके प्लान से कटता है, इसलिए अपने कैरियर के टेदरिंग नियम देख लें।"
+        "a": "Settings > Personal Hotspot में Personal Hotspot ऑन करें (iPhone ऐप इसे ऑन नहीं कर सकते), Tether Link Utility खोलें, START SHARING पर टैप करें, फिर Show QR code पर। वैकल्पिक: एक बार Add hotspot Wi-Fi details पर टैप करें, ताकि QR कोड में आपके हॉटस्पॉट का नाम और पासवर्ड रहे और दूसरे डिवाइस स्कैन करके जुड़ जाएं। iPhone जुड़ने वाला डिवाइस भी हो सकता है: Connect to another phone पर टैप करें और शेयर कर रहे फ़ोन का QR कोड स्कैन करें। जुड़े डिवाइस का डेटा फिर भी आपके प्लान से कटता है, इसलिए अपने कैरियर के टेदरिंग नियम देख लें।"
       },
       {
         "q": "एक साथ कितने डिवाइस कनेक्ट हो सकते हैं?",

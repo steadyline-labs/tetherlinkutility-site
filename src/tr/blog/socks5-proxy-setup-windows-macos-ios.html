@@ -22,7 +22,7 @@ extraJsonLd: |2
         {
           "@type": "HowToStep",
           "name": "Önce kur, sonra telefonun Wi-Fi'ına bağlan",
-          "text": "Cihazında normal internet hâlâ varken gerekeni indir: Windows bilgisayarda kurulum dosyası, Mac'te betiğimiz, iPhone'da Potatso. Sonra paylaşan telefonda Tether Link Utility'yi aç, PAYLAŞIMI BAŞLAT'a dokun, bağlanacak cihaza dokun ve cihazda uygulamanın olup olmadığını cevapla. Ancak bundan sonra Ad altında gösterilen Wi-Fi'ye, Şifre altındaki şifreyle bağlan ve iki değeri (SOCKS sunucusu ve Port) gir. Bu Wi-Fi 'İnternet yok' diyebilir; bu normal. Uygulamanın ekranı, cihaz bağlanana kadar kendiliğinden bekler."
+          "text": "Cihazında normal internet hâlâ varken gerekeni indir: Windows bilgisayarda kurulum dosyası, Mac'te betiğimiz, iPhone'da Potatso. Sonra paylaşan telefonda Tether Link Utility'yi aç, PAYLAŞIMI BAŞLAT'a, sonra QR kodu göster'e dokun. Telefon kodu tarar; bilgisayar veya TV için aynı ekranda Bilgisayar / elle kurulum'u aç. Sonra gösterilen Wi-Fi'ye, Şifre altındaki şifreyle bağlan ve iki değeri (SOCKS sunucusu ve Port) gir. Bu Wi-Fi 'İnternet yok' diyebilir; bu normal. Uygulamanın ekranı, cihaz bağlanana kadar kendiliğinden bekler."
         },
         {
           "@type": "HowToStep",
@@ -84,9 +84,9 @@ extraJsonLd: |2
         <p>Cihazın interneti yok mu? Birkaç dakikalığına başka bir Wi-Fi'ye bağla (ev, iş, kafe) ve oradan indir. Windows bilgisayar kurulum dosyasını telefondan da alabilir: dosyayı telefona indir ve Bluetooth ya da USB kabloyla bilgisayara gönder.</p>
       <!--help::install--></li>
       <li>Paylaşan telefonda Tether Link Utility'yi aç ve <strong>PAYLAŞIMI BAŞLAT</strong>'a dokun. İlk seferde uygulama <strong>Bir izin gerekiyor</strong> der: <strong>İzin ver</strong>'e, sonra telefonun <strong>Bağlantı isteği</strong> penceresinde <strong>Tamam</strong>'a dokun.<!--help::start-sharing--></li>
-      <li>Uygulama <strong>Bu telefonun internetini hangi cihaz kullanacak?</strong> diye sorar. Cihazına dokun: <strong>Android telefon veya tablet</strong>, <strong>Windows bilgisayar</strong>, <strong>iPhone veya iPad</strong>, <strong>Mac</strong>, <strong>Linux</strong> ya da <strong>Diğer (TV, oyun konsolu…)</strong>.<!--help::start-sharing--></li>
-      <li>Windows bilgisayar ya da Mac için uygulama önce indireceğin dosyayı gösterir. Telefon ve diğer cihazlar için cihazda gerekenin olup olmadığını sorar, örneğin <strong>Diğer telefonda Tether Link Utility var mı?</strong> <strong>Evet, yüklü</strong>, <strong>Hayır, ama interneti var</strong> ya da <strong>Hayır, interneti de yok</strong>'a dokun; uygulama nasıl kuracağını gösterir. Telefonun Wi-Fi'ına henüz bağlanma.<!--help::install--></li>
-      <li><strong>Sonra</strong> cihazda, uygulamanın <strong>Ad</strong> altında gösterdiği Wi-Fi'ye, <strong>Şifre</strong> altındaki şifreyle bağlan. "İnternet yok" derse bu normal.<!--help::join-wifi--></li>
+      <li><strong>QR kodu göster</strong>'e dokun. Telefon için diğer telefon bu kodu tarar. Bilgisayar, TV ya da oyun konsolu için aynı ekranda <strong>Bilgisayar / elle kurulum</strong>'u açıp Wi-Fi adını, şifreyi, host ve portu gör.<!--help::start-sharing--></li>
+      <li>Windows bilgisayar ya da Mac için QR sayfasındaki <strong>Bilgisayar veya TV?</strong> listesi indireceğin dosyayı gösterir. Telefonda uygulama yoksa <strong>Diğer telefonda uygulama yok mu? Gönder</strong>'e dokun; uygulama nasıl kuracağını gösterir. Telefonun Wi-Fi'ına henüz bağlanma.<!--help::install--></li>
+      <li><strong>Sonra</strong> cihazda, uygulamanın <strong>Wi-Fi</strong> altında gösterdiği Wi-Fi'ye, <strong>Şifre</strong> altındaki şifreyle bağlan. "İnternet yok" derse bu normal.<!--help::join-wifi--></li>
       <li>Uygulamanın gösterdiği iki değeri (<strong>SOCKS sunucusu</strong> veya <strong>Sunucu</strong>, ve <strong>Port</strong>) aşağıda cihazın için anlatıldığı gibi gir. Uygulamanın ekranı kendiliğinden bekler ve cihaz bağlanınca ilerler.<!--help::start-sharing--></li>
     </ol>
     <p><strong>Port hakkında:</strong> Uygulama portu kaydeder, yani her cihazda bir kere girmen yeterli. Port sadece telefondaki başka bir uygulama onu kullanmaya başlarsa değişir, bu durumda uygulama seni uyarır. Kendi portunu seçmek için Port satırındaki <strong>Düzenle</strong>'ye dokunup 1024 ile 65535 arasında bir sayı gir (1024 ile 32767 arası çakışmaya daha az açıktır). Seçtiğin port boştaysa, başka bir uygulama kullanmaya başlayana kadar sana ayrılır.</p>
@@ -299,11 +299,11 @@ extraJsonLd: |2
     </ul>
 
     <h2>Android'den Android'e daha kolay</h2>
-    <p>İki cihaz da Android ise paylaşan telefonda <strong>Android telefon veya tablet</strong>'e dokun. Uygulama <strong>Diğer telefonda Tether Link Utility var mı?</strong> diye sorar:</p>
+    <p>İki cihaz da Android ise paylaşan telefonda <strong>QR kodu göster</strong>'e dokun. Diğer telefonda uygulama var mı?</p>
     <ul>
-      <li><strong>Evet, yüklü:</strong> QR kod hemen çıkar.</li>
-      <li><strong>Hayır, ama interneti var:</strong> diğer telefonda kamerayı aç ve gösterilen koda tut. Çıkan bağlantıya, sonra <strong>Yükle</strong>'ye dokun.</li>
-      <li><strong>Hayır, interneti de yok:</strong> paylaşan telefon uygulamayı gönderebilir. İki telefonda da Play Store'u aç, sağ üstteki profil resmine, sonra <strong>Uygulamaları ve cihazı yönet</strong>'e ve <strong>Paylaş</strong>'a dokun. Paylaşan telefonda <strong>Gönder</strong>'e, diğer telefonda <strong>Al</strong>'a dokun; Tether Link Utility'yi işaretle, gönder okuna dokun, sonra diğer telefonda <strong>Yükle</strong>'ye dokun.</li>
+      <li><strong>Yüklü:</strong> ekrandaki kodu tara.</li>
+      <li><strong>Yüklü değil, ama interneti var:</strong> <strong>Diğer telefonda uygulama yok mu? Gönder</strong>'e dokun, sonra diğer telefonda kamerayı aç ve uygulamayı kurmak için gösterilen koda tut. Çıkan bağlantıya, sonra <strong>Yükle</strong>'ye dokun.</li>
+      <li><strong>Yüklü değil, interneti de yok:</strong> paylaşan telefon uygulamayı gönderebilir. İki telefonda da Play Store'u aç, sağ üstteki profil resmine, sonra <strong>Uygulamaları ve cihazı yönet</strong>'e ve <strong>Paylaş</strong>'a dokun. Paylaşan telefonda <strong>Gönder</strong>'e, diğer telefonda <strong>Al</strong>'a dokun; Tether Link Utility'yi işaretle, gönder okuna dokun, sonra diğer telefonda <strong>Yükle</strong>'ye dokun.</li>
     </ul>
     <p>Sonra diğer telefonda Tether Link Utility'yi aç, <strong>Başka bir telefonun internetini kullan</strong>'a, ardından <strong>QR kodu tara</strong>'ya dokun ve kamerayı koda tut. Sorarsa <strong>Bağlan</strong>'a dokun. Adım adım: <a href="/tr/blog/share-mobile-data-android-to-android-qr.html">QR Kod ile Android'den Android'e Mobil Veri Paylaşımı</a>.</p>
 

@@ -22,7 +22,7 @@ extraJsonLd: |2
         {
           "@type": "HowToStep",
           "name": "Instale primeiro, depois entre no Wi-Fi do celular",
-          "text": "Enquanto o dispositivo ainda tem a internet normal, baixe o que ele precisa: o arquivo de instalação num PC com Windows, nosso script no Mac, o Potatso no iPhone. Depois abra o Tether Link Utility no celular que compartilha, toque em START SHARING, toque no dispositivo que você quer conectar e responda se ele já tem o app. Só então entre no Wi-Fi mostrado em Name com a senha mostrada em Password e digite os dois valores (SOCKS Host e Port). Esse Wi-Fi pode mostrar 'Sem internet'; é normal. A tela do app espera sozinha até o dispositivo conectar."
+          "text": "Enquanto o dispositivo ainda tem a internet normal, baixe o que ele precisa: o arquivo de instalação num PC com Windows, nosso script no Mac, o Potatso no iPhone. Depois abra o Tether Link Utility no celular que compartilha, toque em START SHARING e depois em Show QR code. Um celular escaneia o código; para um computador ou TV, abra Laptop / manual setup na mesma tela. Depois entre no Wi-Fi mostrado com a senha mostrada em Password e digite os dois valores (SOCKS Host e Port). Esse Wi-Fi pode mostrar 'Sem internet'; é normal. A tela do app espera sozinha até o dispositivo conectar."
         },
         {
           "@type": "HowToStep",
@@ -83,9 +83,9 @@ extraJsonLd: |2
         <p>O dispositivo está sem internet? Conecte-o a qualquer outro Wi-Fi por alguns minutos (casa, trabalho, café) e baixe por lá. Um PC com Windows também pode receber o arquivo de instalação pelo celular: baixe no celular e envie para o PC por Bluetooth ou cabo USB.</p>
       <!--help::install--></li>
       <li>No celular que compartilha, abra o Tether Link Utility e toque em <strong>START SHARING</strong>. Na primeira vez, o app mostra <strong>One permission is needed</strong>: toque em <strong>Allow</strong> e depois em <strong>OK</strong> na janela <strong>Solicitação de conexão</strong> do celular.<!--help::start-sharing--></li>
-      <li>O app pergunta qual dispositivo vai usar a internet do celular (<strong>Which device will use this phone's internet?</strong>). Toque no seu: <strong>Android phone or tablet</strong>, <strong>Windows computer</strong>, <strong>iPhone or iPad</strong>, <strong>Mac</strong>, <strong>Linux</strong> ou <strong>Other (TV, game console…)</strong>.<!--help::start-sharing--></li>
-      <li>Para um PC com Windows ou um Mac, o app mostra primeiro o arquivo a baixar. Para um celular ou outros dispositivos, ele pergunta se o dispositivo já tem o que precisa, por exemplo <strong>Is Tether Link Utility on the other phone?</strong> Toque em <strong>Yes, it's installed</strong>, <strong>No, but it has internet</strong> ou <strong>No, and it has no internet</strong>, e o app mostra como instalar. Não entre no Wi-Fi do celular ainda.<!--help::install--></li>
-      <li><strong>Depois</strong>, no seu dispositivo, entre no Wi-Fi que o app mostra em <strong>Name</strong>, com a senha mostrada em <strong>Password</strong>. Se aparecer "Sem internet", é normal.<!--help::join-wifi--></li>
+      <li>Toque em <strong>Show QR code</strong>. Para um celular, o outro celular escaneia este código. Para um computador, TV ou videogame, abra <strong>Laptop / manual setup</strong> na mesma tela para ver o nome do Wi-Fi, a senha, o host e a porta.<!--help::start-sharing--></li>
+      <li>Para um PC com Windows ou um Mac, a lista <strong>Laptop or TV?</strong> na folha do QR Code mostra o arquivo a baixar. Para um celular sem o app, toque em <strong>No app on the other phone? Send it</strong> e o app mostra como instalar. Não entre no Wi-Fi do celular ainda.<!--help::install--></li>
+      <li><strong>Depois</strong>, no seu dispositivo, entre no Wi-Fi que o app mostra em <strong>Wi-Fi</strong>, com a senha mostrada em <strong>Password</strong>. Se aparecer "Sem internet", é normal.<!--help::join-wifi--></li>
       <li>Digite os dois valores que o app mostra (<strong>SOCKS Host</strong> ou <strong>Server</strong>, e <strong>Port</strong>) como explicado abaixo para o seu dispositivo. A tela do app espera sozinha e avança quando o dispositivo conecta.<!--help::start-sharing--></li>
     </ol>
     <p><strong>Sobre a porta:</strong> o app salva a porta, então você só precisa digitá-la uma vez em cada dispositivo. Ela só muda se outro app do celular passar a usá-la, e nesse caso o app avisa você. Para escolher a sua, toque em <strong>Edit</strong> na linha Port e digite um número entre 1024 e 65535 (entre 1024 e 32767 o risco de conflito é menor). Se essa porta estiver livre, ela fica reservada para você até outro app começar a usá-la.</p>
@@ -297,11 +297,11 @@ extraJsonLd: |2
     </ul>
 
     <h2>De Android para Android é mais simples</h2>
-    <p>Se os dois aparelhos forem Android, toque em <strong>Android phone or tablet</strong> no celular que compartilha. O app pergunta se o Tether Link Utility está no outro celular (<strong>Is Tether Link Utility on the other phone?</strong>):</p>
+    <p>Se os dois aparelhos forem Android, toque em <strong>Show QR code</strong> no celular que compartilha. O outro celular já tem o app?</p>
     <ul>
-      <li><strong>Yes, it's installed:</strong> o QR Code aparece na hora.</li>
-      <li><strong>No, but it has internet:</strong> abra a câmera no outro celular, aponte para o código mostrado, toque no link que aparecer e depois em <strong>Instalar</strong>.</li>
-      <li><strong>No, and it has no internet:</strong> o celular que compartilha pode enviar o app. Nos dois celulares, abra a Play Store, toque na sua foto de perfil no canto superior direito, depois em <strong>Gerenciar apps e dispositivo</strong> e em <strong>Compartilhar</strong>. Toque em <strong>Enviar</strong> no celular que compartilha e em <strong>Receber</strong> no outro, marque o Tether Link Utility, toque na seta de envio e depois em <strong>Instalar</strong> no outro celular.</li>
+      <li><strong>Já tem:</strong> é só escanear o código na tela.</li>
+      <li><strong>Não tem, mas há internet:</strong> toque em <strong>No app on the other phone? Send it</strong>, abra a câmera no outro celular, aponte para o código de instalação mostrado, toque no link que aparecer e depois em <strong>Instalar</strong>.</li>
+      <li><strong>Não tem e não há internet:</strong> o celular que compartilha pode enviar o app. Nos dois celulares, abra a Play Store, toque na sua foto de perfil no canto superior direito, depois em <strong>Gerenciar apps e dispositivo</strong> e em <strong>Compartilhar</strong>. Toque em <strong>Enviar</strong> no celular que compartilha e em <strong>Receber</strong> no outro, marque o Tether Link Utility, toque na seta de envio e depois em <strong>Instalar</strong> no outro celular.</li>
     </ul>
     <p>Depois, no outro celular, abra o Tether Link Utility, toque em <strong>Use another phone's internet</strong>, toque em <strong>Scan QR code</strong> e aponte a câmera para o código. Se ele pedir, toque em <strong>Conectar</strong>. Passo a passo em <a href="/pt/blog/share-mobile-data-android-to-android-qr.html">Compartilhar internet de Android para Android com QR Code</a>.</p>
     <p>Os dados usados pelos dispositivos conectados contam no plano de dados do celular servidor, então confira as regras de roteamento da sua operadora.</p>

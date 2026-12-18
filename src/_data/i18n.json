@@ -87,7 +87,7 @@
       "download": "Download for {name}",
       "soon": "Coming soon",
       "howTo": "How to use it",
-      "step1": "On the phone, open Tether Link Utility and tap <strong>START SHARING</strong>.",
+      "step1": "On the phone, open Tether Link Utility, tap <strong>START SHARING</strong>, then open <strong>Laptop / manual setup</strong>.",
       "step2": "On this computer, join the phone's Wi-Fi (the app shows its name and password).",
       "step3": {
         "windows": "Double-click the file, click <strong>Yes</strong> when Windows asks, then type the IP and port shown in the app.",
@@ -200,7 +200,7 @@
       "download": "{name} için indir",
       "soon": "Yakında",
       "howTo": "Nasıl kullanılır",
-      "step1": "Telefonda Tether Link Utility'yi aç ve <strong>PAYLAŞIMI BAŞLAT</strong>'a dokun.",
+      "step1": "Telefonda Tether Link Utility'yi aç, <strong>PAYLAŞIMI BAŞLAT</strong>'a dokun, sonra <strong>Bilgisayar / elle kurulum</strong>'u aç.",
       "step2": "Bu bilgisayarı telefonun Wi-Fi ağına bağla (ağ adını ve şifresini uygulama gösterir).",
       "step3": {
         "windows": "Dosyaya çift tıkla, Windows sorduğunda <strong>Evet</strong>'e tıkla, sonra uygulamada görünen IP'yi ve portu yaz.",
@@ -313,7 +313,7 @@
       "download": "{name} के लिए डाउनलोड करें",
       "soon": "जल्द आ रहा है",
       "howTo": "इस्तेमाल कैसे करें",
-      "step1": "फ़ोन पर Tether Link Utility खोलें और <strong>START SHARING</strong> पर टैप करें।",
+      "step1": "फ़ोन पर Tether Link Utility खोलें, <strong>START SHARING</strong> पर टैप करें, फिर <strong>Laptop / manual setup</strong> खोलें।",
       "step2": "इस कंप्यूटर को फ़ोन के Wi-Fi से जोड़ें (ऐप उसका नाम और पासवर्ड दिखाता है)।",
       "step3": {
         "windows": "फ़ाइल पर डबल-क्लिक करें, Windows पूछे तो <strong>Yes</strong> पर क्लिक करें, फिर ऐप में दिखाया गया IP और पोर्ट टाइप करें।",
@@ -430,7 +430,7 @@
       "download": "Descargar para {name}",
       "soon": "Próximamente",
       "howTo": "Cómo usarlo",
-      "step1": "En el teléfono, abre Tether Link Utility y toca <strong>START SHARING</strong>.",
+      "step1": "En el teléfono, abre Tether Link Utility, toca <strong>START SHARING</strong> y luego abre <strong>Laptop / manual setup</strong>.",
       "step2": "En esta computadora, conéctate al Wi-Fi del teléfono (la app muestra su nombre y contraseña).",
       "step3": {
         "windows": "Haz doble clic en el archivo, haz clic en <strong>Sí</strong> cuando Windows lo pregunte y escribe la IP y el puerto que muestra la app.",
@@ -546,7 +546,7 @@
       "download": "Baixar para {name}",
       "soon": "Em breve",
       "howTo": "Como usar",
-      "step1": "No celular, abra o Tether Link Utility e toque em <strong>START SHARING</strong>.",
+      "step1": "No celular, abra o Tether Link Utility, toque em <strong>START SHARING</strong> e depois abra <strong>Laptop / manual setup</strong>.",
       "step2": "Neste computador, conecte-se ao Wi-Fi do celular (o app mostra o nome e a senha).",
       "step3": {
         "windows": "Clique duas vezes no arquivo, clique em <strong>Sim</strong> quando o Windows perguntar e digite o IP e a porta mostrados no app.",
