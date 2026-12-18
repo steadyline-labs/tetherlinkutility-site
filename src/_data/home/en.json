@@ -32,12 +32,12 @@
         "text": "The Wi-Fi hotspot turns on automatically and the app starts a local SOCKS5 proxy on the phone. The first time, tap Allow, then OK in the phone's Connection request window. On iPhone, switch Personal Hotspot on in Settings first."
       },
       {
-        "name": "Pick the other device",
-        "text": "Tap the device that will use the phone's internet: Android, Windows, iPhone, Mac, Linux or Other (TV, game console). For a Windows PC or a Mac, the app starts with the one file to download: it installs and runs sing-box for you, so every app works. For a phone, it asks whether the app is installed and shows how to install it, even without internet."
+        "name": "Tap Show QR code",
+        "text": "The sharing phone shows one QR code. No Wi-Fi list to scroll and no password to type. No app on the other phone yet? Tap No app on the other phone? Send it."
       },
       {
-        "name": "Connect your device",
-        "text": "Android: on the other phone, tap Use another phone's internet, then Scan QR code. Windows PC or Mac: join the Wi-Fi shown (it may say \"No internet\"; that's normal), open the setup file (Windows) or the script (Mac) and type the two values. iPhone or Linux: enter the two values in Potatso or Firefox. The app's screen waits by itself until the device connects."
+        "name": "Scan it with the other phone",
+        "text": "On the other phone, open Tether Link Utility, tap Use another phone's internet, then Scan QR code. Laptop or TV: on the sharing phone open Laptop / manual setup, join the Wi-Fi shown (it may say \"No internet\"; that's normal), then use the setup file (Windows) or the script (Mac), or type the host and port (Linux, iPhone with Potatso, TV, game console). The app's screen waits by itself until the device connects."
       },
       {
         "name": "Start browsing",
@@ -91,7 +91,7 @@
           "kind": "share",
           "title": "This phone",
           "lines": [
-            "Turn on mobile data. Open the app in <span class=\"app-ui\">Share mode</span>, tap <span class=\"app-ui\">START SHARING</span> and tap the device you want to connect.",
+            "Turn on mobile data. Open the app in <span class=\"app-ui\">Share mode</span>, tap <span class=\"app-ui\">START SHARING</span>, then tap <span class=\"app-ui\">Show QR code</span>.",
             "<b>On iPhone:</b> first switch on <span class=\"app-ui\">Personal Hotspot</span> in Settings (iOS apps cannot do it for you), then tap <span class=\"app-ui\">START SHARING</span>. Add your hotspot Wi-Fi details once so the QR code lets other devices join."
           ]
         },
@@ -101,7 +101,7 @@
           "title": "Your other devices",
           "lines": [
             "<b>Android phone:</b> no app yet? The sharing phone shows how to install it, even without internet. Then tap <span class=\"app-ui\">Use another phone's internet</span> and <span class=\"app-ui\">Scan QR code</span>.",
-            "<b>Windows PC, Mac or Linux:</b> while it still has internet, download the <a href=\"/downloads/TLU-Windows-Setup.cmd\">Windows setup file</a>, the <a href=\"/downloads/tlu-mac-tunnel.zip\">Mac script</a> or the <a href=\"/downloads/tlu-linux-tunnel.sh\">Linux script</a>, then join the Wi-Fi shown on the sharing phone and type the two values.",
+            "<b>Windows PC, Mac or Linux:</b> while it still has internet, download the <a href=\"/downloads/TLU-Windows-Setup.cmd\">Windows setup file</a>, the <a href=\"/downloads/tlu-mac-tunnel.zip\">Mac script</a> or the <a href=\"/downloads/tlu-linux-tunnel.sh\">Linux script</a>, then join the Wi-Fi shown under <span class=\"app-ui\">Laptop / manual setup</span> on the sharing phone and type the two values.",
             "<b>iPhone:</b> install Tether Link Utility from the App Store, tap <span class=\"app-ui\">Connect to another phone</span> and scan the QR code on the sharing phone. With a SOCKS5 app such as Potatso instead, join the Wi-Fi shown and enter the two values."
           ]
         }
@@ -114,12 +114,12 @@
         "text": "The hotspot turns on automatically and the proxy starts. On iPhone, switch Personal Hotspot on in Settings first."
       },
       {
-        "title": "Pick the other device",
-        "text": "The app asks if it has the app first, before any Wi-Fi."
+        "title": "Tap Show QR code",
+        "text": "One code on the sharing phone. No Wi-Fi list, no password."
       },
       {
-        "title": "Connect your device",
-        "text": "Android scans the QR code. Computers and other devices join the Wi-Fi and enter the two values."
+        "title": "Scan it with the other phone",
+        "text": "The other phone scans and connects. A laptop or TV uses Laptop / manual setup: join the Wi-Fi and enter the host and port."
       },
       {
         "title": "Start browsing",
@@ -256,7 +256,7 @@
       },
       {
         "q": "How do I share my iPhone's data with other devices?",
-        "a": "Turn on Personal Hotspot in Settings > Personal Hotspot (iPhone apps cannot switch it on), open Tether Link Utility and tap START SHARING, then pick the device that will connect. Optional: tap Add hotspot Wi-Fi details once, so the QR code carries your hotspot name and password and other devices join with a scan. The iPhone can also be the one that connects: tap Connect to another phone and scan the QR code shown on the sharing phone. Data used by connected devices still counts toward your plan, so check your carrier's tethering terms."
+        "a": "Turn on Personal Hotspot in Settings > Personal Hotspot (iPhone apps cannot switch it on), open Tether Link Utility and tap START SHARING, then Show QR code. Optional: tap Add hotspot Wi-Fi details once, so the QR code carries your hotspot name and password and other devices join with a scan. The iPhone can also be the one that connects: tap Connect to another phone and scan the QR code shown on the sharing phone. Data used by connected devices still counts toward your plan, so check your carrier's tethering terms."
       },
       {
         "q": "How many devices can connect at once?",

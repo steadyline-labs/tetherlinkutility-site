@@ -33,12 +33,12 @@
         "text": "O ponto de acesso Wi-Fi é ativado automaticamente e o app inicia um proxy SOCKS5 local no celular. Na primeira vez, toque em Allow e depois em OK na janela Solicitação de conexão do celular. No iPhone, ative antes o Acesso Pessoal em Ajustes."
       },
       {
-        "name": "Escolha o outro dispositivo",
-        "text": "Toque no dispositivo que vai usar a internet do celular: Android, Windows, iPhone, Mac, Linux ou outro (TV, videogame). Para um PC com Windows ou um Mac, o app começa pelo único arquivo a baixar: ele instala e roda o sing-box para você, então todos os apps funcionam. Para um celular, pergunta se ele já tem o app e mostra como instalar, mesmo sem internet."
+        "name": "Toque em Show QR code",
+        "text": "O celular que compartilha mostra um único QR code. Sem lista de Wi-Fi para procurar e sem senha para digitar. O outro celular ainda não tem o app? Toque em No app on the other phone? Send it."
       },
       {
-        "name": "Conecte seu dispositivo",
-        "text": "Android: no outro celular, toque em Use another phone's internet e depois em Scan QR code. PC com Windows ou Mac: entre no Wi-Fi mostrado (ele pode dizer \"Sem internet\"; é normal), abra o arquivo de instalação (Windows) ou o script (Mac) e digite os dois valores. iPhone ou Linux: digite os dois valores no Potatso ou no Firefox. A tela do app espera sozinha até o dispositivo conectar."
+        "name": "Escaneie com o outro celular",
+        "text": "No outro celular, abra o Tether Link Utility, toque em Use another phone's internet e depois em Scan QR code. Computador ou TV: no celular que compartilha, abra Laptop / manual setup, entre no Wi-Fi mostrado (ele pode dizer \"Sem internet\"; é normal) e use o arquivo de instalação (Windows) ou o script (Mac), ou digite o host e a porta (Linux, iPhone com Potatso, TV, videogame). A tela do app espera sozinha até o dispositivo conectar."
       },
       {
         "name": "Comece a navegar",
@@ -77,7 +77,7 @@
       "host": "Seu celular",
       "devices": "Seus outros dispositivos"
     },
-    "screenshot": "/app-screenshot.png",
+    "screenshot": "/app-screenshot-pt.png",
     "screenshotAlt": "Tether Link Utility rodando em um celular: velocidade de download e upload em tempo real, estatísticas da sessão, 1 dispositivo conectado e host e porta SOCKS5"
   },
   "how": {
@@ -92,7 +92,7 @@
           "kind": "share",
           "title": "Este celular",
           "lines": [
-            "Ative os dados móveis. Abra o app em <span class=\"app-ui\">Share mode</span>, toque em <span class=\"app-ui\">START SHARING</span> e toque no dispositivo que você quer conectar.",
+            "Ative os dados móveis. Abra o app em <span class=\"app-ui\">Share mode</span>, toque em <span class=\"app-ui\">START SHARING</span> e depois em <span class=\"app-ui\">Show QR code</span>.",
             "<b>No iPhone:</b> primeiro ative o <span class=\"app-ui\">Acesso Pessoal</span> em Ajustes (apps do iOS não conseguem fazer isso por você) e depois toque em <span class=\"app-ui\">START SHARING</span>. Adicione uma vez os dados Wi-Fi do seu hotspot para que o QR code permita a outros dispositivos entrar."
           ]
         },
@@ -102,7 +102,7 @@
           "title": "Seus outros dispositivos",
           "lines": [
             "<b>Celular Android:</b> ainda sem o app? O celular que compartilha mostra como instalar, mesmo sem internet. Depois toque em <span class=\"app-ui\">Use another phone's internet</span> e em <span class=\"app-ui\">Scan QR code</span>.",
-            "<b>PC com Windows, Mac ou Linux:</b> enquanto ainda tiver internet, baixe o <a href=\"/downloads/TLU-Windows-Setup.cmd\">arquivo de instalação para Windows</a>, o <a href=\"/downloads/tlu-mac-tunnel.zip\">script para Mac</a> ou o <a href=\"/downloads/tlu-linux-tunnel.sh\">script para Linux</a>, depois entre no Wi-Fi mostrado no celular que compartilha e digite os dois valores.",
+            "<b>PC com Windows, Mac ou Linux:</b> enquanto ainda tiver internet, baixe o <a href=\"/downloads/TLU-Windows-Setup.cmd\">arquivo de instalação para Windows</a>, o <a href=\"/downloads/tlu-mac-tunnel.zip\">script para Mac</a> ou o <a href=\"/downloads/tlu-linux-tunnel.sh\">script para Linux</a>, depois entre no Wi-Fi mostrado em <span class=\"app-ui\">Laptop / manual setup</span> no celular que compartilha e digite os dois valores.",
             "<b>iPhone:</b> instale o Tether Link Utility pela App Store, toque em <span class=\"app-ui\">Connect to another phone</span> e escaneie o QR code do celular que compartilha. Com um app SOCKS5 como o Potatso, em vez disso, entre no Wi-Fi mostrado e digite os dois valores."
           ]
         }
@@ -115,12 +115,12 @@
         "text": "O ponto de acesso é ativado automaticamente e o proxy é iniciado. No iPhone, ative antes o Acesso Pessoal em Ajustes."
       },
       {
-        "title": "Escolha o outro dispositivo",
-        "text": "O app pergunta primeiro se ele tem o app, antes de qualquer Wi-Fi."
+        "title": "Toque em Show QR code",
+        "text": "Um único código no celular que compartilha. Sem lista de Wi-Fi, sem senha."
       },
       {
-        "title": "Conecte seu dispositivo",
-        "text": "O Android escaneia o QR code. Computadores e iPhones entram no Wi-Fi e digitam os dois valores."
+        "title": "Escaneie com o outro celular",
+        "text": "O outro celular escaneia e conecta. Um computador ou uma TV usa Laptop / manual setup: entra no Wi-Fi e digita o host e a porta."
       },
       {
         "title": "Comece a navegar",
@@ -257,7 +257,7 @@
       },
       {
         "q": "Como compartilho os dados do meu iPhone com outros dispositivos?",
-        "a": "Ative o Acesso Pessoal em Ajustes > Acesso Pessoal (apps do iPhone não conseguem ativá-lo), abra o Tether Link Utility, toque em START SHARING e escolha o dispositivo que vai se conectar. Opcional: toque em Add hotspot Wi-Fi details uma vez, para que o QR code leve o nome e a senha do seu hotspot e os outros dispositivos entrem ao escanear. O iPhone também pode ser o que se conecta: toque em Connect to another phone e escaneie o QR code mostrado no celular que compartilha. Os dados dos dispositivos conectados continuam contando no seu plano, então confira as regras da sua operadora."
+        "a": "Ative o Acesso Pessoal em Ajustes > Acesso Pessoal (apps do iPhone não conseguem ativá-lo), abra o Tether Link Utility, toque em START SHARING e depois em Show QR code. Opcional: toque em Add hotspot Wi-Fi details uma vez, para que o QR code leve o nome e a senha do seu hotspot e os outros dispositivos entrem ao escanear. O iPhone também pode ser o que se conecta: toque em Connect to another phone e escaneie o QR code mostrado no celular que compartilha. Os dados dos dispositivos conectados continuam contando no seu plano, então confira as regras da sua operadora."
       },
       {
         "q": "Quantos dispositivos podem se conectar ao mesmo tempo?",

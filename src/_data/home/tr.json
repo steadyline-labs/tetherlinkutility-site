@@ -34,12 +34,12 @@
         "text": "Wi-Fi hotspot otomatik olarak açılır ve uygulama telefonda yerel bir SOCKS5 proxy başlatır. İlk seferde İzin ver'e, sonra telefonun Bağlantı isteği penceresinde Tamam'a dokun. iPhone'da önce Ayarlar'dan Kişisel Erişim Noktası'nı aç."
       },
       {
-        "name": "Diğer cihazı seç",
-        "text": "Telefonun internetini kullanacak cihaza dokun: Android, Windows, iPhone, Mac, Linux veya Diğer (TV, oyun konsolu). Windows bilgisayar ya da Mac için uygulama önce indireceğin tek dosyayı gösterir: sing-box'ı senin için kurup çalıştırır, böylece tüm uygulamalar çalışır. Telefon için uygulamanın kurulu olup olmadığını sorar ve internet olmasa bile nasıl kuracağını gösterir."
+        "name": "QR kodu göster'e dokun",
+        "text": "Paylaşan telefon tek bir QR kod gösterir. Wi-Fi listesinde aramak ve şifre yazmak yok. Diğer telefonda uygulama yok mu? Diğer telefonda uygulama yok mu? Gönder'e dokun."
       },
       {
-        "name": "Cihazını bağla",
-        "text": "Android: diğer telefonda Başka bir telefonun internetini kullan'a, sonra QR kodu tara'ya dokun. Windows bilgisayar veya Mac: gösterilen Wi-Fi'ye bağlan (\"İnternet yok\" diyebilir; bu normal), kurulum dosyasını (Windows) ya da betiği (Mac) aç ve iki değeri yaz. iPhone veya Linux: iki değeri Potatso'ya ya da Firefox'a gir. Uygulamanın ekranı, cihaz bağlanana kadar kendiliğinden bekler."
+        "name": "Diğer telefonla tara",
+        "text": "Diğer telefonda Tether Link Utility'yi aç, Başka bir telefonun internetini kullan'a, sonra QR kodu tara'ya dokun. Bilgisayar veya TV: paylaşan telefonda Bilgisayar / elle kurulum satırını aç, gösterilen Wi-Fi'ye bağlan (\"İnternet yok\" diyebilir; bu normal), sonra kurulum dosyasını (Windows) ya da betiği (Mac) kullan veya host ile portu yaz (Linux, Potatso'lu iPhone, TV, oyun konsolu). Uygulamanın ekranı, cihaz bağlanana kadar kendiliğinden bekler."
       },
       {
         "name": "Gezinmeye başla",
@@ -93,7 +93,7 @@
           "kind": "share",
           "title": "Bu telefon",
           "lines": [
-            "Mobil veriyi aç. Uygulamayı <span class=\"app-ui\">Paylaşım modu</span>'nda aç, <span class=\"app-ui\">PAYLAŞIMI BAŞLAT</span>'a ve bağlamak istediğin cihaza dokun.",
+            "Mobil veriyi aç. Uygulamayı <span class=\"app-ui\">Paylaşım modu</span>'nda aç, <span class=\"app-ui\">PAYLAŞIMI BAŞLAT</span>'a, sonra <span class=\"app-ui\">QR kodu göster</span>'e dokun.",
             "<b>iPhone'da:</b> önce Ayarlar'dan <span class=\"app-ui\">Kişisel Erişim Noktası</span>'nı aç (iOS uygulamaları bunu senin yerine yapamaz), sonra <span class=\"app-ui\">PAYLAŞIMI BAŞLAT</span>'a dokun. Hotspot Wi-Fi bilgilerini bir kez ekle; QR kodu diğer cihazların katılmasını sağlar."
           ]
         },
@@ -103,7 +103,7 @@
           "title": "Diğer cihazların",
           "lines": [
             "<b>Android telefon:</b> uygulama yok mu? Paylaşan telefon, internet olmasa bile nasıl kuracağını gösterir. Sonra <span class=\"app-ui\">Başka bir telefonun internetini kullan</span>'a ve <span class=\"app-ui\">QR kodu tara</span>'ya dokun.",
-            "<b>Windows bilgisayar, Mac veya Linux:</b> cihazda internet hâlâ varken <a href=\"/downloads/TLU-Windows-Setup.cmd\">Windows kurulum dosyasını</a>, <a href=\"/downloads/tlu-mac-tunnel.zip\">Mac betiğini</a> ya da <a href=\"/downloads/tlu-linux-tunnel.sh\">Linux betiğini</a> indir, sonra paylaşan telefonda gösterilen Wi-Fi'ye bağlanıp iki değeri yaz.",
+            "<b>Windows bilgisayar, Mac veya Linux:</b> cihazda internet hâlâ varken <a href=\"/downloads/TLU-Windows-Setup.cmd\">Windows kurulum dosyasını</a>, <a href=\"/downloads/tlu-mac-tunnel.zip\">Mac betiğini</a> ya da <a href=\"/downloads/tlu-linux-tunnel.sh\">Linux betiğini</a> indir, sonra paylaşan telefonda <span class=\"app-ui\">Bilgisayar / elle kurulum</span> altında gösterilen Wi-Fi'ye bağlanıp iki değeri yaz.",
             "<b>iPhone:</b> App Store'dan Tether Link Utility'yi kur, <span class=\"app-ui\">Başka bir telefona bağlan</span>'a dokun ve paylaşan telefondaki QR kodu okut. Bunun yerine Potatso gibi bir SOCKS5 uygulamasıyla gösterilen Wi-Fi'ye bağlan ve iki değeri gir."
           ]
         }
@@ -116,12 +116,12 @@
         "text": "Hotspot otomatik olarak açılır ve proxy başlar. iPhone'da önce Ayarlar'dan Kişisel Erişim Noktası'nı aç."
       },
       {
-        "title": "Diğer cihazı seç",
-        "text": "Uygulama, Wi-Fi'den önce cihazda uygulamanın olup olmadığını sorar."
+        "title": "QR kodu göster'e dokun",
+        "text": "Paylaşan telefonda tek bir kod çıkar. Wi-Fi listesi yok, şifre yok."
       },
       {
-        "title": "Cihazını bağla",
-        "text": "Android QR kodu tarar. Bilgisayarlar ve iPhone'lar Wi-Fi'ye bağlanıp iki değeri girer."
+        "title": "Diğer telefonla tara",
+        "text": "Diğer telefon tarar ve bağlanır. Bilgisayar ya da TV, Bilgisayar / elle kurulum satırını kullanır: Wi-Fi'ye bağlanıp host ile portu girer."
       },
       {
         "title": "Gezinmeye başla",
@@ -257,7 +257,7 @@
       },
       {
         "q": "iPhone'umun verisini diğer cihazlarla nasıl paylaşırım?",
-        "a": "Ayarlar > Kişisel Erişim Noktası'ndan Kişisel Erişim Noktası'nı aç (iPhone uygulamaları onu açamaz), Tether Link Utility'yi aç, PAYLAŞIMI BAŞLAT'a dokun ve bağlanacak cihazı seç. İsteğe bağlı: bir kez Hotspot Wi-Fi bilgilerini ekle'ye dokun; böylece QR kodu hotspot adını ve parolayı taşır, diğer cihazlar kodu okutarak katılır. iPhone bağlanan taraf da olabilir: Başka bir telefona bağlan'a dokun ve paylaşan telefondaki QR kodu okut. Bağlı cihazların kullandığı veri yine tarifenden düşer, bu yüzden operatörünün paylaşım koşullarına bak."
+        "a": "Ayarlar > Kişisel Erişim Noktası'ndan Kişisel Erişim Noktası'nı aç (iPhone uygulamaları onu açamaz), Tether Link Utility'yi aç, PAYLAŞIMI BAŞLAT'a, sonra QR kodu göster'e dokun. İsteğe bağlı: bir kez Hotspot Wi-Fi bilgilerini ekle'ye dokun; böylece QR kodu hotspot adını ve parolayı taşır, diğer cihazlar kodu okutarak katılır. iPhone bağlanan taraf da olabilir: Başka bir telefona bağlan'a dokun ve paylaşan telefondaki QR kodu okut. Bağlı cihazların kullandığı veri yine tarifenden düşer, bu yüzden operatörünün paylaşım koşullarına bak."
       },
       {
         "q": "Aynı anda kaç cihaz bağlanabilir?",

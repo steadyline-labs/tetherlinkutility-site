@@ -24,7 +24,7 @@ extraJsonLd: |2-
         {
           "@type": "HowToStep",
           "name": "Install first, then join the phone's Wi-Fi",
-          "text": "While your device still has its normal internet, download what it needs: the setup file on a Windows PC, our script on a Mac, Potatso on an iPhone. Then open Tether Link Utility on the sharing phone, tap START SHARING, tap the device you want to connect and answer whether it already has the app. Only then join the Wi-Fi shown under Name with the Password shown, and enter the two values (SOCKS Host and Port). That Wi-Fi may show 'No internet'; that's normal. The app's screen waits by itself until the device connects."
+          "text": "While your device still has its normal internet, download what it needs: the setup file on a Windows PC, our script on a Mac, Potatso on an iPhone. Then open Tether Link Utility on the sharing phone, tap START SHARING, then Show QR code. A phone scans the code; for a laptop or TV, open Laptop / manual setup on the same screen. Then join the Wi-Fi shown with the Password shown, and enter the two values (SOCKS Host and Port). That Wi-Fi may show 'No internet'; that's normal. The app's screen waits by itself until the device connects."
         },
         {
           "@type": "HowToStep",
@@ -85,9 +85,9 @@ extraJsonLd: |2-
         <p>उस डिवाइस पर इंटरनेट नहीं है? उसे कुछ मिनट के लिए किसी दूसरे Wi-Fi (घर, ऑफ़िस, कैफ़े) से जोड़ें और वहीं से डाउनलोड करें। Windows PC सेटअप फ़ाइल फ़ोन से भी ले सकता है: फ़ाइल फ़ोन पर डाउनलोड करें और Bluetooth या USB केबल से PC पर भेजें।</p>
       <!--help::install--></li>
       <li>शेयर करने वाले फ़ोन पर Tether Link Utility खोलें और <strong>START SHARING</strong> दबाएं। पहली बार ऐप <strong>One permission is needed</strong> दिखाता है: <strong>Allow</strong> दबाएं, फिर फ़ोन की <strong>कनेक्शन अनुरोध</strong> (Connection request) विंडो में <strong>ठीक है</strong> (OK) दबाएं।<!--help::start-sharing--></li>
-      <li>ऐप पूछता है <strong>Which device will use this phone's internet?</strong> अपना डिवाइस चुनें: <strong>Android phone or tablet</strong>, <strong>Windows computer</strong>, <strong>iPhone or iPad</strong>, <strong>Mac</strong>, <strong>Linux</strong> या <strong>Other (TV, game console…)</strong>।<!--help::start-sharing--></li>
-      <li>Windows PC या Mac के लिए ऐप पहले डाउनलोड करने वाली फ़ाइल दिखाता है। फ़ोन या दूसरे डिवाइस के लिए ऐप पूछता है कि उस पर ज़रूरी चीज़ पहले से है या नहीं, जैसे <strong>Is Tether Link Utility on the other phone?</strong> <strong>Yes, it's installed</strong>, <strong>No, but it has internet</strong> या <strong>No, and it has no internet</strong> दबाएं, ऐप इंस्टॉल करने का तरीका दिखाएगा। अभी फ़ोन के Wi-Fi से न जुड़ें।<!--help::install--></li>
-      <li><strong>इसके बाद</strong> अपने डिवाइस पर ऐप में <strong>Name</strong> के नीचे दिखे Wi-Fi से, <strong>Password</strong> के नीचे दिखे पासवर्ड के साथ जुड़ें। अगर "No internet" दिखे, तो यह सामान्य है।<!--help::join-wifi--></li>
+      <li><strong>Show QR code</strong> दबाएं। फ़ोन के लिए दूसरा फ़ोन यह कोड स्कैन करता है। लैपटॉप, TV या गेम कंसोल के लिए उसी स्क्रीन पर <strong>Laptop / manual setup</strong> खोलें, वहाँ Wi-Fi का नाम, पासवर्ड, होस्ट और पोर्ट दिखते हैं।<!--help::start-sharing--></li>
+      <li>Windows PC या Mac के लिए QR शीट की <strong>Laptop or TV?</strong> लिस्ट डाउनलोड करने वाली फ़ाइल दिखाती है। जिस फ़ोन में ऐप नहीं है, उसके लिए <strong>No app on the other phone? Send it</strong> दबाएं; ऐप इंस्टॉल करने का तरीका दिखाएगा। अभी फ़ोन के Wi-Fi से न जुड़ें।<!--help::install--></li>
+      <li><strong>इसके बाद</strong> अपने डिवाइस पर ऐप में <strong>Wi-Fi</strong> के नीचे दिखे Wi-Fi से, <strong>Password</strong> के नीचे दिखे पासवर्ड के साथ जुड़ें। अगर "No internet" दिखे, तो यह सामान्य है।<!--help::join-wifi--></li>
       <li>ऐप में दिखी दो वैल्यू (<strong>SOCKS Host</strong> या <strong>Server</strong>, और <strong>Port</strong>) नीचे अपने डिवाइस के सेटअप में डालें। ऐप की स्क्रीन अपने आप इंतज़ार करती है और डिवाइस जुड़ते ही आगे बढ़ जाती है।<!--help::start-sharing--></li>
     </ol>
     <p><strong>पोर्ट के बारे में:</strong> ऐप पोर्ट को सेव रखता है, इसलिए हर डिवाइस पर इसे सिर्फ़ एक बार डालना होता है। पोर्ट तभी बदलता है जब फ़ोन का कोई दूसरा ऐप उसे इस्तेमाल करने लगे, और ऐसा होने पर ऐप आपको बताता है। अपना पोर्ट चुनने के लिए Port वाली लाइन पर <strong>Edit</strong> दबाएं और 1024 से 65535 के बीच कोई नंबर डालें (1024 से 32767 के बीच टकराव की संभावना कम होती है)। चुना गया पोर्ट खाली हो तो वह आपके लिए तब तक रिज़र्व रहता है जब तक कोई दूसरा ऐप उसे इस्तेमाल न करने लगे।</p>
@@ -299,11 +299,11 @@ extraJsonLd: |2-
     </ul>
 
     <h2>Android-to-Android आसान है</h2>
-    <p>अगर दोनों डिवाइस Android हैं, तो शेयर करने वाले फ़ोन पर <strong>Android phone or tablet</strong> दबाएं। ऐप पूछता है <strong>Is Tether Link Utility on the other phone?</strong></p>
+    <p>अगर दोनों डिवाइस Android हैं, तो शेयर करने वाले फ़ोन पर <strong>Show QR code</strong> दबाएं। क्या दूसरे फ़ोन में ऐप पहले से है?</p>
     <ul>
-      <li><strong>Yes, it's installed:</strong> QR कोड तुरंत दिखता है।</li>
-      <li><strong>No, but it has internet:</strong> दूसरे फ़ोन पर कैमरा खोलें, दिखे कोड पर रखें, आने वाले लिंक पर टैप करें, फिर <strong>Install</strong>।</li>
-      <li><strong>No, and it has no internet:</strong> शेयर करने वाला फ़ोन ऐप भेज सकता है। दोनों फ़ोन पर Play Store खोलें, ऊपर दाईं तरफ़ अपनी प्रोफ़ाइल फ़ोटो पर टैप करें, फिर <strong>Manage apps &amp; device</strong> और <strong>Share</strong>। शेयर करने वाले फ़ोन पर <strong>Send</strong> और दूसरे पर <strong>Receive</strong> दबाएं, Tether Link Utility पर टिक करें, भेजने वाला तीर दबाएं, फिर दूसरे फ़ोन पर <strong>Install</strong> दबाएं।</li>
+      <li><strong>पहले से इंस्टॉल है:</strong> बस स्क्रीन का कोड स्कैन करें।</li>
+      <li><strong>इंस्टॉल नहीं है, पर इंटरनेट है:</strong> <strong>No app on the other phone? Send it</strong> दबाएं, दूसरे फ़ोन पर कैमरा खोलें, इंस्टॉल के लिए दिखे कोड पर रखें, आने वाले लिंक पर टैप करें, फिर <strong>Install</strong>।</li>
+      <li><strong>इंस्टॉल नहीं है, इंटरनेट भी नहीं:</strong> शेयर करने वाला फ़ोन ऐप भेज सकता है। दोनों फ़ोन पर Play Store खोलें, ऊपर दाईं तरफ़ अपनी प्रोफ़ाइल फ़ोटो पर टैप करें, फिर <strong>Manage apps &amp; device</strong> और <strong>Share</strong>। शेयर करने वाले फ़ोन पर <strong>Send</strong> और दूसरे पर <strong>Receive</strong> दबाएं, Tether Link Utility पर टिक करें, भेजने वाला तीर दबाएं, फिर दूसरे फ़ोन पर <strong>Install</strong> दबाएं।</li>
     </ul>
     <p>फिर दूसरे फ़ोन पर Tether Link Utility खोलें, <strong>Use another phone's internet</strong> दबाएं, <strong>Scan QR code</strong> दबाएं और कैमरा कोड पर रखें। पूछे तो <strong>Connect</strong> दबाएं। स्टेप-बाय-स्टेप: <a href="/hi/blog/share-mobile-data-android-to-android-qr.html">QR कोड से Android से Android पर मोबाइल डेटा शेयर करें</a>।</p>
 

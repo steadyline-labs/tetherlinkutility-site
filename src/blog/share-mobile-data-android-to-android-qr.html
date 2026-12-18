@@ -35,15 +35,15 @@ llms:
     <ol>
       <li>Open Tether Link Utility and tap <strong>START SHARING</strong>.<!--help:android:start-sharing--></li>
       <li>Allow the permissions Android asks for. Starting a hotspot requires the location permission on older Android versions and the nearby Wi-Fi devices permission on Android 13 and newer. The first time, the app also says <strong>One permission is needed</strong>: tap <strong>Allow</strong>, then <strong>OK</strong> in the phone's <strong>Connection request</strong> window.<!--help:android:start-sharing--></li>
-      <li>When the app asks <strong>Which device will use this phone's internet?</strong>, tap <strong>Android phone or tablet</strong>.<!--help:android:start-sharing--></li>
-      <li>The app asks <strong>Is Tether Link Utility on the other phone?</strong> Don't connect the other phone to this phone's Wi-Fi yet.
+      <li>Tap <strong>Show QR code</strong>. The sheet says <strong>Scan to connect</strong> and shows one QR code. Scanning it also joins the Wi-Fi, so don't connect the other phone by hand.<!--help:android:start-sharing--></li>
+      <li>Does the other phone already have Tether Link Utility? If not, install it first. Don't connect the other phone to this phone's Wi-Fi by hand.
         <ul>
-          <li><strong>Yes, it's installed:</strong> go on to the next step.</li>
-          <li><strong>No, but it has internet:</strong> open the camera on the other phone and point it at the code shown. Tap the link that appears, then <strong>Install</strong>. Then tap <strong>It's installed</strong>.</li>
-          <li><strong>No, and it has no internet:</strong> this phone can send the app. Keep both phones close. On both phones, open Play Store, tap your profile picture at the top right, then <strong>Manage apps &amp; device</strong>. Tap <strong>Share</strong>. Tap <strong>Send</strong> on this phone and <strong>Receive</strong> on the other phone. On this phone, tick Tether Link Utility and tap the send arrow. On the other phone, tap <strong>Install</strong>. Didn't work? Connect the other phone to any other Wi-Fi for a minute and install from Play Store.</li>
+          <li><strong>Already installed:</strong> go on to the next step.</li>
+          <li><strong>Not installed, but it has internet:</strong> tap <strong>No app on the other phone? Send it</strong>, then open the camera on the other phone and point it at the install code shown. Tap the link that appears, then <strong>Install</strong>.</li>
+          <li><strong>Not installed, no internet:</strong> this phone can send the app. Keep both phones close. On both phones, open Play Store, tap your profile picture at the top right, then <strong>Manage apps &amp; device</strong>. Tap <strong>Share</strong>. Tap <strong>Send</strong> on this phone and <strong>Receive</strong> on the other phone. On this phone, tick Tether Link Utility and tap the send arrow. On the other phone, tap <strong>Install</strong>. Didn't work? Connect the other phone to any other Wi-Fi for a minute and install from Play Store.</li>
         </ul>
       <!--help:android:start-sharing--></li>
-      <li>The screen says <strong>Scan this code with the other phone</strong> and waits by itself until the other phone connects.<!--help:android:scan-qr--></li>
+      <li>Keep the sheet open: it waits by itself until the other phone connects.<!--help:android:scan-qr--></li>
     </ol>
 
     <h2>Steps on the client phone</h2>
@@ -70,7 +70,7 @@ llms:
       <li><strong>The camera doesn't read the code:</strong> hold the phones about a hand apart and turn the server phone's screen brightness up.</li>
       <li><strong>Wi-Fi says "No internet":</strong> that's normal. Stay on this Wi-Fi and go back to Tether Link Utility.</li>
       <li><strong>It says connected, but websites don't open:</strong> make sure mobile data is on on the server phone. If the other phone has another VPN app, turn it off.</li>
-      <li><strong>I can't find the app on the other phone:</strong> the app goes back to <strong>Is Tether Link Utility on the other phone?</strong> and shows how to install it.</li>
+      <li><strong>I can't find the app on the other phone:</strong> tap <strong>No app on the other phone? Send it</strong> on the sharing phone and the app shows how to install it.</li>
     </ul>
     <p><strong>The other phone can't see the Wi-Fi in its list?</strong> It doesn't need to: open Tether Link Utility on it, tap <strong>Use another phone's internet</strong>, then <strong>Scan QR code</strong>, and scan the code on the server phone. It joins the Wi-Fi by itself. If it still doesn't join, keep the phones close with the server phone's screen on and scan again. Still nothing? On the server phone, tap <strong>STOP</strong>, turn on the phone's own hotspot in its settings, tap <strong>Add hotspot Wi-Fi details</strong>, type that hotspot's name and password and start sharing again (see Using your phone's own hotspot above).<!--help:android:join-wifi--></p>
 
