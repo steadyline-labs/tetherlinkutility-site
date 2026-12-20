@@ -14,10 +14,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="canonical" href="{{ pageUrl }}" />
-{%- set altLangs = collections | postLangs(slug) %}
-{% if altLangs.length > 1 %}{% for l in altLangs %}  <link rel="alternate" hreflang="{{ i18n[l].hreflang or l }}" href="{{ site.url }}{{ i18n[l].prefix }}blog/{{ slug }}.html" />
-{% endfor %}{% if "en" in altLangs %}  <link rel="alternate" hreflang="x-default" href="{{ site.url }}/blog/{{ slug }}.html" />
-{% endif %}{% endif %}  <title>{{ title }}</title>
+{%- set altPosts = collections | postAlternates(slug, translationKey) %}
+{% if altPosts.length > 1 %}{% for a in altPosts %}  <link rel="alternate" hreflang="{{ i18n[a.lang].hreflang or a.lang }}" href="{{ site.url }}{{ i18n[a.lang].prefix }}blog/{{ a.slug }}.html" />
+{% endfor %}{% for a in altPosts %}{% if a.lang == "en" %}  <link rel="alternate" hreflang="x-default" href="{{ site.url }}/blog/{{ a.slug }}.html" />
+{% endif %}{% endfor %}{% endif %}  <title>{{ title }}</title>
   <meta name="description" content="{{ description }}">
   <meta name="robots" content="index, follow">
   <meta name="author" content="Tether Link Utility">
@@ -52,6 +52,7 @@
     "description": {{ (ldDescription or description) | ldText }},
     "datePublished": "{{ published }}",
     "dateModified": "{{ modified }}",
+    "image": "{{ ogImageUrl }}",
     "author": { "@type": "Organization", "name": "Tether Link Utility" },
     "publisher": {
       "@type": "Organization",
@@ -64,17 +65,17 @@
   }
   </script>
 {% if extraJsonLd %}{{ extraJsonLd }}{% endif %}
-{% if hasVideo %}{{ postHtml | videoJsonLd(lang, site.url) | safe }}{% endif %}{% if region and carrier %}  <script type="application/ld+json">
+{% if hasVideo %}{{ postHtml | videoJsonLd(lang, site.url) | safe }}{% endif %}  <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": {{ t.blog | dump }}, "item": "{{ site.url }}{{ t.prefix }}blog/" },
-      { "@type": "ListItem", "position": 2, "name": {{ carrier | dump }}, "item": "{{ pageUrl }}" }
+      { "@type": "ListItem", "position": 2, "name": {% if region and carrier %}{{ carrier | dump }}{% else %}{{ (ogTitle or title) | ldText }}{% endif %}, "item": "{{ pageUrl }}" }
     ]
   }
   </script>
-{% endif %}{% if faq %}  <script type="application/ld+json">
+{% if faq %}  <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",

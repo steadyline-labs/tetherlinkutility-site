@@ -77,6 +77,23 @@ export default function (eleventyConfig) {
     languages.filter((l) => (collections[`posts_${l}`] || []).some((p) => p.data.slug === slug))
   );
 
+  // The language versions of a post: [{ lang, slug }]. Posts with the same file name are
+  // translations of each other; posts with different file names are tied together by the same
+  // `translationKey` in their front matter (e.g. the hotspot limit guide, whose slug is
+  // translated per language). Used for hreflang in the post head and in sitemap.xml.
+  const postAlternates = (postsOf, slug, translationKey) =>
+    languages
+      .map((l) => {
+        const posts = postsOf(l);
+        const hit = (translationKey && posts.find((p) => p.data.translationKey === translationKey)) ||
+          posts.find((p) => p.data.slug === slug);
+        return hit ? { lang: l, slug: hit.data.slug } : null;
+      })
+      .filter(Boolean);
+  eleventyConfig.addFilter("postAlternates", (collections, slug, translationKey) =>
+    postAlternates((l) => collections[`posts_${l}`] || [], slug, translationKey)
+  );
+
   // Turns the few HTML entities used in titles back into plain text (for llms.txt).
   eleventyConfig.addFilter("plainText", (s) =>
     String(s).replace(/&amp;/g, "&").replace(/&#x27;|&#39;/g, "'").replace(/&quot;/g, '"')
@@ -101,8 +118,7 @@ export default function (eleventyConfig) {
   // x-default is the English URL when there is one. Pages with a single language get no alternates.
   eleventyConfig.addFilter("sitemapEntries", (pages, extra, site, i18n) => {
     const hl = (l) => i18n[l].hreflang || l;
-    const postLangs = (slug) =>
-      languages.filter((l) => pages.some((p) => p.data.isPost && p.data.lang === l && p.data.slug === slug && !p.data.scheduled));
+    const postsOf = (l) => pages.filter((p) => p.data.isPost && p.data.lang === l && !p.data.scheduled);
     const alternatesFor = (p) => {
       const lang = p.data.lang;
       if (!lang || !i18n[lang]) return null;
@@ -110,8 +126,13 @@ export default function (eleventyConfig) {
       const url = p.url.replace(/index\.html$/, "");
       let langs, path;
       if (p.data.isPost) {
-        langs = postLangs(p.data.slug);
-        path = `blog/${p.data.slug}.html`;
+        const alts = postAlternates(postsOf, p.data.slug, p.data.translationKey);
+        if (alts.length < 2) return null;
+        const href = (a) => `${site.url}${i18n[a.lang].prefix}blog/${a.slug}.html`;
+        const en = alts.find((a) => a.lang === "en");
+        return alts
+          .map((a) => ({ hreflang: hl(a.lang), href: href(a) }))
+          .concat(en ? { hreflang: "x-default", href: href(en) } : []);
       } else if (url === prefix) {
         langs = languages;
         path = "";
