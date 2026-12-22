@@ -69,3 +69,22 @@ test("app-ads.txt has exactly the AdMob line", () => {
   const lines = read("/app-ads.txt").split(/\r?\n/).map((l) => l.trim()).filter((l) => l && !l.startsWith("#"));
   assert.deepEqual(lines, ["google.com, pub-3077005473656617, DIRECT, f08c47fec0942fa0"]);
 });
+
+// The desktop app section: what is sent, anonymous, the opt-out, what is never collected.
+const DESKTOP = {
+  en: ["Google Analytics", "random ID", "Share anonymous usage statistics", "IP addresses", "sites"],
+  tr: ["Google Analytics", "rastgele bir kimlik", "Anonim kullanım istatistiklerini paylaş", "IP adresleri", "siteler"],
+  hi: ["Google Analytics", "रैंडम ID", "Share anonymous usage statistics", "IP एड्रेस", "साइटें"],
+  es: ["Google Analytics", "ID aleatorio", "Share anonymous usage statistics", "direcciones IP", "sitios"],
+  pt: ["Google Analytics", "ID aleatório", "Share anonymous usage statistics", "endereços IP", "sites"],
+};
+for (const lang of LANGS) {
+  test(`privacy ${lang}: desktop app section names analytics, the random ID, the opt-out and what is never sent`, () => {
+    const id = lang === "en" ? "desktop-app" : `${lang}-desktop-app`;
+    const at = html.indexOf(`id="${id}"`);
+    assert.ok(at > 0, id);
+    const end = html.indexOf("</div>", at);
+    const s = text(html.slice(at, end));
+    for (const k of DESKTOP[lang]) assert.ok(s.includes(k), `${lang}: ${k}`);
+  });
+}

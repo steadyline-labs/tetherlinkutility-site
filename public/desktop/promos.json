@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "promos": [
+    {
+      "id": "tlu_pro",
+      "weight": 4,
+      "hideForPro": true,
+      "url": "https://tetherlinkutility.com/#pricing",
+      "urls": {
+        "tr": "https://tetherlinkutility.com/tr/#pricing",
+        "es": "https://tetherlinkutility.com/es/#pricing",
+        "pt": "https://tetherlinkutility.com/pt/#pricing",
+        "hi": "https://tetherlinkutility.com/hi/#pricing"
+      },
+      "text": {
+        "en": "TLU Pro on your phone: up to 5 devices at once, no ads.",
+        "tr": "Telefonda TLU Pro: aynı anda 5 cihaza kadar, reklamsız.",
+        "es": "TLU Pro en tu teléfono: hasta 5 dispositivos a la vez, sin anuncios.",
+        "pt": "TLU Pro no seu celular: até 5 dispositivos ao mesmo tempo, sem anúncios.",
+        "hi": "फ़ोन पर TLU Pro: एक साथ 5 डिवाइस तक, बिना विज्ञापन।"
+      }
+    },
+    {
+      "id": "bilat",
+      "weight": 2,
+      "url": "https://bilat.app/",
+      "text": {
+        "en": "Bil At: a trivia and archery game. Free on Android and iPhone.",
+        "tr": "Bil At: bilgi yarışması ve okçuluk oyunu. Android ve iPhone'da ücretsiz.",
+        "es": "Bil At: preguntas y tiro con arco. Gratis en Android y iPhone.",
+        "pt": "Bil At: perguntas e arco e flecha. Grátis no Android e iPhone.",
+        "hi": "Bil At: क्विज़ और तीरंदाज़ी गेम। Android और iPhone पर मुफ़्त।"
+      }
+    },
+    {
+      "id": "blof",
+      "weight": 2,
+      "url": "https://play.google.com/store/apps/details?id=com.steadylinelabs.blof",
+      "text": {
+        "en": "Blöf: the classic bluff card game. Free on Android.",
+        "tr": "Blöf: kahvehanenin klasik blöf kart oyunu. Android'de ücretsiz.",
+        "es": "Blöf: el clásico juego de cartas de faroles. Gratis en Android.",
+        "pt": "Blöf: o clássico jogo de cartas de blefe. Grátis no Android.",
+        "hi": "Blöf: क्लासिक ब्लफ़ कार्ड गेम। Android पर मुफ़्त।"
+      }
+    },
+    {
+      "id": "steadyline",
+      "weight": 1,
+      "url": "https://steadylinelabs.com/",
+      "text": {
+        "en": "Made by Steadyline Labs. See our other apps.",
+        "tr": "Steadyline Labs yapımı. Diğer uygulamalarımıza göz atın.",
+        "es": "Hecho por Steadyline Labs. Mira nuestras otras apps.",
+        "pt": "Feito pela Steadyline Labs. Veja nossos outros apps.",
+        "hi": "Steadyline Labs द्वारा बनाया गया। हमारे दूसरे ऐप देखें।"
+      }
+    }
+  ]
+}

@@ -132,7 +132,7 @@
       ],
       "factsTitle": "Good to know",
       "facts": [
-        "The desktop app is free and shows no ads.",
+        "The desktop app is free. It shows no ads from ad networks, only a small card about our other apps.",
         "Your phone app's plan sets how many devices can connect: Free allows 1 device at a time, Pro allows 5.",
         "In <strong>Whole computer</strong> mode every app on the computer uses the phone's connection."
       ],
@@ -319,7 +319,7 @@
       ],
       "factsTitle": "Bilmeniz gerekenler",
       "facts": [
-        "Bilgisayar uygulaması ücretsizdir ve reklam göstermez.",
+        "Bilgisayar uygulaması ücretsizdir. Reklam ağlarından reklam göstermez, yalnızca diğer uygulamalarımızı tanıtan küçük bir kart vardır.",
         "Kaç cihazın bağlanabileceğini telefondaki uygulamanın planı belirler: Ücretsiz planda aynı anda 1 cihaz, Pro'da 5 cihaz.",
         "<strong>Tüm bilgisayar</strong> modunda bilgisayardaki bütün uygulamalar telefonun bağlantısını kullanır."
       ],
@@ -506,7 +506,7 @@
       ],
       "factsTitle": "जानने लायक बातें",
       "facts": [
-        "कंप्यूटर ऐप मुफ़्त है और विज्ञापन नहीं दिखाता।",
+        "कंप्यूटर ऐप मुफ़्त है। इसमें विज्ञापन नेटवर्क के विज्ञापन नहीं हैं, सिर्फ़ हमारे दूसरे ऐप्स के बारे में एक छोटा कार्ड है।",
         "कितने डिवाइस जुड़ सकते हैं, यह फ़ोन ऐप के प्लान से तय होता है: Free में एक समय पर 1 डिवाइस, Pro में 5।",
         "<strong>Whole computer</strong> मोड में कंप्यूटर के सभी ऐप फ़ोन के कनेक्शन का इस्तेमाल करते हैं।"
       ],
@@ -697,7 +697,7 @@
       ],
       "factsTitle": "Conviene saber",
       "facts": [
-        "La app de escritorio es gratuita y no muestra anuncios.",
+        "La app de escritorio es gratuita. No muestra anuncios de redes publicitarias, solo una pequeña tarjeta sobre nuestras otras apps.",
         "El plan de la app del teléfono define cuántos dispositivos pueden conectarse: Free permite 1 dispositivo a la vez, Pro permite 5.",
         "En el modo <strong>Whole computer</strong> todas las apps de la computadora usan la conexión del teléfono."
       ],
@@ -887,7 +887,7 @@
       ],
       "factsTitle": "Bom saber",
       "facts": [
-        "O app para computador é gratuito e não mostra anúncios.",
+        "O app para computador é gratuito. Não mostra anúncios de redes de publicidade, só um pequeno cartão sobre nossos outros apps.",
         "O plano do app no celular define quantos dispositivos podem se conectar: Free permite 1 dispositivo por vez, Pro permite 5.",
         "No modo <strong>Whole computer</strong>, todos os apps do computador usam a conexão do celular."
       ],

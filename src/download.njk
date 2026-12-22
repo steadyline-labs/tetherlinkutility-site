@@ -88,7 +88,7 @@ const eleventyComputed = {
     <h2 id="{{ p.id }}-title">{{ p.name }}</h2>
     <p class="dl-need"><strong>{{ da.works }}:</strong> {{ pt.works }}</p>
     <div class="dl-btns">
-{% for f in p.files %}      <a class="dl-btn" href="{{ f.url }}" download>{% if p.files | length > 1 %}{{ da.downloadType | replace("{type}", f.label) }}{% else %}{{ da.downloadFor | replace("{name}", p.name) }}{% endif %}{% if f.size %}<span class="dl-size">({{ (f.size / 1000000) | round(1) }} {{ da.mb }})</span>{% endif %}</a>
+{% for f in p.files %}      <a class="dl-btn" href="{{ f.url }}" download data-platform="{{ ("linux_" + f.type) if p.id == "linux" else p.id }}" data-version="{{ desktopApp.version }}">{% if p.files | length > 1 %}{{ da.downloadType | replace("{type}", f.label) }}{% else %}{{ da.downloadFor | replace("{name}", p.name) }}{% endif %}{% if f.size %}<span class="dl-size">({{ (f.size / 1000000) | round(1) }} {{ da.mb }})</span>{% endif %}</a>
 {% endfor %}    </div>
     <h3>{{ da.install }}</h3>
 {% if p.id == "linux" %}    <ul class="dl-steps">
@@ -120,5 +120,6 @@ const eleventyComputed = {
 {% include "partials/site-footer.njk" %}
 
 {% include "partials/site-nav-script.njk" %}
+{% include "partials/download-analytics.njk" %}
 </body>
 </html>
