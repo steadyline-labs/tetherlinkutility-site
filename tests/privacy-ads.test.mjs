@@ -72,11 +72,11 @@ test("app-ads.txt has exactly the AdMob line", () => {
 
 // The desktop app section: what is sent, anonymous, the opt-out, what is never collected.
 const DESKTOP = {
-  en: ["Google Analytics", "random ID", "Share anonymous usage statistics", "IP addresses", "sites"],
-  tr: ["Google Analytics", "rastgele bir kimlik", "Anonim kullanım istatistiklerini paylaş", "IP adresleri", "siteler"],
-  hi: ["Google Analytics", "रैंडम ID", "Share anonymous usage statistics", "IP एड्रेस", "साइटें"],
-  es: ["Google Analytics", "ID aleatorio", "Share anonymous usage statistics", "direcciones IP", "sitios"],
-  pt: ["Google Analytics", "ID aleatório", "Share anonymous usage statistics", "endereços IP", "sites"],
+  en: ["Google Analytics", "random ID", "Share anonymous usage statistics", "IP addresses", "sites", "connection to the phone was lost"],
+  tr: ["Google Analytics", "rastgele bir kimlik", "Anonim kullanım istatistiklerini paylaş", "IP adresleri", "siteler", "telefonla bağlantının koptuğu"],
+  hi: ["Google Analytics", "रैंडम ID", "Share anonymous usage statistics", "IP एड्रेस", "साइटें", "फ़ोन से कनेक्शन टूटा"],
+  es: ["Google Analytics", "ID aleatorio", "Share anonymous usage statistics", "direcciones IP", "sitios", "se perdió la conexión con el teléfono"],
+  pt: ["Google Analytics", "ID aleatório", "Share anonymous usage statistics", "endereços IP", "sites", "a conexão com o celular caiu"],
 };
 for (const lang of LANGS) {
   test(`privacy ${lang}: desktop app section names analytics, the random ID, the opt-out and what is never sent`, () => {
