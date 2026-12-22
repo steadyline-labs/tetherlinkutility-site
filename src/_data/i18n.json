@@ -121,6 +121,8 @@
       "metaDescription": "Free Tether Link Utility app for your computer. Connect your Mac, Windows or Linux computer to your phone's shared mobile data in one click, and put its settings back with one more.",
       "title": "Tether Link Utility for your computer",
       "intro": "A free app for Mac, Windows and Linux that connects your computer to the mobile data your phone shares, in one click.",
+      "demoTitle": "See it working",
+      "demoText": "A phone running Tether Link Utility shares its mobile data, and the desktop app connects to it. A web page loads through the phone. Silent demo, 30 seconds.",
       "howTitle": "How it works",
       "how": [
         "On the phone, open Tether Link Utility and tap <strong>START SHARING</strong>.",
@@ -306,6 +308,8 @@
       "metaDescription": "Bilgisayarınız için ücretsiz Tether Link Utility uygulaması. Mac, Windows veya Linux bilgisayarınızı tek tıkla telefonunuzun paylaştığı mobil veriye bağlayın, tek tıkla da ayarlarını geri alın.",
       "title": "Bilgisayarınız için Tether Link Utility",
       "intro": "Bilgisayarınızı telefonunuzun paylaştığı mobil veriye tek tıkla bağlayan, Mac, Windows ve Linux için ücretsiz uygulama.",
+      "demoTitle": "Çalışırken görün",
+      "demoText": "Tether Link Utility çalışan bir telefon mobil verisini paylaşıyor, masaüstü uygulaması ona bağlanıyor ve bir web sayfası telefon üzerinden açılıyor. Sessiz demo, 30 saniye.",
       "howTitle": "Nasıl çalışır",
       "how": [
         "Telefonda Tether Link Utility'yi açın ve <strong>PAYLAŞIMI BAŞLAT</strong>'a dokunun.",
@@ -491,6 +495,8 @@
       "metaDescription": "आपके कंप्यूटर के लिए मुफ़्त Tether Link Utility ऐप। अपने Mac, Windows या Linux कंप्यूटर को फ़ोन के शेयर किए मोबाइल डेटा से एक क्लिक में जोड़ें, और एक क्लिक में उसकी सेटिंग वापस पहले जैसी करें।",
       "title": "आपके कंप्यूटर के लिए Tether Link Utility",
       "intro": "Mac, Windows और Linux के लिए एक मुफ़्त ऐप, जो आपके कंप्यूटर को फ़ोन के शेयर किए मोबाइल डेटा से एक क्लिक में जोड़ता है।",
+      "demoTitle": "इसे काम करते देखें",
+      "demoText": "Tether Link Utility वाला फ़ोन अपना मोबाइल डेटा शेयर करता है, डेस्कटॉप ऐप उससे जुड़ता है और एक वेब पेज फ़ोन के ज़रिए खुलता है। बिना आवाज़ का डेमो, 30 सेकंड।",
       "howTitle": "यह कैसे काम करता है",
       "how": [
         "फ़ोन पर Tether Link Utility खोलें और <strong>START SHARING</strong> पर टैप करें।",
@@ -680,6 +686,8 @@
       "metaDescription": "App gratuita de Tether Link Utility para tu computadora. Conecta tu Mac, Windows o Linux a los datos móviles que comparte tu teléfono con un clic, y devuelve su configuración con otro.",
       "title": "Tether Link Utility para tu computadora",
       "intro": "Una app gratuita para Mac, Windows y Linux que conecta tu computadora a los datos móviles que comparte tu teléfono, con un clic.",
+      "demoTitle": "Véalo funcionando",
+      "demoText": "Un teléfono con Tether Link Utility comparte sus datos móviles, la app de escritorio se conecta a él y una página web carga a través del teléfono. Demo sin sonido, 30 segundos.",
       "howTitle": "Cómo funciona",
       "how": [
         "En el teléfono, abre Tether Link Utility y toca <strong>START SHARING</strong>.",
@@ -868,6 +876,8 @@
       "metaDescription": "App gratuito do Tether Link Utility para o seu computador. Conecte seu Mac, Windows ou Linux aos dados móveis que o celular compartilha com um clique e restaure as configurações com outro.",
       "title": "Tether Link Utility para o seu computador",
       "intro": "Um app gratuito para Mac, Windows e Linux que conecta o computador aos dados móveis compartilhados pelo seu celular, com um clique.",
+      "demoTitle": "Veja funcionando",
+      "demoText": "Um telefone com o Tether Link Utility compartilha seus dados móveis, o app de computador se conecta a ele e uma página da web carrega pelo telefone. Demonstração sem som, 30 segundos.",
       "howTitle": "Como funciona",
       "how": [
         "No celular, abra o Tether Link Utility e toque em <strong>START SHARING</strong>.",
