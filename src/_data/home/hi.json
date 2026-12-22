@@ -147,6 +147,18 @@
   },
   "demo": {
     "title": "इसे काम करते देखें",
+    "desktop": {
+      "videoId": "ibRJSPmMISE",
+      "cover": "/desktop-cover-en-2026-12.jpg",
+      "shortVideoId": "hlo_jEGYfxY",
+      "shortCover": "/desktop-short-cover-en-2026-12.jpg",
+      "length": "0:25",
+      "title": "Mac, Windows और Linux पर Tether Link Utility",
+      "shortTitle": "आपका फ़ोन शेयर करता है। आपका कंप्यूटर जुड़ता है।"
+    },
+    "tabsLabel": "वीडियो का प्रकार",
+    "tabDesktop": "डेस्कटॉप क्लाइंट",
+    "tabSingbox": "sing-box",
     "videoId": "866HxsnLb2U",
     "cover": "/demo-cover-en-2026-10.jpg",
     "playLabel": "डेमो वीडियो चलाएं",

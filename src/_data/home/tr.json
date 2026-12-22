@@ -149,6 +149,18 @@
   },
   "demo": {
     "title": "Nasıl çalıştığını gör",
+    "desktop": {
+      "videoId": "Ge2eOeseGbM",
+      "cover": "/desktop-cover-tr-2026-12.jpg",
+      "shortVideoId": "BtWtCXWTxSQ",
+      "shortCover": "/desktop-short-cover-tr-2026-12.jpg",
+      "length": "0:25",
+      "title": "Mac, Windows ve Linux'ta Tether Link Utility",
+      "shortTitle": "Telefon paylaşır. Bilgisayar bağlanır."
+    },
+    "tabsLabel": "Video türü",
+    "tabDesktop": "Masaüstü uygulaması",
+    "tabSingbox": "sing-box",
     "videoId": "Xs4J50JHhZI",
     "cover": "/demo-cover-tr-2026-10.jpg",
     "playLabel": "Tanıtım videosunu oynat",

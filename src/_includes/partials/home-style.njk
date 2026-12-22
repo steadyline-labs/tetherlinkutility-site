@@ -244,8 +244,30 @@
     .video-meta { font-size: 14px; color: var(--muted); }
     .video-guide-link { font-size: 15px; font-weight: 600; color: var(--accent-text); text-decoration: underline; text-underline-offset: 3px; margin-top: 4px; }
     .video-guide-link:hover { color: var(--accent-btn-hover); }
+    .video-card-wide { grid-column: span 2; }
+    .video-panel-title { font-size: 20px; font-weight: 700; margin: 0 0 16px; }
+    .video-panel + .video-panel { margin-top: 40px; }
+    /* Segmented control: only shown once the script has run; without JS both groups stack under their headings. */
+    .video-tabs { display: none; }
+    .video-showcase.has-tabs .video-tabs {
+      display: inline-flex; gap: 4px; padding: 4px; margin: 0 0 24px;
+      background: var(--elevated); border: 1px solid var(--border); border-radius: 999px; max-width: 100%;
+    }
+    .video-tab {
+      font: inherit; font-size: 15px; font-weight: 700; line-height: 1.2; cursor: pointer;
+      color: var(--muted); background: transparent; border: 0; border-radius: 999px; padding: 10px 20px; min-height: 44px;
+    }
+    .video-tab:hover { color: var(--text); }
+    .video-tab[aria-selected="true"] { background: var(--accent-btn); color: #fff; }
+    .video-tab:focus-visible { outline: 2px solid var(--accent-btn); outline-offset: 2px; }
+    /* Both panels share one grid cell so the section keeps the taller height and nothing jumps on switch. */
+    .video-showcase.has-tabs .video-panels { display: grid; }
+    .video-showcase.has-tabs .video-panel { grid-area: 1 / 1; margin-top: 0; min-width: 0; }
+    .video-showcase.has-tabs .video-panel[hidden] { display: block; visibility: hidden; }
+    .video-showcase.has-tabs .video-panel-title { display: none; }
     @media (max-width: 860px) {
       .video-grid { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+      .video-card-wide { grid-column: auto; }
       .video-card-short { width: 100%; max-width: 240px; justify-self: center; }
       .video-sub { margin-bottom: 24px; font-size: 16px; }
     }

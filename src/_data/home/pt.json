@@ -148,6 +148,18 @@
   },
   "demo": {
     "title": "Veja funcionando",
+    "desktop": {
+      "videoId": "ibRJSPmMISE",
+      "cover": "/desktop-cover-en-2026-12.jpg",
+      "shortVideoId": "hlo_jEGYfxY",
+      "shortCover": "/desktop-short-cover-en-2026-12.jpg",
+      "length": "0:25",
+      "title": "Tether Link Utility no Mac, Windows e Linux",
+      "shortTitle": "Seu celular compartilha. Seu computador conecta."
+    },
+    "tabsLabel": "Tipo de vídeo",
+    "tabDesktop": "Cliente para computador",
+    "tabSingbox": "sing-box",
     "videoId": "866HxsnLb2U",
     "cover": "/demo-cover-en-2026-10.jpg",
     "playLabel": "Reproduzir vídeo de demonstração",

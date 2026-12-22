@@ -120,6 +120,39 @@
     <p class="video-sub">{{ h.demo.subtitle }}</p>
 {%- set guideUrl %}{% if collections | hasPost(lang, "socks5-proxy-setup-windows-macos-ios") %}{{ t.prefix }}{% else %}/{% endif %}blog/socks5-proxy-setup-windows-macos-ios.html{% endset %}
 {%- set playIcon %}<span class="video-facade-play" aria-hidden="true"><svg width="60" height="60" viewBox="0 0 60 60"><circle cx="30" cy="30" r="30" fill="rgba(0,0,0,0.6)"/><path d="M24 18l20 12-20 12V18z" fill="#fff"/></svg></span>{% endset %}
+    <div class="video-tabs" role="tablist" aria-label="{{ h.demo.tabsLabel }}">
+      <button type="button" class="video-tab" role="tab" id="demo-tab-desktop" aria-controls="demo-panel-desktop" aria-selected="true">{{ h.demo.tabDesktop }}</button>
+      <button type="button" class="video-tab" role="tab" id="demo-tab-singbox" aria-controls="demo-panel-singbox" aria-selected="false" tabindex="-1">{{ h.demo.tabSingbox }}</button>
+    </div>
+    <div class="video-panels">
+    <div class="video-panel" id="demo-panel-desktop" role="tabpanel" aria-labelledby="demo-tab-desktop">
+      <h3 class="video-panel-title">{{ h.demo.tabDesktop }}</h3>
+      <div class="video-grid">
+        <article class="video-card video-card-wide" aria-labelledby="demo-desktop-title">
+          <div class="video-facade video-card-cover" data-yt-id="{{ h.demo.desktop.videoId }}" data-yt-title="{{ h.demo.desktop.title }}" role="button" tabindex="0" aria-label="{{ h.demo.playLabel }}: {{ h.demo.desktop.title }}, {{ h.demo.desktop.length }}">
+            <img src="{{ h.demo.desktop.cover }}" alt="" loading="lazy" decoding="async" width="1280" height="720" />
+            {{ playIcon | safe }}
+            <span class="video-badge" aria-hidden="true">{{ h.demo.desktop.length }}</span>
+          </div>
+          <div class="video-card-body">
+            <span class="video-label">{{ h.demo.tabDesktop }}</span>
+            <h3 id="demo-desktop-title">{{ h.demo.desktop.title }}</h3>
+          </div>
+        </article>
+        <article class="video-card video-card-short" aria-labelledby="demo-desktop-short-title">
+          <div class="video-facade video-card-cover" data-yt-id="{{ h.demo.desktop.shortVideoId }}" data-yt-title="{{ h.demo.desktop.shortTitle }}" role="button" tabindex="0" aria-label="{{ h.demo.playLabel }}: {{ h.demo.desktop.shortTitle }}, {{ h.demo.desktop.length }}">
+            <img src="{{ h.demo.desktop.shortCover }}" alt="" loading="lazy" decoding="async" width="720" height="1280" />
+            {{ playIcon | safe }}
+            <span class="video-badge" aria-hidden="true">{{ h.demo.desktop.length }}</span>
+          </div>
+          <div class="video-card-body">
+            <h3 id="demo-desktop-short-title">{{ h.demo.desktop.shortTitle }}</h3>
+          </div>
+        </article>
+      </div>
+    </div>
+    <div class="video-panel" id="demo-panel-singbox" role="tabpanel" aria-labelledby="demo-tab-singbox">
+      <h3 class="video-panel-title">{{ h.demo.tabSingbox }}</h3>
     <div class="video-grid">
 {%- for d in [{ key: "windows", anchor: "windows", title: h.demo.windowsTitle, link: h.demo.windowsLink }, { key: "mac", anchor: "macos", title: h.demo.macTitle, link: h.demo.macLink }] %}{% set v = lang | guideVideo(d.key) %}
       <article class="video-card" aria-labelledby="demo-{{ d.key }}-title">
@@ -149,6 +182,8 @@
           <h3 id="demo-short-title">{{ h.demo.shortTitle }}</h3>
         </div>
       </article>
+    </div>
+    </div>
     </div>
   </section>
 

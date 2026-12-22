@@ -4,6 +4,7 @@
     // YouTube until the visitor clicks. The player then comes from youtube-nocookie.com.
     // Markup: .video-facade[data-yt-id][data-yt-title] (home demo, guide videos).
     document.querySelectorAll('.video-facade[data-yt-id]').forEach(function (el) {
+      var saved = { html: el.innerHTML, label: el.getAttribute('aria-label') };
       function play() {
         var id = el.getAttribute('data-yt-id');
         var iframe = document.createElement('iframe');
@@ -17,10 +18,20 @@
         el.removeAttribute('tabindex');
         el.removeAttribute('aria-label');
       }
-      el.addEventListener('click', play, { once: true });
+      function arm() { el.addEventListener('click', play, { once: true }); }
+      arm();
       el.addEventListener('keydown', function (e) {
         if (el.querySelector('iframe')) return;
         if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); play(); }
+      });
+      // Put the poster back (stops the player); used when the visitor switches video group.
+      el.addEventListener('video-facade-reset', function () {
+        if (!el.querySelector('iframe')) return;
+        el.innerHTML = saved.html;
+        el.setAttribute('role', 'button');
+        el.setAttribute('tabindex', '0');
+        if (saved.label) el.setAttribute('aria-label', saved.label);
+        arm();
       });
     });
   }());

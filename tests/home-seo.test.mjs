@@ -183,10 +183,20 @@ for (const lang of LANGS) {
   test(`home ${prefix(lang)}: one VideoObject per video on the page (demo Short + Windows and Mac how-tos)`, () => {
     const html = read(prefix(lang));
     const ids = [...html.matchAll(/data-yt-id="([^"]+)"/g)].map((m) => m[1]);
-    assert.equal(ids.length, 3, "three videos in #demo");
+    assert.equal(ids.length, 5, "five videos in #demo (two desktop client, three sing-box)");
+    // The two desktop client videos are Unlisted, so they carry no VideoObject.
+    const desktop = lang === "tr" ? ["Ge2eOeseGbM", "BtWtCXWTxSQ"] : ["ibRJSPmMISE", "hlo_jEGYfxY"];
+    assert.deepEqual(ids.slice(0, 2), desktop, "desktop client videos come first");
     const v = ldFind(jsonLd(html), "VideoObject");
-    assert.deepEqual(v.map((b) => b.embedUrl).sort(), ids.map((id) => `https://www.youtube.com/embed/${id}`).sort());
+    assert.deepEqual(v.map((b) => b.embedUrl).sort(), ids.slice(2).map((id) => `https://www.youtube.com/embed/${id}`).sort());
     const cover = (html.match(/<img src="(\/demo-cover-[^"]+)"/) || [])[1];
+    const seg = html.match(/<div class="video-tabs" role="tablist"[\s\S]*?<\/div>/);
+    assert.ok(seg, "segmented control");
+    assert.equal((seg[0].match(/role="tab"/g) || []).length, 2);
+    assert.match(seg[0], /id="demo-tab-desktop"[^>]*aria-controls="demo-panel-desktop"[^>]*aria-selected="true"/);
+    assert.match(seg[0], /id="demo-tab-singbox"[^>]*aria-controls="demo-panel-singbox"[^>]*aria-selected="false"/);
+    assert.match(html, /id="demo-panel-desktop" role="tabpanel" aria-labelledby="demo-tab-desktop"/);
+    assert.match(html, /id="demo-panel-singbox" role="tabpanel" aria-labelledby="demo-tab-singbox"/);
     const demo = v.find((b) => [].concat(b.thumbnailUrl).includes(`${SITE_URL}${cover}`));
     assert.ok(cover && demo, `a VideoObject thumbnailUrl has ${cover}`);
   });

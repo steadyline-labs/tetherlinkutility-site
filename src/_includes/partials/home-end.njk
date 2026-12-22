@@ -60,6 +60,44 @@
   }());
 </script>
 {% include "partials/video-facade-script.njk" %}
+<script>
+  (function () {
+    // Segmented control for the #demo videos (desktop client / sing-box). Without JS both groups stay
+    // visible, stacked under their headings.
+    var section = document.getElementById('demo');
+    if (!section) return;
+    var tabs = Array.prototype.slice.call(section.querySelectorAll('[role="tab"]'));
+    if (!tabs.length) return;
+    section.classList.add('has-tabs');
+    function select(tab, focus) {
+      tabs.forEach(function (t) {
+        var on = t === tab;
+        var panel = document.getElementById(t.getAttribute('aria-controls'));
+        t.setAttribute('aria-selected', on ? 'true' : 'false');
+        t.tabIndex = on ? 0 : -1;
+        panel.hidden = !on;
+        if (on) panel.removeAttribute('inert'); else {
+          panel.setAttribute('inert', '');
+          panel.querySelectorAll('.video-facade').forEach(function (f) { f.dispatchEvent(new Event('video-facade-reset')); });
+        }
+      });
+      if (focus) tab.focus();
+    }
+    tabs.forEach(function (tab, i) {
+      tab.addEventListener('click', function () { select(tab, false); });
+      tab.addEventListener('keydown', function (e) {
+        var n = null;
+        if (e.key === 'ArrowRight' || e.key === 'ArrowDown') n = tabs[(i + 1) % tabs.length];
+        else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') n = tabs[(i - 1 + tabs.length) % tabs.length];
+        else if (e.key === 'Home') n = tabs[0];
+        else if (e.key === 'End') n = tabs[tabs.length - 1];
+        if (n) { e.preventDefault(); select(n, true); }
+      });
+    });
+    select(tabs[0], false);
+  }());
+</script>
+
 
 </body>
 </html>
