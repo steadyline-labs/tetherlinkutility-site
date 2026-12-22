@@ -140,8 +140,9 @@ export default function (eleventyConfig) {
         langs = languages.filter(blogLang);
         path = "blog/";
       } else if (p.data.altPath) {
-        // A page built once per language under the same path (e.g. downloads/).
-        langs = languages;
+        // A page built once per language under the same path (e.g. downloads/), or only in the
+        // languages listed in its `altLangs` (e.g. download/).
+        langs = p.data.altLangs || languages;
         path = p.data.altPath;
       } else return null;
       if (langs.length < 2) return null;

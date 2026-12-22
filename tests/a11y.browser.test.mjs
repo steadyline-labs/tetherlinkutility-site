@@ -7,6 +7,7 @@ import fs from "node:fs";
 import { createRequire } from "node:module";
 import { LANGS, prefix, GUIDES } from "./lib/site.mjs";
 import { launch, skipBrowser } from "./lib/browser.mjs";
+import site from "../src/_data/site.json" with { type: "json" };
 
 const AXE = fs.readFileSync(createRequire(import.meta.url).resolve("axe-core/axe.min.js"), "utf8");
 const PAGES = [
@@ -17,6 +18,8 @@ const PAGES = [
   `/blog/${GUIDES[0]}`, `/tr/blog/${GUIDES[0]}`,
   "/blog/jio-hotspot-data-limit.html", "/tr/blog/turkcell-hotspot-data-limit.html",
   "/blog/",
+  // Desktop app page, built only once site.desktopAppLive is true.
+  ...(site.desktopAppLive ? ["/download/", "/tr/download/", "/es/download/", "/hi/download/", "/pt/download/"] : []),
 ];
 const VIEWPORTS = [
   { name: "desktop", width: 1280, height: 900, mobile: false },

@@ -1,0 +1,113 @@
+---js
+// Desktop app download page: /download/ in every site language.
+// Version, date and files come from src/_data/desktopApp.json ("size" in bytes, 0 = not shown;
+// "sha256" empty = not shown); page texts from i18n[lang].desktopApp.
+// Gated by site.desktopAppLive: while it is false no file is written, the page is not in sitemap.xml
+// or llms.txt, and nothing links to it. The older desktop scripts stay on /downloads/ (src/downloads.njk).
+const pagination = { data: "desktopApp.languages", size: 1, alias: "lang", addAllPagesToCollections: true };
+const permalink = (data) => (data.site.desktopAppLive ? `${data.i18n[data.lang].prefix}download/index.html` : false);
+const altPath = "download/";
+const eleventyComputed = {
+  // Read by the sitemapEntries filter: only listed once the page is live, with en + tr alternates.
+  sitemap: (data) => (data.site.desktopAppLive ? { order: 3, lastmod: data.desktopApp.date, changefreq: "weekly", priority: "0.6" } : null),
+  altLangs: (data) => data.desktopApp.languages,
+};
+---
+{%- set t = i18n[lang] -%}
+{%- set da = t.desktopApp -%}
+{%- set blogPrefix = t.prefix if (collections | hasBlog(lang)) else i18n[t.blogLang or "en"].prefix -%}
+{%- set navMode = "desktopApp" -%}
+{%- set pageUrl = site.url + t.prefix + "download/" -%}
+<!DOCTYPE html>
+<html lang="{{ t.hreflang or lang }}">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="{{ pageUrl }}" />
+{% for l in desktopApp.languages %}  <link rel="alternate" hreflang="{{ i18n[l].hreflang or l }}" href="{{ site.url }}{{ i18n[l].prefix }}download/" />
+{% endfor %}  <link rel="alternate" hreflang="x-default" href="{{ site.url }}/download/" />
+  <title>{{ da.metaTitle }}</title>
+  <meta name="description" content="{{ da.metaDescription }}">
+
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/favicon.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Tether Link Utility">
+  <meta property="og:url" content="{{ pageUrl }}">
+  <meta property="og:locale" content="{{ t.ogLocale }}">
+  <meta property="og:title" content="{{ da.metaTitle }}">
+  <meta property="og:description" content="{{ da.metaDescription }}">
+  <meta property="og:image" content="{{ site.url }}/og-image{% if lang != "en" %}-{{ lang }}{% endif %}.png">
+
+  <style>
+{% include "partials/site-chrome-style.njk" %}
+{% include "partials/read-base-style.njk" %}
+{% include "partials/downloads-style.njk" %}
+    main .dl-btns { display: flex; flex-wrap: wrap; gap: 12px; }
+    .dl-size { font-weight: 400; margin-left: 6px; }
+    .dl-first { margin: 16px 0 0; padding: 14px 18px; border: 1px solid var(--border); border-radius: 12px; }
+    main .dl-first h3 { margin-top: 0; }
+    main .dl-first ul { margin-bottom: 0; }
+    main .dl-sums { font-size: 13px; color: var(--dim); word-break: break-all; }
+  </style>
+</head>
+<body>
+
+{% include "partials/site-nav.njk" %}
+
+<main>
+  <h1>{{ da.title }}</h1>
+  <p class="dl-intro">{{ da.intro }}</p>
+
+  <h2>{{ da.howTitle }}</h2>
+  <ol class="dl-steps">
+{% for s in da.how %}    <li>{{ s | safe }}</li>
+{% endfor %}  </ol>
+
+  <h2>{{ da.factsTitle }}</h2>
+  <ul>
+{% for f in da.facts %}    <li>{{ f | safe }}</li>
+{% endfor %}  </ul>
+
+  <p class="dl-meta">{{ da.version }} <span class="dl-version">{{ desktopApp.version }}</span> &middot; {{ da.released }} {{ desktopApp.date | displayDate(lang) }}</p>
+{% for p in desktopApp.platforms %}{% set pt = da.platforms[p.id] %}
+  <section class="dl-card" id="{{ p.id }}" aria-labelledby="{{ p.id }}-title">
+    <h2 id="{{ p.id }}-title">{{ p.name }}</h2>
+    <p class="dl-need"><strong>{{ da.works }}:</strong> {{ pt.works }}</p>
+    <div class="dl-btns">
+{% for f in p.files %}      <a class="dl-btn" href="{{ f.url }}" download>{% if p.files | length > 1 %}{{ da.downloadType | replace("{type}", f.label) }}{% else %}{{ da.downloadFor | replace("{name}", p.name) }}{% endif %}{% if f.size %}<span class="dl-size">({{ (f.size / 1000000) | round(1) }} {{ da.mb }})</span>{% endif %}</a>
+{% endfor %}    </div>
+    <h3>{{ da.install }}</h3>
+{% if p.id == "linux" %}    <ul class="dl-steps">
+{% for f in p.files %}      <li>{{ (pt.stepsAppImage if f.type == "appimage" else pt.stepsDeb) | replace("{file}", f.file) | safe }}</li>
+{% endfor %}    </ul>
+{% else %}    <ol class="dl-steps">
+{% for s in pt.steps %}      <li>{{ s | safe }}</li>
+{% endfor %}    </ol>
+{% endif %}
+{#- Unsigned builds only: remove this block (and the "unsigned" texts in i18n.json) once the builds are signed. -#}
+{% if pt.unsigned | length %}    <div class="dl-first dl-unsigned">
+      <h3>{{ da.firstOpen }}</h3>
+      <ul>
+{% for s in pt.unsigned %}        <li>{{ s | safe }}</li>
+{% endfor %}      </ul>
+    </div>
+{% endif %}
+{#- End of the unsigned-build block. #}
+    <p class="dl-need">{{ pt.permission | safe }}</p>
+{% set sums = p.files | selectattr("sha256") %}{% if sums | length %}    <p class="dl-sums">{{ da.checksum }}:{% for f in sums %}<br>{{ f.file }}: <code>{{ f.sha256 }}</code>{% endfor %}</p>
+{% endif %}  </section>
+{% endfor %}
+  <p class="dl-sums">{{ da.sums | replace("{url}", desktopApp.sumsUrl) | safe }}</p>
+
+  <h2>{{ da.olderTitle }}</h2>
+  <p>{{ da.older | replace("{url}", t.prefix + "downloads/") | safe }}</p>
+</main>
+
+{% include "partials/site-footer.njk" %}
+
+{% include "partials/site-nav-script.njk" %}
+</body>
+</html>

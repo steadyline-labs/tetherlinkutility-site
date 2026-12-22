@@ -7,6 +7,7 @@
   "playUrl": "https://play.google.com/store/apps/details?id=com.alparslan.tetherlinkutility",
   "appStoreUrl": "https://apps.apple.com/app/id6821497184",
   "iosLive": true,
+  "desktopAppLive": true,
   "twitter": "steadylinelabs_",
   "languages": ["en", "es", "hi", "pt", "tr"]
 }

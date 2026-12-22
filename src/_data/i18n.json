@@ -115,6 +115,67 @@
       "ios": "iPhone or iPad: App Store",
       "android": "Android: Google Play",
       "fallback": "We could not tell which device this is. Pick your store:"
+    },
+    "desktopApp": {
+      "metaTitle": "Desktop app for Mac, Windows and Linux: Tether Link Utility",
+      "metaDescription": "Free Tether Link Utility app for your computer. Connect your Mac, Windows or Linux computer to your phone's shared mobile data in one click, and put its settings back with one more.",
+      "title": "Tether Link Utility for your computer",
+      "intro": "A free app for Mac, Windows and Linux that connects your computer to the mobile data your phone shares, in one click.",
+      "howTitle": "How it works",
+      "how": [
+        "On the phone, open Tether Link Utility and tap <strong>START SHARING</strong>.",
+        "On the computer, join the phone's Wi-Fi and open the Tether Link Utility app. It finds the phone by itself.",
+        "Click <strong>Connect</strong>. Your computer now uses the phone's mobile data.",
+        "When you are done, click <strong>Disconnect</strong>. The app puts your computer's settings back the way they were."
+      ],
+      "factsTitle": "Good to know",
+      "facts": [
+        "The desktop app is free and shows no ads.",
+        "Your phone app's plan sets how many devices can connect: Free allows 1 device at a time, Pro allows 5.",
+        "In <strong>Whole computer</strong> mode every app on the computer uses the phone's connection."
+      ],
+      "version": "Version",
+      "released": "Released",
+      "downloadFor": "Download for {name}",
+      "downloadType": "Download {type}",
+      "mb": "MB",
+      "works": "Works on",
+      "install": "How to install",
+      "firstOpen": "First time you open it",
+      "checksum": "SHA-256 checksum",
+      "platforms": {
+        "macos": {
+          "works": "Mac with Apple silicon or Intel, macOS 13 or newer.",
+          "steps": [
+            "Open the downloaded <code>.dmg</code> file.",
+            "Drag <strong>Tether Link Utility</strong> into the <strong>Applications</strong> folder.",
+            "Open Tether Link Utility from Applications."
+          ],
+          "unsigned": [],
+          "permission": "<strong>Whole computer</strong> mode asks for your Mac password, because it sets up a network connection for the whole computer."
+        },
+        "windows": {
+          "works": "Windows 10 and Windows 11, 64-bit.",
+          "steps": [
+            "Run the downloaded setup file.",
+            "Follow the setup steps, then open Tether Link Utility from the Start menu."
+          ],
+          "unsigned": [
+            "The Windows app is not code-signed yet, so Windows SmartScreen may warn you. If you see <strong>Windows protected your PC</strong>, click <strong>More info</strong>, then <strong>Run anyway</strong>."
+          ],
+          "permission": "<strong>Whole computer</strong> mode asks for administrator permission: click <strong>Yes</strong> when Windows asks."
+        },
+        "linux": {
+          "works": "Linux x86_64 (64-bit) with WebKitGTK 4.1, for example Ubuntu 22.04 or newer, Debian 12 or newer, or Fedora. AppImage works on most systems; use the .deb on Ubuntu and Debian.",
+          "stepsAppImage": "<strong>AppImage</strong> (works on most systems): right-click the file, open <strong>Properties &gt; Permissions</strong> and turn on <strong>Allow executing file as program</strong> (or in a terminal type <code>chmod +x {file}</code>). Then double-click it to run.",
+          "stepsDeb": "<strong>.deb</strong> (Ubuntu, Debian and similar): in a terminal, in the folder with the file, type <code>sudo apt install ./{file}</code>. Then open Tether Link Utility from your apps.",
+          "unsigned": [],
+          "permission": "<strong>Whole computer</strong> mode asks for your password."
+        }
+      },
+      "olderTitle": "Looking for the setup file or scripts?",
+      "older": "The earlier Windows setup file and the Mac and Linux scripts are still on the <a href=\"{url}\">Downloads page</a>.",
+      "sums": "All checksums: <a href=\"{url}\">SHA256SUMS</a>"
     }
   },
   "tr": {
@@ -228,6 +289,67 @@
       "ios": "iPhone veya iPad: App Store",
       "android": "Android: Google Play",
       "fallback": "Hangi cihaz olduğunu anlayamadık. Mağazanı seç:"
+    },
+    "desktopApp": {
+      "metaTitle": "Mac, Windows ve Linux için bilgisayar uygulaması: Tether Link Utility",
+      "metaDescription": "Bilgisayarınız için ücretsiz Tether Link Utility uygulaması. Mac, Windows veya Linux bilgisayarınızı tek tıkla telefonunuzun paylaştığı mobil veriye bağlayın, tek tıkla da ayarlarını geri alın.",
+      "title": "Bilgisayarınız için Tether Link Utility",
+      "intro": "Bilgisayarınızı telefonunuzun paylaştığı mobil veriye tek tıkla bağlayan, Mac, Windows ve Linux için ücretsiz uygulama.",
+      "howTitle": "Nasıl çalışır",
+      "how": [
+        "Telefonda Tether Link Utility'yi açın ve <strong>PAYLAŞIMI BAŞLAT</strong>'a dokunun.",
+        "Bilgisayarda telefonun Wi-Fi ağına bağlanın ve Tether Link Utility uygulamasını açın. Uygulama telefonu kendisi bulur.",
+        "<strong>Bağlan</strong>'a tıklayın. Bilgisayarınız artık telefonun mobil verisini kullanır.",
+        "İşiniz bitince <strong>Bağlantıyı kes</strong>'e tıklayın. Uygulama bilgisayarınızın ayarlarını eski haline getirir."
+      ],
+      "factsTitle": "Bilmeniz gerekenler",
+      "facts": [
+        "Bilgisayar uygulaması ücretsizdir ve reklam göstermez.",
+        "Kaç cihazın bağlanabileceğini telefondaki uygulamanın planı belirler: Ücretsiz planda aynı anda 1 cihaz, Pro'da 5 cihaz.",
+        "<strong>Tüm bilgisayar</strong> modunda bilgisayardaki bütün uygulamalar telefonun bağlantısını kullanır."
+      ],
+      "version": "Sürüm",
+      "released": "Yayın tarihi",
+      "downloadFor": "{name} için indirin",
+      "downloadType": "{type} dosyasını indirin",
+      "mb": "MB",
+      "works": "Desteklenen sistemler",
+      "install": "Nasıl kurulur",
+      "firstOpen": "İlk açılışta",
+      "checksum": "SHA-256 sağlama değeri",
+      "platforms": {
+        "macos": {
+          "works": "Apple silicon veya Intel işlemcili Mac, macOS 13 veya üstü.",
+          "steps": [
+            "İndirdiğiniz <code>.dmg</code> dosyasını açın.",
+            "<strong>Tether Link Utility</strong>'yi <strong>Uygulamalar</strong> klasörüne sürükleyin.",
+            "Tether Link Utility'yi Uygulamalar klasöründen açın."
+          ],
+          "unsigned": [],
+          "permission": "<strong>Tüm bilgisayar</strong> modu Mac şifrenizi ister, çünkü bilgisayarın tamamı için bir ağ bağlantısı kurar."
+        },
+        "windows": {
+          "works": "Windows 10 ve Windows 11, 64 bit.",
+          "steps": [
+            "İndirdiğiniz kurulum dosyasını çalıştırın.",
+            "Kurulum adımlarını izleyin, sonra Tether Link Utility'yi Başlat menüsünden açın."
+          ],
+          "unsigned": [
+            "Windows uygulaması henüz kod imzalı değildir, bu yüzden Windows SmartScreen uyarı verebilir. <strong>Windows bilgisayarınızı korudu</strong> uyarısını görürseniz <strong>Ek bilgi</strong>'ye, sonra <strong>Yine de çalıştır</strong>'a tıklayın."
+          ],
+          "permission": "<strong>Tüm bilgisayar</strong> modu yönetici izni ister: Windows sorduğunda <strong>Evet</strong>'e tıklayın."
+        },
+        "linux": {
+          "works": "Linux x86_64 (64 bit), WebKitGTK 4.1 ile; örneğin Ubuntu 22.04 veya üstü, Debian 12 veya üstü ya da Fedora. AppImage çoğu sistemde çalışır; Ubuntu ve Debian için .deb dosyasını kullanın.",
+          "stepsAppImage": "<strong>AppImage</strong> (çoğu sistemde çalışır): dosyaya sağ tıklayın, <strong>Özellikler &gt; İzinler</strong>'i açın ve dosyanın program olarak çalıştırılmasına izin verin (ya da terminalde <code>chmod +x {file}</code> yazın). Sonra dosyaya çift tıklayarak çalıştırın.",
+          "stepsDeb": "<strong>.deb</strong> (Ubuntu, Debian ve benzerleri): terminalde dosyanın bulunduğu klasörde <code>sudo apt install ./{file}</code> yazın. Sonra Tether Link Utility'yi uygulamalarınızın arasından açın.",
+          "unsigned": [],
+          "permission": "<strong>Tüm bilgisayar</strong> modu şifrenizi ister."
+        }
+      },
+      "olderTitle": "Kurulum dosyasını veya betikleri mi arıyorsunuz?",
+      "older": "Önceki Windows kurulum dosyası ile Mac ve Linux betikleri hâlâ <a href=\"{url}\">İndirmeler sayfasında</a>.",
+      "sums": "Tüm sağlama değerleri: <a href=\"{url}\">SHA256SUMS</a>"
     }
   },
   "hi": {
@@ -341,6 +463,67 @@
       "ios": "iPhone या iPad: App Store",
       "android": "Android: Google Play",
       "fallback": "हम पहचान नहीं पाए कि यह कौन सा डिवाइस है। अपना स्टोर चुनें:"
+    },
+    "desktopApp": {
+      "metaTitle": "Mac, Windows और Linux के लिए कंप्यूटर ऐप: Tether Link Utility",
+      "metaDescription": "आपके कंप्यूटर के लिए मुफ़्त Tether Link Utility ऐप। अपने Mac, Windows या Linux कंप्यूटर को फ़ोन के शेयर किए मोबाइल डेटा से एक क्लिक में जोड़ें, और एक क्लिक में उसकी सेटिंग वापस पहले जैसी करें।",
+      "title": "आपके कंप्यूटर के लिए Tether Link Utility",
+      "intro": "Mac, Windows और Linux के लिए एक मुफ़्त ऐप, जो आपके कंप्यूटर को फ़ोन के शेयर किए मोबाइल डेटा से एक क्लिक में जोड़ता है।",
+      "howTitle": "यह कैसे काम करता है",
+      "how": [
+        "फ़ोन पर Tether Link Utility खोलें और <strong>START SHARING</strong> पर टैप करें।",
+        "कंप्यूटर पर फ़ोन के Wi-Fi से जुड़ें और Tether Link Utility ऐप खोलें। ऐप फ़ोन को खुद ढूँढ लेता है।",
+        "<strong>Connect</strong> पर क्लिक करें। अब आपका कंप्यूटर फ़ोन का मोबाइल डेटा इस्तेमाल करता है।",
+        "काम पूरा होने पर <strong>Disconnect</strong> पर क्लिक करें। ऐप आपके कंप्यूटर की सेटिंग वैसी ही कर देता है जैसी पहले थी।"
+      ],
+      "factsTitle": "जानने लायक बातें",
+      "facts": [
+        "कंप्यूटर ऐप मुफ़्त है और विज्ञापन नहीं दिखाता।",
+        "कितने डिवाइस जुड़ सकते हैं, यह फ़ोन ऐप के प्लान से तय होता है: Free में एक समय पर 1 डिवाइस, Pro में 5।",
+        "<strong>Whole computer</strong> मोड में कंप्यूटर के सभी ऐप फ़ोन के कनेक्शन का इस्तेमाल करते हैं।"
+      ],
+      "version": "वर्शन",
+      "released": "जारी होने की तारीख",
+      "downloadFor": "{name} के लिए डाउनलोड करें",
+      "downloadType": "{type} डाउनलोड करें",
+      "mb": "MB",
+      "works": "किन सिस्टम पर चलता है",
+      "install": "इंस्टॉल कैसे करें",
+      "firstOpen": "पहली बार खोलते समय",
+      "checksum": "SHA-256 चेकसम",
+      "sums": "सभी चेकसम: <a href=\"{url}\">SHA256SUMS</a>",
+      "platforms": {
+        "macos": {
+          "works": "Apple silicon या Intel वाला Mac, macOS 13 या नया।",
+          "steps": [
+            "डाउनलोड की गई <code>.dmg</code> फ़ाइल खोलें।",
+            "<strong>Tether Link Utility</strong> को <strong>Applications</strong> फ़ोल्डर में खींचकर डालें।",
+            "Applications से Tether Link Utility खोलें।"
+          ],
+          "unsigned": [],
+          "permission": "<strong>Whole computer</strong> मोड आपके Mac का पासवर्ड माँगता है, क्योंकि यह पूरे कंप्यूटर के लिए नेटवर्क कनेक्शन सेट करता है।"
+        },
+        "windows": {
+          "works": "Windows 10 और Windows 11, 64-बिट।",
+          "steps": [
+            "डाउनलोड की गई सेटअप फ़ाइल चलाएँ।",
+            "सेटअप के चरण पूरे करें, फिर Start मेन्यू से Tether Link Utility खोलें।"
+          ],
+          "unsigned": [
+            "Windows ऐप पर अभी कोड-साइनिंग नहीं है, इसलिए Windows SmartScreen चेतावनी दिखा सकता है। अगर <strong>Windows protected your PC</strong> दिखे, तो <strong>More info</strong> पर क्लिक करें, फिर <strong>Run anyway</strong> पर।"
+          ],
+          "permission": "<strong>Whole computer</strong> मोड एडमिनिस्ट्रेटर की अनुमति माँगता है: Windows पूछे तो <strong>Yes</strong> पर क्लिक करें।"
+        },
+        "linux": {
+          "works": "WebKitGTK 4.1 वाला Linux x86_64 (64-बिट), जैसे Ubuntu 22.04 या नया, Debian 12 या नया, या Fedora। AppImage ज़्यादातर सिस्टम पर चलता है; Ubuntu और Debian पर .deb इस्तेमाल करें।",
+          "stepsAppImage": "<strong>AppImage</strong> (ज़्यादातर सिस्टम पर चलता है): फ़ाइल पर राइट-क्लिक करें, <strong>Properties &gt; Permissions</strong> खोलें और फ़ाइल को प्रोग्राम की तरह चलाने की अनुमति दें (या टर्मिनल में <code>chmod +x {file}</code> लिखें)। फिर डबल-क्लिक करके चलाएँ।",
+          "stepsDeb": "<strong>.deb</strong> (Ubuntu, Debian और इसी तरह के सिस्टम): टर्मिनल में फ़ाइल वाले फ़ोल्डर में <code>sudo apt install ./{file}</code> लिखें। फिर अपने ऐप्स में से Tether Link Utility खोलें।",
+          "unsigned": [],
+          "permission": "<strong>Whole computer</strong> मोड आपका पासवर्ड माँगता है।"
+        }
+      },
+      "olderTitle": "सेटअप फ़ाइल या स्क्रिप्ट ढूँढ रहे हैं?",
+      "older": "पहले वाली Windows सेटअप फ़ाइल और Mac व Linux की स्क्रिप्ट अब भी <a href=\"{url}\">डाउनलोड पेज</a> पर हैं।"
     }
   },
   "es": {
@@ -458,6 +641,67 @@
       "ios": "iPhone o iPad: App Store",
       "android": "Android: Google Play",
       "fallback": "No pudimos saber qué dispositivo es. Elige tu tienda:"
+    },
+    "desktopApp": {
+      "metaTitle": "App de escritorio para Mac, Windows y Linux: Tether Link Utility",
+      "metaDescription": "App gratuita de Tether Link Utility para tu computadora. Conecta tu Mac, Windows o Linux a los datos móviles que comparte tu teléfono con un clic, y devuelve su configuración con otro.",
+      "title": "Tether Link Utility para tu computadora",
+      "intro": "Una app gratuita para Mac, Windows y Linux que conecta tu computadora a los datos móviles que comparte tu teléfono, con un clic.",
+      "howTitle": "Cómo funciona",
+      "how": [
+        "En el teléfono, abre Tether Link Utility y toca <strong>START SHARING</strong>.",
+        "En la computadora, únete al Wi-Fi del teléfono y abre la app Tether Link Utility. Encuentra el teléfono sola.",
+        "Haz clic en <strong>Connect</strong>. Tu computadora ya usa los datos móviles del teléfono.",
+        "Al terminar, haz clic en <strong>Disconnect</strong>. La app devuelve la configuración de tu computadora a como estaba."
+      ],
+      "factsTitle": "Conviene saber",
+      "facts": [
+        "La app de escritorio es gratuita y no muestra anuncios.",
+        "El plan de la app del teléfono define cuántos dispositivos pueden conectarse: Free permite 1 dispositivo a la vez, Pro permite 5.",
+        "En el modo <strong>Whole computer</strong> todas las apps de la computadora usan la conexión del teléfono."
+      ],
+      "version": "Versión",
+      "released": "Publicada",
+      "downloadFor": "Descargar para {name}",
+      "downloadType": "Descargar {type}",
+      "mb": "MB",
+      "works": "Funciona en",
+      "install": "Cómo instalar",
+      "firstOpen": "La primera vez que la abras",
+      "checksum": "Suma de verificación SHA-256",
+      "sums": "Todas las sumas: <a href=\"{url}\">SHA256SUMS</a>",
+      "platforms": {
+        "macos": {
+          "works": "Mac con Apple silicon o Intel, macOS 13 o posterior.",
+          "steps": [
+            "Abre el archivo <code>.dmg</code> descargado.",
+            "Arrastra <strong>Tether Link Utility</strong> a la carpeta <strong>Aplicaciones</strong>.",
+            "Abre Tether Link Utility desde Aplicaciones."
+          ],
+          "unsigned": [],
+          "permission": "El modo <strong>Whole computer</strong> pide la contraseña de tu Mac, porque configura una conexión de red para toda la computadora."
+        },
+        "windows": {
+          "works": "Windows 10 y Windows 11, 64 bits.",
+          "steps": [
+            "Ejecuta el archivo de instalación descargado.",
+            "Sigue los pasos de instalación y abre Tether Link Utility desde el menú Inicio."
+          ],
+          "unsigned": [
+            "La app de Windows aún no tiene firma de código, así que Windows SmartScreen puede mostrar una advertencia. Si ves <strong>Windows protegió su PC</strong>, haz clic en <strong>Más información</strong> y luego en <strong>Ejecutar de todas formas</strong>."
+          ],
+          "permission": "El modo <strong>Whole computer</strong> pide permiso de administrador: haz clic en <strong>Sí</strong> cuando Windows pregunte."
+        },
+        "linux": {
+          "works": "Linux x86_64 (64 bits) con WebKitGTK 4.1, por ejemplo Ubuntu 22.04 o posterior, Debian 12 o posterior, o Fedora. El AppImage funciona en la mayoría de los sistemas; en Ubuntu y Debian usa el .deb.",
+          "stepsAppImage": "<strong>AppImage</strong> (funciona en la mayoría de los sistemas): haz clic derecho en el archivo, abre <strong>Propiedades &gt; Permisos</strong> y activa <strong>Permitir ejecutar el archivo como un programa</strong> (o en una terminal escribe <code>chmod +x {file}</code>). Luego haz doble clic para ejecutarlo.",
+          "stepsDeb": "<strong>.deb</strong> (Ubuntu, Debian y similares): en una terminal, en la carpeta del archivo, escribe <code>sudo apt install ./{file}</code>. Luego abre Tether Link Utility desde tus aplicaciones.",
+          "unsigned": [],
+          "permission": "El modo <strong>Whole computer</strong> pide tu contraseña."
+        }
+      },
+      "olderTitle": "¿Buscas el archivo de instalación o los scripts?",
+      "older": "El instalador anterior de Windows y los scripts para Mac y Linux siguen en la <a href=\"{url}\">página de Descargas</a>."
     }
   },
   "pt": {
@@ -574,6 +818,67 @@
       "ios": "iPhone ou iPad: App Store",
       "android": "Android: Google Play",
       "fallback": "Não conseguimos identificar o dispositivo. Escolha sua loja:"
+    },
+    "desktopApp": {
+      "metaTitle": "App para computador Mac, Windows e Linux: Tether Link Utility",
+      "metaDescription": "App gratuito do Tether Link Utility para o seu computador. Conecte seu Mac, Windows ou Linux aos dados móveis que o celular compartilha com um clique e restaure as configurações com outro.",
+      "title": "Tether Link Utility para o seu computador",
+      "intro": "Um app gratuito para Mac, Windows e Linux que conecta o computador aos dados móveis compartilhados pelo seu celular, com um clique.",
+      "howTitle": "Como funciona",
+      "how": [
+        "No celular, abra o Tether Link Utility e toque em <strong>START SHARING</strong>.",
+        "No computador, entre no Wi-Fi do celular e abra o app Tether Link Utility. Ele encontra o celular sozinho.",
+        "Clique em <strong>Connect</strong>. Seu computador passa a usar os dados móveis do celular.",
+        "Ao terminar, clique em <strong>Disconnect</strong>. O app devolve as configurações do computador ao que eram."
+      ],
+      "factsTitle": "Bom saber",
+      "facts": [
+        "O app para computador é gratuito e não mostra anúncios.",
+        "O plano do app no celular define quantos dispositivos podem se conectar: Free permite 1 dispositivo por vez, Pro permite 5.",
+        "No modo <strong>Whole computer</strong>, todos os apps do computador usam a conexão do celular."
+      ],
+      "version": "Versão",
+      "released": "Lançada em",
+      "downloadFor": "Baixar para {name}",
+      "downloadType": "Baixar {type}",
+      "mb": "MB",
+      "works": "Funciona em",
+      "install": "Como instalar",
+      "firstOpen": "Na primeira vez que abrir",
+      "checksum": "Checksum SHA-256",
+      "sums": "Todos os checksums: <a href=\"{url}\">SHA256SUMS</a>",
+      "platforms": {
+        "macos": {
+          "works": "Mac com Apple silicon ou Intel, macOS 13 ou mais recente.",
+          "steps": [
+            "Abra o arquivo <code>.dmg</code> baixado.",
+            "Arraste o <strong>Tether Link Utility</strong> para a pasta <strong>Aplicativos</strong>.",
+            "Abra o Tether Link Utility pela pasta Aplicativos."
+          ],
+          "unsigned": [],
+          "permission": "O modo <strong>Whole computer</strong> pede a senha do seu Mac, porque configura uma conexão de rede para o computador inteiro."
+        },
+        "windows": {
+          "works": "Windows 10 e Windows 11, 64 bits.",
+          "steps": [
+            "Execute o arquivo de instalação baixado.",
+            "Siga os passos da instalação e abra o Tether Link Utility pelo menu Iniciar."
+          ],
+          "unsigned": [
+            "O app para Windows ainda não tem assinatura de código, então o Windows SmartScreen pode exibir um aviso. Se aparecer <strong>O Windows protegeu o computador</strong>, clique em <strong>Mais informações</strong> e depois em <strong>Executar assim mesmo</strong>."
+          ],
+          "permission": "O modo <strong>Whole computer</strong> pede permissão de administrador: clique em <strong>Sim</strong> quando o Windows perguntar."
+        },
+        "linux": {
+          "works": "Linux x86_64 (64 bits) com WebKitGTK 4.1, por exemplo Ubuntu 22.04 ou mais recente, Debian 12 ou mais recente, ou Fedora. O AppImage funciona na maioria dos sistemas; no Ubuntu e no Debian use o .deb.",
+          "stepsAppImage": "<strong>AppImage</strong> (funciona na maioria dos sistemas): clique com o botão direito no arquivo, abra <strong>Propriedades &gt; Permissões</strong> e ative <strong>Permitir execução do arquivo como programa</strong> (ou, no terminal, digite <code>chmod +x {file}</code>). Depois dê dois cliques para executar.",
+          "stepsDeb": "<strong>.deb</strong> (Ubuntu, Debian e similares): no terminal, na pasta do arquivo, digite <code>sudo apt install ./{file}</code>. Depois abra o Tether Link Utility pelos seus aplicativos.",
+          "unsigned": [],
+          "permission": "O modo <strong>Whole computer</strong> pede a sua senha."
+        }
+      },
+      "olderTitle": "Procurando o instalador ou os scripts?",
+      "older": "O instalador anterior para Windows e os scripts para Mac e Linux continuam na <a href=\"{url}\">página de Downloads</a>."
     }
   }
 }
