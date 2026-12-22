@@ -21,7 +21,8 @@
   </button>
   <div class="nav-links" id="navLinks">
     <a href="{{ t.prefix }}downloads/"{% if navMode == "downloads" %} aria-current="page"{% endif %}>{{ t.downloads.link }}</a>
-    <a href="{{ navBase }}#how">{{ t.homeNav.how }}</a>
+{% if site.desktopAppLive %}    <a href="{{ t.prefix }}download/"{% if navMode == "desktopApp" %} aria-current="page"{% endif %}>{{ t.desktopApp.promo.nav }}</a>
+{% endif %}    <a href="{{ navBase }}#how">{{ t.homeNav.how }}</a>
     <a href="{{ navBase }}#platforms">{{ t.homeNav.platforms }}</a>
     <a href="{{ navBase }}#pricing">{{ t.homeNav.pricing }}</a>
     <a href="{{ navBase }}#faq">{{ t.homeNav.faq }}</a>

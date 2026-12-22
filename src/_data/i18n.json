@@ -175,7 +175,18 @@
       },
       "olderTitle": "Looking for the setup file or scripts?",
       "older": "The earlier Windows setup file and the Mac and Linux scripts are still on the <a href=\"{url}\">Downloads page</a>.",
-      "sums": "All checksums: <a href=\"{url}\">SHA256SUMS</a>"
+      "sums": "All checksums: <a href=\"{url}\">SHA256SUMS</a>",
+      "promo": {
+        "label": "New: desktop app",
+        "title": "Tether Link Utility for Mac, Windows and Linux",
+        "text": "Stuck behind your carrier's hotspot limits on a laptop? The free desktop app connects your computer to your phone's mobile data in one click and finds the phone by itself. In Whole computer mode every app on the computer goes through the phone.",
+        "mac": "Apple silicon and Intel. Signed and notarized by Apple.",
+        "windows": "Windows 10 and 11, 64-bit.",
+        "linux": "x86_64 AppImage and .deb.",
+        "cta": "Get the desktop app",
+        "more": "Read the announcement",
+        "nav": "Desktop app"
+      }
     }
   },
   "tr": {
@@ -349,7 +360,18 @@
       },
       "olderTitle": "Kurulum dosyasını veya betikleri mi arıyorsunuz?",
       "older": "Önceki Windows kurulum dosyası ile Mac ve Linux betikleri hâlâ <a href=\"{url}\">İndirmeler sayfasında</a>.",
-      "sums": "Tüm sağlama değerleri: <a href=\"{url}\">SHA256SUMS</a>"
+      "sums": "Tüm sağlama değerleri: <a href=\"{url}\">SHA256SUMS</a>",
+      "promo": {
+        "label": "Yeni: bilgisayar uygulaması",
+        "title": "Mac, Windows ve Linux için Tether Link Utility",
+        "text": "Dizüstünde operatörün hotspot limitlerine mi takıldın? Ücretsiz bilgisayar uygulaması bilgisayarını tek tıkla telefonunun mobil verisine bağlar ve telefonu kendisi bulur. Tüm bilgisayar modunda bilgisayardaki her uygulama telefondan çıkar.",
+        "mac": "Apple silicon ve Intel. Apple tarafından imzalı ve noter onaylı.",
+        "windows": "Windows 10 ve 11, 64 bit.",
+        "linux": "x86_64 AppImage ve .deb.",
+        "cta": "Bilgisayar uygulamasını indir",
+        "more": "Duyuruyu oku",
+        "nav": "Bilgisayar uygulaması"
+      }
     }
   },
   "hi": {
@@ -523,7 +545,18 @@
         }
       },
       "olderTitle": "सेटअप फ़ाइल या स्क्रिप्ट ढूँढ रहे हैं?",
-      "older": "पहले वाली Windows सेटअप फ़ाइल और Mac व Linux की स्क्रिप्ट अब भी <a href=\"{url}\">डाउनलोड पेज</a> पर हैं।"
+      "older": "पहले वाली Windows सेटअप फ़ाइल और Mac व Linux की स्क्रिप्ट अब भी <a href=\"{url}\">डाउनलोड पेज</a> पर हैं।",
+      "promo": {
+        "label": "नया: कंप्यूटर ऐप",
+        "title": "Mac, Windows और Linux के लिए Tether Link Utility",
+        "text": "लैपटॉप पर कैरियर की हॉटस्पॉट लिमिट रोक रही है? मुफ़्त कंप्यूटर ऐप आपके कंप्यूटर को एक क्लिक में फ़ोन के मोबाइल डेटा से जोड़ता है और फ़ोन को खुद ढूंढ लेता है। पूरा कंप्यूटर मोड में कंप्यूटर का हर ऐप फ़ोन से चलता है।",
+        "mac": "Apple silicon और Intel। Apple द्वारा साइन और नोटराइज़्ड।",
+        "windows": "Windows 10 और 11, 64-बिट।",
+        "linux": "x86_64 AppImage और .deb।",
+        "cta": "कंप्यूटर ऐप डाउनलोड करें",
+        "more": "घोषणा पढ़ें",
+        "nav": "कंप्यूटर ऐप"
+      }
     }
   },
   "es": {
@@ -701,7 +734,18 @@
         }
       },
       "olderTitle": "¿Buscas el archivo de instalación o los scripts?",
-      "older": "El instalador anterior de Windows y los scripts para Mac y Linux siguen en la <a href=\"{url}\">página de Descargas</a>."
+      "older": "El instalador anterior de Windows y los scripts para Mac y Linux siguen en la <a href=\"{url}\">página de Descargas</a>.",
+      "promo": {
+        "label": "Nuevo: app de escritorio",
+        "title": "Tether Link Utility para Mac, Windows y Linux",
+        "text": "¿Te frena el límite de hotspot de tu operador en la laptop? La app de escritorio gratuita conecta tu computadora a los datos móviles de tu teléfono con un clic y encuentra el teléfono sola. En el modo Toda la computadora, cada app pasa por el teléfono.",
+        "mac": "Apple silicon e Intel. Firmada y notarizada por Apple.",
+        "windows": "Windows 10 y 11, 64 bits.",
+        "linux": "AppImage x86_64 y .deb.",
+        "cta": "Descargar la app de escritorio",
+        "more": "Leer el anuncio",
+        "nav": "App de escritorio"
+      }
     }
   },
   "pt": {
@@ -878,7 +922,18 @@
         }
       },
       "olderTitle": "Procurando o instalador ou os scripts?",
-      "older": "O instalador anterior para Windows e os scripts para Mac e Linux continuam na <a href=\"{url}\">página de Downloads</a>."
+      "older": "O instalador anterior para Windows e os scripts para Mac e Linux continuam na <a href=\"{url}\">página de Downloads</a>.",
+      "promo": {
+        "label": "Novo: app para computador",
+        "title": "Tether Link Utility para Mac, Windows e Linux",
+        "text": "O limite de roteamento da operadora atrapalha no notebook? O app gratuito para computador conecta o computador aos dados móveis do celular com um clique e encontra o celular sozinho. No modo Computador inteiro, todos os apps passam pelo celular.",
+        "mac": "Apple silicon e Intel. Assinado e notarizado pela Apple.",
+        "windows": "Windows 10 e 11, 64 bits.",
+        "linux": "AppImage x86_64 e .deb.",
+        "cta": "Baixar o app para computador",
+        "more": "Ler o anúncio",
+        "nav": "App para computador"
+      }
     }
   }
 }

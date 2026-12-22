@@ -12,7 +12,7 @@ permalink: "{{ i18n[lang].prefix }}downloads/index.html"
 altPath: "downloads/"
 sitemap:
   order: 3
-  lastmod: "2026-11-23"
+  lastmod: "2026-12-23"
   changefreq: "weekly"
   priority: "0.6"
 ---
@@ -60,7 +60,14 @@ sitemap:
 <main>
   <h1>{{ dl.title }}</h1>
   <p class="dl-intro">{{ dl.intro }}</p>
-{% for p in downloads.platforms %}{% set v = p.versions[0] %}
+{% if site.desktopAppLive %}{% set pr = t.desktopApp.promo %}  <section class="dl-card" aria-labelledby="desktop-promo-title">
+    <p class="dl-meta">{{ pr.label }}</p>
+    <h2 id="desktop-promo-title">{{ pr.title }}</h2>
+    <p>{{ pr.text }}</p>
+    <a class="dl-btn" href="{{ t.prefix }}download/">{{ pr.cta }}</a>
+    <p class="dl-need"><a href="{{ t.prefix }}blog/tether-link-utility-desktop-app.html">{{ pr.more }} &rarr;</a></p>
+  </section>
+{% endif %}{% for p in downloads.platforms %}{% set v = p.versions[0] %}
   <section class="dl-card" id="{{ p.id }}" aria-labelledby="{{ p.id }}-title">
     <h2 id="{{ p.id }}-title">{{ p.name }}</h2>
 {% if p.status == "available" %}    <p class="dl-meta">{{ dl.version }} <span class="dl-version">{{ v.version }}</span> &middot; {{ dl.released }} {{ v.date | displayDate(lang) }}</p>
