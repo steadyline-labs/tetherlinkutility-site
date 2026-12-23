@@ -60,5 +60,29 @@
       ]
     }
   ],
-  "sumsUrl": "https://github.com/steadyline-labs/tetherlinkutility-site/releases/download/desktop-v1.1.4/SHA256SUMS"
+  "sumsUrl": "https://github.com/steadyline-labs/tetherlinkutility-site/releases/download/desktop-v1.1.4/SHA256SUMS",
+  "quick": {
+    "macos": [
+      {
+        "cmd": "brew tap steadyline-labs/tap\nbrew trust steadyline-labs/tap\nbrew install --cask tetherlinkutility",
+        "pending": false
+      }
+    ],
+    "windows": [
+      {
+        "cmd": "winget install SteadylineLabs.TetherLinkUtility",
+        "pending": true
+      }
+    ],
+    "linux": [
+      {
+        "cmd": "curl -LO https://github.com/steadyline-labs/tetherlinkutility-site/releases/download/desktop-v1.1.4/tetherlinkutility_1.1.4_amd64.deb\nsudo apt install ./tetherlinkutility_1.1.4_amd64.deb",
+        "pending": false
+      },
+      {
+        "cmd": "curl -LO https://github.com/steadyline-labs/tetherlinkutility-site/releases/download/desktop-v1.1.4/TetherLinkUtility-1.1.4-linux-x86_64.AppImage\nchmod +x TetherLinkUtility-1.1.4-linux-x86_64.AppImage\n./TetherLinkUtility-1.1.4-linux-x86_64.AppImage",
+        "pending": false
+      }
+    ]
+  }
 }

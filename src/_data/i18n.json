@@ -189,6 +189,13 @@
         "cta": "Get the desktop app",
         "more": "Read the announcement",
         "nav": "Desktop app"
+      },
+      "quickTitle": "Quick install",
+      "pending": "Pending approval: available once the package directory accepts it.",
+      "quickIntro": {
+        "macos": "With Homebrew (trusting the tap is a one-time step):",
+        "windows": "With the Windows Package Manager:",
+        "linux": "From a terminal, no package manager needed:"
       }
     }
   },
@@ -377,6 +384,13 @@
         "cta": "Bilgisayar uygulamasını indir",
         "more": "Duyuruyu oku",
         "nav": "Bilgisayar uygulaması"
+      },
+      "quickTitle": "Hızlı kurulum",
+      "pending": "Onay bekliyor: paket dizini kabul edince kullanılabilir olur.",
+      "quickIntro": {
+        "macos": "Homebrew ile (tap'e güvenmek tek seferlik bir adımdır):",
+        "windows": "Windows Paket Yöneticisi ile:",
+        "linux": "Terminalden, paket yöneticisi gerekmeden:"
       }
     }
   },
@@ -565,6 +579,13 @@
         "cta": "कंप्यूटर ऐप डाउनलोड करें",
         "more": "घोषणा पढ़ें",
         "nav": "कंप्यूटर ऐप"
+      },
+      "quickTitle": "तेज़ इंस्टॉल",
+      "pending": "मंज़ूरी का इंतज़ार: पैकेज डायरेक्टरी के स्वीकार करते ही उपलब्ध होगा।",
+      "quickIntro": {
+        "macos": "Homebrew से (tap पर भरोसा करना एक बार का कदम है):",
+        "windows": "Windows Package Manager से:",
+        "linux": "टर्मिनल से, पैकेज मैनेजर के बिना:"
       }
     }
   },
@@ -757,6 +778,13 @@
         "cta": "Descargar la app de escritorio",
         "more": "Leer el anuncio",
         "nav": "App de escritorio"
+      },
+      "quickTitle": "Instalación rápida",
+      "pending": "Pendiente de aprobación: estará disponible cuando el directorio de paquetes lo acepte.",
+      "quickIntro": {
+        "macos": "Con Homebrew (confiar en el tap es un paso único):",
+        "windows": "Con el Administrador de paquetes de Windows:",
+        "linux": "Desde una terminal, sin gestor de paquetes:"
       }
     }
   },
@@ -948,6 +976,13 @@
         "cta": "Baixar o app para computador",
         "more": "Ler o anúncio",
         "nav": "App para computador"
+      },
+      "quickTitle": "Instalação rápida",
+      "pending": "Aguardando aprovação: ficará disponível quando o diretório de pacotes aceitar.",
+      "quickIntro": {
+        "macos": "Com o Homebrew (confiar no tap é um passo único):",
+        "windows": "Com o Gerenciador de Pacotes do Windows:",
+        "linux": "Pelo terminal, sem gerenciador de pacotes:"
       }
     }
   }

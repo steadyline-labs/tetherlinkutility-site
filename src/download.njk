@@ -53,6 +53,8 @@ const eleventyComputed = {
     .dl-demo { margin: 0 0 28px; }
     .dl-demo video { width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border); background: #0d0f1a; }
     .dl-demo figcaption { font-size: 14px; color: var(--muted); margin-top: 8px; }
+    .dl-cmd { margin: 8px 0; padding: 12px 14px; border: 1px solid var(--border); border-radius: 10px; overflow-x: auto; font-size: 14px; }
+    .dl-pending { font-size: 14px; color: var(--muted); margin: 0 0 8px; }
     main .dl-sums { font-size: 13px; color: var(--dim); word-break: break-all; }
   </style>
 </head>
@@ -90,6 +92,11 @@ const eleventyComputed = {
     <div class="dl-btns">
 {% for f in p.files %}      <a class="dl-btn" href="{{ f.url }}" download data-platform="{{ ("linux_" + f.type) if p.id == "linux" else p.id }}" data-version="{{ desktopApp.version }}">{% if p.files | length > 1 %}{{ da.downloadType | replace("{type}", f.label) }}{% else %}{{ da.downloadFor | replace("{name}", p.name) }}{% endif %}{% if f.size %}<span class="dl-size">({{ (f.size / 1000000) | round(1) }} {{ da.mb }})</span>{% endif %}</a>
 {% endfor %}    </div>
+    <h3>{{ da.quickTitle }}</h3>
+    <p class="dl-need">{{ da.quickIntro[p.id] }}</p>
+{% for q in desktopApp.quick[p.id] %}    <pre class="dl-cmd" tabindex="0"><code>{{ q.cmd }}</code></pre>
+{% if q.pending %}    <p class="dl-pending">{{ da.pending }}</p>
+{% endif %}{% endfor %}
     <h3>{{ da.install }}</h3>
 {% if p.id == "linux" %}    <ul class="dl-steps">
 {% for f in p.files %}      <li>{{ (pt.stepsAppImage if f.type == "appimage" else pt.stepsDeb) | replace("{file}", f.file) | safe }}</li>
