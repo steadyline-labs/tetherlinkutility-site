@@ -102,7 +102,7 @@
           "title": "Seus outros dispositivos",
           "lines": [
             "<b>Celular Android:</b> ainda sem o app? O celular que compartilha mostra como instalar, mesmo sem internet. Depois toque em <span class=\"app-ui\">Use another phone's internet</span> e em <span class=\"app-ui\">Scan QR code</span>.",
-            "<b>PC com Windows, Mac ou Linux:</b> enquanto ainda tiver internet, baixe o <a href=\"/downloads/TLU-Windows-Setup.cmd\">arquivo de instalação para Windows</a>, o <a href=\"/downloads/tlu-mac-tunnel.zip\">script para Mac</a> ou o <a href=\"/downloads/tlu-linux-tunnel.sh\">script para Linux</a>, depois entre no Wi-Fi mostrado em <span class=\"app-ui\">Laptop / manual setup</span> no celular que compartilha e digite os dois valores.",
+            "<b>PC com Windows, Mac ou Linux:</b> instale o app gratuito para computador pelo <a href=\"#desktop\">guia de instalação</a> ou use os arquivos de script anteriores na <a href=\"/downloads/\">página de downloads</a>. Depois conecte-se ao Wi-Fi mostrado em <span class=\"app-ui\">Laptop / manual setup</span> no celular que compartilha.",
             "<b>iPhone:</b> instale o Tether Link Utility pela App Store, toque em <span class=\"app-ui\">Connect to another phone</span> e escaneie o QR code do celular que compartilha. Com um app SOCKS5 como o Potatso, em vez disso, entre no Wi-Fi mostrado e digite os dois valores."
           ]
         }

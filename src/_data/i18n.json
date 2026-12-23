@@ -196,7 +196,12 @@
         "macos": "With Homebrew (trusting the tap is a one-time step):",
         "windows": "With the Windows Package Manager:",
         "linux": "From a terminal, no package manager needed:"
-      }
+      },
+      "heroLink": "Use it on your computer too",
+      "guideLabel": "Desktop app",
+      "guideTitle": "Use it on your computer too",
+      "guideNote": "The free desktop app works together with Tether Link Utility on your phone: the phone shares, the computer connects. Your phone app is required.",
+      "guideAll": "All downloads and checksums"
     }
   },
   "tr": {
@@ -391,7 +396,12 @@
         "macos": "Homebrew ile (tap'e güvenmek tek seferlik bir adımdır):",
         "windows": "Windows Paket Yöneticisi ile:",
         "linux": "Terminalden, paket yöneticisi gerekmeden:"
-      }
+      },
+      "heroLink": "Bilgisayarında da kullan",
+      "guideLabel": "Bilgisayar uygulaması",
+      "guideTitle": "Bilgisayarında da kullan",
+      "guideNote": "Ücretsiz bilgisayar uygulaması telefondaki Tether Link Utility ile birlikte çalışır: telefon paylaşır, bilgisayar bağlanır. Telefon uygulaması gerekir.",
+      "guideAll": "Tüm indirmeler ve sağlama toplamları"
     }
   },
   "hi": {
@@ -586,7 +596,12 @@
         "macos": "Homebrew से (tap पर भरोसा करना एक बार का कदम है):",
         "windows": "Windows Package Manager से:",
         "linux": "टर्मिनल से, पैकेज मैनेजर के बिना:"
-      }
+      },
+      "heroLink": "इसे अपने कंप्यूटर पर भी इस्तेमाल करें",
+      "guideLabel": "कंप्यूटर ऐप",
+      "guideTitle": "इसे अपने कंप्यूटर पर भी इस्तेमाल करें",
+      "guideNote": "मुफ़्त कंप्यूटर ऐप फ़ोन पर Tether Link Utility के साथ काम करता है: फ़ोन शेयर करता है, कंप्यूटर जुड़ता है। फ़ोन ऐप ज़रूरी है।",
+      "guideAll": "सभी डाउनलोड और चेकसम"
     }
   },
   "es": {
@@ -785,7 +800,12 @@
         "macos": "Con Homebrew (confiar en el tap es un paso único):",
         "windows": "Con el Administrador de paquetes de Windows:",
         "linux": "Desde una terminal, sin gestor de paquetes:"
-      }
+      },
+      "heroLink": "Úsala también en tu ordenador",
+      "guideLabel": "App de escritorio",
+      "guideTitle": "Úsala también en tu ordenador",
+      "guideNote": "La app de escritorio gratuita funciona junto con Tether Link Utility en tu teléfono: el teléfono comparte, el ordenador se conecta. Se necesita la app del teléfono.",
+      "guideAll": "Todas las descargas y sumas de verificación"
     }
   },
   "pt": {
@@ -983,7 +1003,12 @@
         "macos": "Com o Homebrew (confiar no tap é um passo único):",
         "windows": "Com o Gerenciador de Pacotes do Windows:",
         "linux": "Pelo terminal, sem gerenciador de pacotes:"
-      }
+      },
+      "heroLink": "Use também no seu computador",
+      "guideLabel": "App para computador",
+      "guideTitle": "Use também no seu computador",
+      "guideNote": "O app gratuito para computador funciona junto com o Tether Link Utility no celular: o celular compartilha, o computador conecta. O app do celular é necessário.",
+      "guideAll": "Todos os downloads e checksums"
     }
   }
 }

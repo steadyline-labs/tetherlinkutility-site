@@ -103,7 +103,7 @@
           "title": "Diğer cihazların",
           "lines": [
             "<b>Android telefon:</b> uygulama yok mu? Paylaşan telefon, internet olmasa bile nasıl kuracağını gösterir. Sonra <span class=\"app-ui\">Başka bir telefonun internetini kullan</span>'a ve <span class=\"app-ui\">QR kodu tara</span>'ya dokun.",
-            "<b>Windows bilgisayar, Mac veya Linux:</b> cihazda internet hâlâ varken <a href=\"/downloads/TLU-Windows-Setup.cmd\">Windows kurulum dosyasını</a>, <a href=\"/downloads/tlu-mac-tunnel.zip\">Mac betiğini</a> ya da <a href=\"/downloads/tlu-linux-tunnel.sh\">Linux betiğini</a> indir, sonra paylaşan telefonda <span class=\"app-ui\">Bilgisayar / elle kurulum</span> altında gösterilen Wi-Fi'ye bağlanıp iki değeri yaz.",
+            "<b>Windows bilgisayar, Mac veya Linux:</b> ücretsiz bilgisayar uygulamasını <a href=\"#desktop\">kurulum rehberinden</a> kur, ya da <a href=\"/downloads/\">indirmeler sayfasındaki</a> eski betik dosyalarını kullan. Sonra paylaşan telefonda <span class=\"app-ui\">Laptop / manual setup</span> altında görünen Wi-Fi'ye bağlan.",
             "<b>iPhone:</b> App Store'dan Tether Link Utility'yi kur, <span class=\"app-ui\">Başka bir telefona bağlan</span>'a dokun ve paylaşan telefondaki QR kodu okut. Bunun yerine Potatso gibi bir SOCKS5 uygulamasıyla gösterilen Wi-Fi'ye bağlan ve iki değeri gir."
           ]
         }

@@ -101,7 +101,7 @@
           "title": "आपके बाकी डिवाइस",
           "lines": [
             "<b>Android फ़ोन:</b> उसमें अभी ऐप नहीं है? शेयर करने वाला फ़ोन इंस्टॉल करने का तरीका दिखाता है, इंटरनेट न हो तब भी। फिर <span class=\"app-ui\">Use another phone's internet</span> और <span class=\"app-ui\">Scan QR code</span> पर टैप करें।",
-            "<b>Windows PC, Mac या Linux:</b> जब तक उस पर इंटरनेट है, <a href=\"/downloads/TLU-Windows-Setup.cmd\">Windows सेटअप फ़ाइल</a>, <a href=\"/downloads/tlu-mac-tunnel.zip\">Mac स्क्रिप्ट</a> या <a href=\"/downloads/tlu-linux-tunnel.sh\">Linux स्क्रिप्ट</a> डाउनलोड कर लें, फिर शेयर करने वाले फ़ोन पर <span class=\"app-ui\">Laptop / manual setup</span> में दिखे Wi-Fi से जुड़ें और दो वैल्यू टाइप करें।",
+            "<b>Windows PC, Mac या Linux:</b> मुफ़्त कंप्यूटर ऐप <a href=\"#desktop\">इंस्टॉल गाइड</a> से इंस्टॉल करें, या <a href=\"/downloads/\">डाउनलोड पेज</a> की पुरानी स्क्रिप्ट फ़ाइलें इस्तेमाल करें। फिर शेयर करने वाले फ़ोन पर <span class=\"app-ui\">Laptop / manual setup</span> में दिखे Wi-Fi से जुड़ें।",
             "<b>iPhone:</b> App Store से Tether Link Utility इंस्टॉल करें, <span class=\"app-ui\">Connect to another phone</span> पर टैप करें और शेयर कर रहे फ़ोन का QR कोड स्कैन करें। इसकी जगह Potatso जैसे SOCKS5 ऐप से जुड़ना हो तो दिखे Wi-Fi से जुड़ें और दो वैल्यू डालें।"
           ]
         }

@@ -101,7 +101,7 @@
           "title": "Your other devices",
           "lines": [
             "<b>Android phone:</b> no app yet? The sharing phone shows how to install it, even without internet. Then tap <span class=\"app-ui\">Use another phone's internet</span> and <span class=\"app-ui\">Scan QR code</span>.",
-            "<b>Windows PC, Mac or Linux:</b> while it still has internet, download the <a href=\"/downloads/TLU-Windows-Setup.cmd\">Windows setup file</a>, the <a href=\"/downloads/tlu-mac-tunnel.zip\">Mac script</a> or the <a href=\"/downloads/tlu-linux-tunnel.sh\">Linux script</a>, then join the Wi-Fi shown under <span class=\"app-ui\">Laptop / manual setup</span> on the sharing phone and type the two values.",
+            "<b>Windows PC, Mac or Linux:</b> install the free desktop app from the <a href=\"#desktop\">install guide</a>, or use the older script files on the <a href=\"/downloads/\">downloads page</a>. Then join the Wi-Fi shown under <span class=\"app-ui\">Laptop / manual setup</span> on the sharing phone.",
             "<b>iPhone:</b> install Tether Link Utility from the App Store, tap <span class=\"app-ui\">Connect to another phone</span> and scan the QR code on the sharing phone. With a SOCKS5 app such as Potatso instead, join the Wi-Fi shown and enter the two values."
           ]
         }

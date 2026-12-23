@@ -33,7 +33,8 @@
         </a>
         <a href="{{ site.appStoreUrl }}" class="appstore-badge" aria-label="{{ h.hero.iosLabel }}"><img src="/assets/badges/app-store-{{ lang }}.svg" alt="{{ h.hero.iosLabel }}" height="54" width="162"></a>
       </div>
-      <ul class="hero-trust">
+{% if site.desktopAppLive %}      <p class="hero-desktop"><a href="#desktop">{{ t.desktopApp.heroLink }} &darr;</a></p>
+{% endif %}      <ul class="hero-trust">
 {% for item in h.hero.trust %}        <li>{{ item }}</li>
 {% if loop.first %}        <li>{{ h.hero.trustNoRoot }}</li>
 {% endif %}{% endfor %}      </ul>
@@ -67,23 +68,7 @@
     </div>
   </section>
 
-{% if site.desktopAppLive %}{% set pr = t.desktopApp.promo %}  <section class="section wrap desktop-promo" id="desktop">
-    <div class="section-head">
-      <div>
-        <div class="section-label">{{ pr.label }}</div>
-        <h2>{{ pr.title }}</h2>
-      </div>
-    </div>
-    <p class="desktop-promo-text">{{ pr.text }}</p>
-    <div class="cards">
-      <div class="card"><h3>macOS</h3><p>{{ pr.mac }}</p></div>
-      <div class="card"><h3>Windows</h3><p>{{ pr.windows }}</p></div>
-      <div class="card"><h3>Linux</h3><p>{{ pr.linux }}</p></div>
-    </div>
-    <p class="desktop-promo-actions"><a class="btn-primary" href="{{ t.prefix }}download/">{{ pr.cta }}</a> <a class="demo-link" href="{{ t.prefix }}blog/tether-link-utility-desktop-app.html">{{ pr.more }} &rarr;</a></p>
-  </section>
-
-{% endif %}  <section class="section wrap" id="how">
+  <section class="section wrap" id="how">
     <span class="anchor-alias" id="why"></span>
     <div class="section-head">
       <h2>{{ h.how.title }}</h2>
@@ -211,7 +196,27 @@
     </div>
   </section>
 
-  <section class="section wrap" id="pricing">
+{% if site.desktopAppLive %}{% set da = t.desktopApp %}  <section class="section wrap desktop-guide" id="desktop">
+    <div class="section-head">
+      <div>
+        <div class="section-label">{{ da.guideLabel }}</div>
+        <h2>{{ da.guideTitle }}</h2>
+      </div>
+    </div>
+    <p class="desktop-promo-text">{{ da.guideNote }}</p>
+    <div class="cards">
+{% for p in desktopApp.platforms %}{% set pt = da.platforms[p.id] %}      <div class="card">
+        <h3>{{ p.name }}</h3>
+        <p>{{ pt.works }}</p>
+        <pre class="dl-cmd" tabindex="0"><code>{{ desktopApp.quick[p.id][0].cmd }}</code></pre>
+{% if desktopApp.quick[p.id][0].pending %}        <p class="dl-pending">{{ da.pending }}</p>
+{% endif %}        <a class="btn-primary" href="{{ ((p.files | last) if p.id == "linux" else (p.files | first)).url }}" download>{{ da.downloadFor | replace("{name}", p.name) }}</a>
+      </div>
+{% endfor %}    </div>
+    <p class="desktop-promo-actions"><a class="demo-link" href="{{ t.prefix }}download/">{{ da.guideAll }} &rarr;</a></p>
+  </section>
+
+{% endif %}  <section class="section wrap" id="pricing">
     <div class="section-label">{{ h.pricing.label }}</div>
     <h2 style="margin-bottom:32px">{{ h.pricing.title }}</h2>
     <div class="pricing-cards">
