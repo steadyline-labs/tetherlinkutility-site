@@ -70,21 +70,24 @@ test("app-ads.txt has exactly the AdMob line", () => {
   assert.deepEqual(lines, ["google.com, pub-3077005473656617, DIRECT, f08c47fec0942fa0"]);
 });
 
-// The desktop app section: what is sent, anonymous, the opt-out, what is never collected.
+// The desktop app section: nothing to third parties, the encrypted event to the user's own phone
+// app, the anonymised computer ID, the opt-out and what is never sent; no old direct upload text.
 const DESKTOP = {
-  en: ["Google Analytics", "random ID", "Share anonymous usage statistics", "IP addresses", "sites", "connection to the phone was lost"],
-  tr: ["Google Analytics", "rastgele bir kimlik", "Anonim kullanım istatistiklerini paylaş", "IP adresleri", "siteler", "telefonla bağlantının koptuğu"],
-  hi: ["Google Analytics", "रैंडम ID", "Share anonymous usage statistics", "IP एड्रेस", "साइटें", "फ़ोन से कनेक्शन टूटा"],
-  es: ["Google Analytics", "ID aleatorio", "Share anonymous usage statistics", "direcciones IP", "sitios", "se perdió la conexión con el teléfono"],
-  pt: ["Google Analytics", "ID aleatório", "Share anonymous usage statistics", "endereços IP", "sites", "a conexão com o celular caiu"],
+  en: ["sends nothing to third parties", "encrypted, signed connection event", "anonymised ID", "Share anonymous usage statistics", "IP addresses"],
+  tr: ["üçüncü taraflara hiçbir şey göndermez", "şifreli ve imzalı tek bir bağlantı bildirimi", "anonimleştirilmiş bir kimliğe", "Anonim kullanım istatistiklerini paylaş", "IP adresleri"],
+  hi: ["किसी तीसरे पक्ष को कुछ नहीं भेजता", "एन्क्रिप्टेड और साइन किया हुआ कनेक्शन इवेंट", "गुमनाम ID", "Share anonymous usage statistics", "IP एड्रेस"],
+  es: ["no envía nada a terceros", "evento de conexión cifrado y firmado", "ID anonimizado", "Share anonymous usage statistics", "direcciones IP"],
+  pt: ["não envia nada a terceiros", "evento de conexão criptografado e assinado", "ID anonimizado", "Share anonymous usage statistics", "endereços IP"],
 };
+const DESKTOP_GONE = ["random ID", "rastgele bir kimlik", "रैंडम ID", "ID aleatorio", "ID aleatório", "sends anonymous usage statistics to Google Analytics"];
 for (const lang of LANGS) {
-  test(`privacy ${lang}: desktop app section names analytics, the random ID, the opt-out and what is never sent`, () => {
+  test(`privacy ${lang}: desktop app section: nothing to third parties, the signed event to the own phone, the anonymised ID, the opt-out`, () => {
     const id = lang === "en" ? "desktop-app" : `${lang}-desktop-app`;
     const at = html.indexOf(`id="${id}"`);
     assert.ok(at > 0, id);
     const end = html.indexOf("</div>", at);
     const s = text(html.slice(at, end));
     for (const k of DESKTOP[lang]) assert.ok(s.includes(k), `${lang}: ${k}`);
+    for (const k of DESKTOP_GONE) assert.ok(!s.includes(k), `${lang}: old text ${k}`);
   });
 }
