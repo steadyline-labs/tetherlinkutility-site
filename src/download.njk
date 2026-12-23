@@ -112,6 +112,7 @@ const eleventyComputed = {
 {% endif %}  </section>
 {% endfor %}
   <p class="dl-sums">{{ da.sums | replace("{url}", desktopApp.sumsUrl) | safe }}</p>
+  <p class="dl-sums dl-license">{{ da.license | safe }}</p>
 
   <h2>{{ da.olderTitle }}</h2>
   <p>{{ da.older | replace("{url}", t.prefix + "downloads/") | safe }}</p>

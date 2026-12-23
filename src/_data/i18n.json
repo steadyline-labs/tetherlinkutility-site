@@ -178,6 +178,7 @@
       "olderTitle": "Looking for the setup file or scripts?",
       "older": "The earlier Windows setup file and the Mac and Linux scripts are still on the <a href=\"{url}\">Downloads page</a>.",
       "sums": "All checksums: <a href=\"{url}\">SHA256SUMS</a>",
+      "license": "Third-party software: the app starts sing-box (GPL-3.0) as a separate program that ships next to it, unmodified. Its license is included in the download; source code: <a href=\"https://github.com/SagerNet/sing-box\">github.com/SagerNet/sing-box</a>.",
       "promo": {
         "label": "New: desktop app",
         "title": "Tether Link Utility for Mac, Windows and Linux",
@@ -365,6 +366,7 @@
       "olderTitle": "Kurulum dosyasını veya betikleri mi arıyorsunuz?",
       "older": "Önceki Windows kurulum dosyası ile Mac ve Linux betikleri hâlâ <a href=\"{url}\">İndirmeler sayfasında</a>.",
       "sums": "Tüm sağlama değerleri: <a href=\"{url}\">SHA256SUMS</a>",
+      "license": "Üçüncü taraf yazılım: uygulama, yanında değiştirilmeden gelen sing-box'ı (GPL-3.0) ayrı bir program olarak çalıştırır. Lisansı indirmenin içindedir; kaynak kod: <a href=\"https://github.com/SagerNet/sing-box\">github.com/SagerNet/sing-box</a>.",
       "promo": {
         "label": "Yeni: bilgisayar uygulaması",
         "title": "Mac, Windows ve Linux için Tether Link Utility",
@@ -520,6 +522,7 @@
       "firstOpen": "पहली बार खोलते समय",
       "checksum": "SHA-256 चेकसम",
       "sums": "सभी चेकसम: <a href=\"{url}\">SHA256SUMS</a>",
+      "license": "थर्ड-पार्टी सॉफ़्टवेयर: ऐप, साथ में आने वाले बिना बदले sing-box (GPL-3.0) को एक अलग प्रोग्राम के रूप में चलाता है। इसका लाइसेंस डाउनलोड में शामिल है; सोर्स कोड: <a href=\"https://github.com/SagerNet/sing-box\">github.com/SagerNet/sing-box</a>.",
       "platforms": {
         "macos": {
           "works": "Apple silicon या Intel वाला Mac, macOS 13 या नया।",
@@ -711,6 +714,7 @@
       "firstOpen": "La primera vez que la abras",
       "checksum": "Suma de verificación SHA-256",
       "sums": "Todas las sumas: <a href=\"{url}\">SHA256SUMS</a>",
+      "license": "Software de terceros: la app ejecuta sing-box (GPL-3.0) como un programa independiente que se distribuye junto a ella, sin modificar. Su licencia viene incluida en la descarga; código fuente: <a href=\"https://github.com/SagerNet/sing-box\">github.com/SagerNet/sing-box</a>.",
       "platforms": {
         "macos": {
           "works": "Mac con Apple silicon o Intel, macOS 13 o posterior.",
@@ -901,6 +905,7 @@
       "firstOpen": "Na primeira vez que abrir",
       "checksum": "Checksum SHA-256",
       "sums": "Todos os checksums: <a href=\"{url}\">SHA256SUMS</a>",
+      "license": "Software de terceiros: o app executa o sing-box (GPL-3.0) como um programa separado que acompanha o app, sem modificações. A licença vem incluída no download; código-fonte: <a href=\"https://github.com/SagerNet/sing-box\">github.com/SagerNet/sing-box</a>.",
       "platforms": {
         "macos": {
           "works": "Mac com Apple silicon ou Intel, macOS 13 ou mais recente.",
