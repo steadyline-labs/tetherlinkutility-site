@@ -1,5 +1,5 @@
 {
-  "version": "1.1.5",
+  "version": "1.1.6",
   "date": "2026-12-26",
   "languages": [
     "en",
@@ -16,10 +16,10 @@
         {
           "type": "dmg",
           "label": ".dmg",
-          "file": "TetherLinkUtility-1.1.5-macos-universal.dmg",
-          "url": "https://github.com/steadyline-labs/tetherlinkutility-site/releases/download/desktop-v1.1.5/TetherLinkUtility-1.1.5-macos-universal.dmg",
-          "size": 75479252,
-          "sha256": "a34c5d1ea44c1e784145c029195eeceffa9040ea863b2cb0b9ccf96a22cef266"
+          "file": "TetherLinkUtility-1.1.6-macos-universal.dmg",
+          "url": "https://github.com/steadyline-labs/tetherlinkutility-site/releases/download/desktop-v1.1.6/TetherLinkUtility-1.1.6-macos-universal.dmg",
+          "size": 75650096,
+          "sha256": "0021cd43b02458e8f63ec253707ce38c96dd31fddaa05e49aa7fb4da3e392eb6"
         }
       ]
     },
@@ -30,10 +30,10 @@
         {
           "type": "exe",
           "label": ".exe",
-          "file": "TetherLinkUtility-1.1.5-windows-x64-setup.exe",
-          "url": "https://github.com/steadyline-labs/tetherlinkutility-site/releases/download/desktop-v1.1.5/TetherLinkUtility-1.1.5-windows-x64-setup.exe",
-          "size": 26323939,
-          "sha256": "d8001c6744d3157aa78d2ce4dbf8d70ec6a47cce1f70e28b07eca8ce6d5bdfc1"
+          "file": "TetherLinkUtility-1.1.6-windows-x64-setup.exe",
+          "url": "https://github.com/steadyline-labs/tetherlinkutility-site/releases/download/desktop-v1.1.6/TetherLinkUtility-1.1.6-windows-x64-setup.exe",
+          "size": 26334197,
+          "sha256": "1d8d5aaa8ea893ab1be8448ba1b522ceeb9beceb6c3d7389cc1fd0654287e1ba"
         }
       ]
     },
@@ -44,23 +44,23 @@
         {
           "type": "appimage",
           "label": "AppImage",
-          "file": "TetherLinkUtility-1.1.5-linux-x86_64.AppImage",
-          "url": "https://github.com/steadyline-labs/tetherlinkutility-site/releases/download/desktop-v1.1.5/TetherLinkUtility-1.1.5-linux-x86_64.AppImage",
-          "size": 33008120,
-          "sha256": "160d93b5c24408da554567939845e0bc6c204e8396abbea4a161254293b6ad43"
+          "file": "TetherLinkUtility-1.1.6-linux-x86_64.AppImage",
+          "url": "https://github.com/steadyline-labs/tetherlinkutility-site/releases/download/desktop-v1.1.6/TetherLinkUtility-1.1.6-linux-x86_64.AppImage",
+          "size": 33073656,
+          "sha256": "df1d134edb1238af458c9f238870f8958267a39f62bc3570eff766d97d302e23"
         },
         {
           "type": "deb",
           "label": ".deb",
-          "file": "tetherlinkutility_1.1.5_amd64.deb",
-          "url": "https://github.com/steadyline-labs/tetherlinkutility-site/releases/download/desktop-v1.1.5/tetherlinkutility_1.1.5_amd64.deb",
-          "size": 25730068,
-          "sha256": "f4a03c3c3ddebb9f6ccf99c98950f8233debb864fe918821474b8e4313a78262"
+          "file": "tetherlinkutility_1.1.6_amd64.deb",
+          "url": "https://github.com/steadyline-labs/tetherlinkutility-site/releases/download/desktop-v1.1.6/tetherlinkutility_1.1.6_amd64.deb",
+          "size": 25778936,
+          "sha256": "e5d7513d1dcee44c00148eec14123aa25a6598cd8e71579a49a96b1f792a7065"
         }
       ]
     }
   ],
-  "sumsUrl": "https://github.com/steadyline-labs/tetherlinkutility-site/releases/download/desktop-v1.1.5/SHA256SUMS",
+  "sumsUrl": "https://github.com/steadyline-labs/tetherlinkutility-site/releases/download/desktop-v1.1.6/SHA256SUMS",
   "quick": {
     "macos": [
       {
@@ -76,11 +76,11 @@
     ],
     "linux": [
       {
-        "cmd": "curl -LO https://github.com/steadyline-labs/tetherlinkutility-site/releases/download/desktop-v1.1.5/tetherlinkutility_1.1.5_amd64.deb\nsudo apt install ./tetherlinkutility_1.1.5_amd64.deb",
+        "cmd": "curl -LO https://github.com/steadyline-labs/tetherlinkutility-site/releases/download/desktop-v1.1.6/tetherlinkutility_1.1.6_amd64.deb\nsudo apt install ./tetherlinkutility_1.1.6_amd64.deb",
         "pending": false
       },
       {
-        "cmd": "curl -LO https://github.com/steadyline-labs/tetherlinkutility-site/releases/download/desktop-v1.1.5/TetherLinkUtility-1.1.5-linux-x86_64.AppImage\nchmod +x TetherLinkUtility-1.1.5-linux-x86_64.AppImage\n./TetherLinkUtility-1.1.5-linux-x86_64.AppImage",
+        "cmd": "curl -LO https://github.com/steadyline-labs/tetherlinkutility-site/releases/download/desktop-v1.1.6/TetherLinkUtility-1.1.6-linux-x86_64.AppImage\nchmod +x TetherLinkUtility-1.1.6-linux-x86_64.AppImage\n./TetherLinkUtility-1.1.6-linux-x86_64.AppImage",
         "pending": false
       }
     ]
