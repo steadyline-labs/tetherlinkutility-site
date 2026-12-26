@@ -39,7 +39,7 @@ $ErrorActionPreference = 'Stop'
 $Host.UI.RawUI.WindowTitle = 'TLU connect'
 
 # --- This file's version (desktop-versions.txt "windows=" on the site) ---
-$ScriptVersion = 20261124
+$ScriptVersion = 20261226
 $ScriptUrl   = 'https://tetherlinkutility.com/downloads/TLU-Windows-Setup.cmd'
 $VersionsUrl = 'https://tetherlinkutility.com/downloads/desktop-versions.txt'
 
@@ -336,10 +336,16 @@ $config = @'
   "log": { "level": "info", "timestamp": true, "output": "sing-box.log" },
   "dns": {
     "servers": [
-      { "type": "tcp", "tag": "remote", "server": "8.8.8.8", "detour": "phone-socks5" },
-      { "type": "local", "tag": "local", "detour": "direct" }
+      { "type": "tcp", "tag": "remote", "server": "dns.google", "detour": "phone-socks5" },
+      { "type": "local", "tag": "local", "detour": "direct" },
+      { "type": "fakeip", "tag": "fakeip", "inet4_range": "198.18.0.0/15" }
     ],
-    "rules": [ { "query_type": ["AAAA", "HTTPS"], "action": "predefined" } ],
+    "rules": [
+      { "domain": ["dns.msftncsi.com"], "query_type": ["A"], "action": "predefined",
+        "answer": ["dns.msftncsi.com. IN A 131.107.255.255"] },
+      { "query_type": ["AAAA", "HTTPS"], "action": "predefined" },
+      { "query_type": ["A"], "server": "fakeip" }
+    ],
     "final": "remote",
     "strategy": "ipv4_only"
   },

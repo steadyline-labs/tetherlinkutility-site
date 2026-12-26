@@ -9,6 +9,20 @@
       "guideAnchor": "windows-setup-file",
       "versions": [
         {
+          "version": "20261226",
+          "date": "2026-12-26",
+          "url": "/downloads/archive/windows/20261226/TLU-Windows-Setup.cmd",
+          "sha256": "a454bb2ddabac94c7d3b85cfd177c5cba4945a8f4d754c92a8d33ecae78079d4",
+          "size": 22324,
+          "notes": {
+            "en": "Works on more mobile networks, including IPv6-only ones.",
+            "es": "Funciona en más redes móviles, incluidas las que solo usan IPv6.",
+            "hi": "अब ज़्यादा मोबाइल नेटवर्क पर चलता है, जिनमें सिर्फ़ IPv6 वाले नेटवर्क भी शामिल हैं।",
+            "pt": "Funciona em mais redes móveis, incluindo as que usam só IPv6.",
+            "tr": "Daha fazla mobil ağda çalışır, yalnızca IPv6 kullanan ağlar dahil."
+          }
+        },
+        {
           "version": "20261124",
           "date": "2026-11-24",
           "url": "/downloads/archive/windows/20261124/TLU-Windows-Setup.cmd",
