@@ -37,7 +37,7 @@
       },
       {
         "name": "Scan it with the other phone",
-        "text": "On the other phone, open Tether Link Utility, tap Use another phone's internet, then Scan QR code. Laptop or TV: on the sharing phone open Laptop / manual setup, join the Wi-Fi shown (it may say \"No internet\"; that's normal), then use the setup file (Windows) or the script (Mac), or type the host and port (Linux, iPhone with Potatso, TV, game console). The app's screen waits by itself until the device connects."
+        "text": "On the other phone, open Tether Link Utility, tap Use another phone's internet, then Scan QR code. Laptop, or a TV that has a proxy setting: on the sharing phone open Laptop / manual setup, join the Wi-Fi shown (it may say \"No internet\"; that's normal), then use the setup file (Windows) or the script (Mac), or type the host and port (Linux, iPhone with Potatso, a TV with a proxy setting). The app's screen waits by itself until the device connects. Works on any device where you can set a proxy."
       },
       {
         "name": "Start browsing",
@@ -119,7 +119,7 @@
       },
       {
         "title": "Scan it with the other phone",
-        "text": "The other phone scans and connects. A laptop or TV uses Laptop / manual setup: join the Wi-Fi and enter the host and port."
+        "text": "The other phone scans and connects. A laptop, or a TV that has a proxy setting, uses Laptop / manual setup: join the Wi-Fi and enter the host and port."
       },
       {
         "title": "Start browsing",

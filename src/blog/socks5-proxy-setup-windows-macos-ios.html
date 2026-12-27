@@ -7,7 +7,7 @@ ldHeadline: "How to Set Up a SOCKS5 Proxy on Windows, macOS & iOS"
 h3Style: true
 sitemap:
   order: 7
-  lastmod: "2026-11-20"
+  lastmod: "2026-12-27"
   changefreq: "monthly"
   priority: "0.6"
 index:
@@ -27,7 +27,7 @@ extraJsonLd: |2
         {
           "@type": "HowToStep",
           "name": "Install first, then join the phone's Wi-Fi",
-          "text": "While your device still has its normal internet, download what it needs: the setup file on a Windows PC, our script on a Mac, Potatso on an iPhone. Then open Tether Link Utility on the sharing phone, tap START SHARING, then Show QR code. A phone scans the code; for a laptop or TV, open Laptop / manual setup on the same screen. Then join the Wi-Fi shown with the Password shown, and enter the two values (SOCKS Host and Port). That Wi-Fi may show 'No internet'; that's normal. The app's screen waits by itself until the device connects."
+          "text": "While your device still has its normal internet, download what it needs: the setup file on a Windows PC, our script on a Mac, Potatso on an iPhone. Then open Tether Link Utility on the sharing phone, tap START SHARING, then Show QR code. A phone scans the code; for a laptop, or a TV with a proxy setting, open Laptop / manual setup on the same screen. Then join the Wi-Fi shown with the Password shown, and enter the two values (SOCKS Host and Port). That Wi-Fi may show 'No internet'; that's normal. The app's screen waits by itself until the device connects."
         },
         {
           "@type": "HowToStep",
@@ -88,7 +88,7 @@ extraJsonLd: |2
         <p>No internet on that device? Connect it to any other Wi-Fi for a few minutes (home, work, café) and download from there. A Windows PC can also get the setup file from the phone: download it on the phone and send it to the PC by Bluetooth or USB cable.</p>
       <!--help::install--></li>
       <li>On the sharing phone, open Tether Link Utility and tap <strong>START SHARING</strong>. The first time, the app says <strong>One permission is needed</strong>: tap <strong>Allow</strong>, then <strong>OK</strong> in the phone's <strong>Connection request</strong> window.<!--help::start-sharing--></li>
-      <li>Tap <strong>Show QR code</strong>. For a phone, the other phone scans this code. For a laptop, TV or game console, open <strong>Laptop / manual setup</strong> on the same screen to see the Wi-Fi name, password, host and port.<!--help::start-sharing--></li>
+      <li>Tap <strong>Show QR code</strong>. For a phone, the other phone scans this code. For a laptop, or a TV that has a proxy setting, open <strong>Laptop / manual setup</strong> on the same screen to see the Wi-Fi name, password, host and port.<!--help::start-sharing--></li>
       <li>For a Windows PC or a Mac, the <strong>Laptop or TV?</strong> list in the QR sheet shows the file to download. For a phone without the app, tap <strong>No app on the other phone? Send it</strong> and the app shows how to install it. Don't join the phone's Wi-Fi yet.<!--help::install--></li>
       <li><strong>Then</strong>, on your device, join the Wi-Fi the app shows under <strong>Wi-Fi</strong>, with the <strong>Password</strong> shown. If it says "No internet", that's normal.<!--help::join-wifi--></li>
       <li>Enter the two values the app shows (<strong>SOCKS Host</strong> or <strong>Server</strong>, and <strong>Port</strong>) as described below for your device. The app's screen waits by itself and moves on when the device connects.<!--help::start-sharing--></li>
@@ -286,8 +286,8 @@ extraJsonLd: |2
       <p><strong>DNS tip:</strong> let DNS lookups go through the proxy as well. In Firefox, tick <strong>Proxy DNS when using SOCKS v5</strong>; Shadowrocket does this by default. The macOS System Settings SOCKS proxy does not send DNS through the proxy, so on a Mac use <a href="#macos">our script</a> for full coverage. sing-box's TUN mode handles DNS for every app automatically.</p>
     </div>
 
-    <h2 id="other">TVs and game consoles</h2>
-    <p>Most TVs and game consoles can't use the phone's internet this way. In the app, tap <strong>Other (TV, game console…)</strong>. To try anyway, tap <strong>Try anyway</strong>, join the Wi-Fi shown on the device, and if its network settings have a proxy option, enter the two values. Otherwise tap <strong>Choose another device</strong> and connect a phone, tablet or computer instead.</p>
+    <h2 id="other">TVs and other devices</h2>
+    <p>Works on any device where you can set a proxy. On a TV with a proxy option in its network settings: in the app, choose <strong>Other</strong>, tap <strong>Try anyway</strong>, join the Wi-Fi shown on the TV and enter the two values.</p>
 
     <h2 id="still-not-connected">Still not connected?</h2>
     <p>On the app's connect screen, tap <strong>Still not connected?</strong> and pick what you see on the other device:</p>

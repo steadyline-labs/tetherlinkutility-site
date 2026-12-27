@@ -6,7 +6,7 @@ modified: "2026-11-03"
 h3Style: true
 sitemap:
   order: 28
-  lastmod: "2026-11-20"
+  lastmod: "2026-12-27"
   changefreq: "monthly"
   priority: "0.6"
 index:
@@ -22,7 +22,7 @@ extraJsonLd: |2
         {
           "@type": "HowToStep",
           "name": "Önce kur, sonra telefonun Wi-Fi'ına bağlan",
-          "text": "Cihazında normal internet hâlâ varken gerekeni indir: Windows bilgisayarda kurulum dosyası, Mac'te betiğimiz, iPhone'da Potatso. Sonra paylaşan telefonda Tether Link Utility'yi aç, PAYLAŞIMI BAŞLAT'a, sonra QR kodu göster'e dokun. Telefon kodu tarar; bilgisayar veya TV için aynı ekranda Bilgisayar / elle kurulum'u aç. Sonra gösterilen Wi-Fi'ye, Şifre altındaki şifreyle bağlan ve iki değeri (SOCKS sunucusu ve Port) gir. Bu Wi-Fi 'İnternet yok' diyebilir; bu normal. Uygulamanın ekranı, cihaz bağlanana kadar kendiliğinden bekler."
+          "text": "Cihazında normal internet hâlâ varken gerekeni indir: Windows bilgisayarda kurulum dosyası, Mac'te betiğimiz, iPhone'da Potatso. Sonra paylaşan telefonda Tether Link Utility'yi aç, PAYLAŞIMI BAŞLAT'a, sonra QR kodu göster'e dokun. Telefon kodu tarar; bilgisayar veya proxy ayarı olan TV için aynı ekranda Bilgisayar / elle kurulum'u aç. Sonra gösterilen Wi-Fi'ye, Şifre altındaki şifreyle bağlan ve iki değeri (SOCKS sunucusu ve Port) gir. Bu Wi-Fi 'İnternet yok' diyebilir; bu normal. Uygulamanın ekranı, cihaz bağlanana kadar kendiliğinden bekler."
         },
         {
           "@type": "HowToStep",
@@ -84,7 +84,7 @@ extraJsonLd: |2
         <p>Cihazın interneti yok mu? Birkaç dakikalığına başka bir Wi-Fi'ye bağla (ev, iş, kafe) ve oradan indir. Windows bilgisayar kurulum dosyasını telefondan da alabilir: dosyayı telefona indir ve Bluetooth ya da USB kabloyla bilgisayara gönder.</p>
       <!--help::install--></li>
       <li>Paylaşan telefonda Tether Link Utility'yi aç ve <strong>PAYLAŞIMI BAŞLAT</strong>'a dokun. İlk seferde uygulama <strong>Bir izin gerekiyor</strong> der: <strong>İzin ver</strong>'e, sonra telefonun <strong>Bağlantı isteği</strong> penceresinde <strong>Tamam</strong>'a dokun.<!--help::start-sharing--></li>
-      <li><strong>QR kodu göster</strong>'e dokun. Telefon için diğer telefon bu kodu tarar. Bilgisayar, TV ya da oyun konsolu için aynı ekranda <strong>Bilgisayar / elle kurulum</strong>'u açıp Wi-Fi adını, şifreyi, host ve portu gör.<!--help::start-sharing--></li>
+      <li><strong>QR kodu göster</strong>'e dokun. Telefon için diğer telefon bu kodu tarar. Bilgisayar ya da proxy ayarı olan TV için aynı ekranda <strong>Bilgisayar / elle kurulum</strong>'u açıp Wi-Fi adını, şifreyi, host ve portu gör.<!--help::start-sharing--></li>
       <li>Windows bilgisayar ya da Mac için QR sayfasındaki <strong>Bilgisayar veya TV?</strong> listesi indireceğin dosyayı gösterir. Telefonda uygulama yoksa <strong>Diğer telefonda uygulama yok mu? Gönder</strong>'e dokun; uygulama nasıl kuracağını gösterir. Telefonun Wi-Fi'ına henüz bağlanma.<!--help::install--></li>
       <li><strong>Sonra</strong> cihazda, uygulamanın <strong>Wi-Fi</strong> altında gösterdiği Wi-Fi'ye, <strong>Şifre</strong> altındaki şifreyle bağlan. "İnternet yok" derse bu normal.<!--help::join-wifi--></li>
       <li>Uygulamanın gösterdiği iki değeri (<strong>SOCKS sunucusu</strong> veya <strong>Sunucu</strong>, ve <strong>Port</strong>) aşağıda cihazın için anlatıldığı gibi gir. Uygulamanın ekranı kendiliğinden bekler ve cihaz bağlanınca ilerler.<!--help::start-sharing--></li>
@@ -283,8 +283,8 @@ extraJsonLd: |2
       <p><strong>DNS ipucu:</strong> DNS sorgularının da proxy üzerinden gitmesini sağla. Firefox'ta <strong>SOCKS v5 kullanırken vekil sunucu DNS'ini kullan</strong>'ı işaretle; Shadowrocket bunu varsayılan olarak yapar. macOS'un Sistem Ayarları'ndaki SOCKS ayarı DNS'i proxy'den geçirmez, bu yüzden Mac'te tam kapsama için <a href="#macos">betiğimizi</a> kullan. Böylece alan adı çözümlemesi de aynı bağlantıyı kullanır ve bazı sitelerin açılmaması gibi sorunlar önlenir. sing-box TUN modu DNS'i diğer trafikle birlikte zaten yakalar.</p>
     </div>
 
-    <h2 id="other">TV ve oyun konsolları</h2>
-    <p>TV ve oyun konsollarının çoğu, telefonun internetini bu yolla kullanamaz. Uygulamada <strong>Diğer (TV, oyun konsolu…)</strong>'na dokun. Denemek için <strong>Yine de dene</strong>'ye dokun, cihazda gösterilen Wi-Fi'ye bağlan ve ağ ayarlarında proxy seçeneği varsa iki değeri gir. Yoksa <strong>Başka bir cihaz seç</strong>'e dokun ve bunun yerine bir telefon, tablet veya bilgisayar bağla.</p>
+    <h2 id="other">TV ve diğer cihazlar</h2>
+    <p>Proxy ayarı yapılabilen her cihazda kullanabilirsiniz. Ağ ayarlarında proxy seçeneği olan bir TV için: uygulamada <strong>Diğer</strong> seçeneğini seç, <strong>Yine de dene</strong>'ye dokun, TV'de gösterilen Wi-Fi'ye bağlan ve iki değeri gir.</p>
 
     <h2 id="still-not-connected">Hâlâ bağlanmadı mı?</h2>
     <p>Uygulamanın bağlantı ekranında <strong>Hâlâ bağlanmadı mı?</strong>'ya dokun ve diğer cihazda ne gördüğünü seç:</p>

@@ -38,7 +38,7 @@
       },
       {
         "name": "Escanéalo con el otro teléfono",
-        "text": "En el otro teléfono, abre Tether Link Utility, toca Use another phone's internet y luego Scan QR code. Computadora o TV: en el teléfono que comparte abre Laptop / manual setup, únete al Wi-Fi que aparece (puede decir \"Sin internet\"; es normal) y usa el archivo de instalación (Windows) o el script (Mac), o escribe el host y el puerto (Linux, iPhone con Potatso, TV, consola). La pantalla de la app espera sola hasta que el dispositivo se conecta."
+        "text": "En el otro teléfono, abre Tether Link Utility, toca Use another phone's internet y luego Scan QR code. Computadora, o TV con ajustes de proxy: en el teléfono que comparte abre Laptop / manual setup, únete al Wi-Fi que aparece (puede decir \"Sin internet\"; es normal) y usa el archivo de instalación (Windows) o el script (Mac), o escribe el host y el puerto (Linux, iPhone con Potatso, TV con ajustes de proxy). La pantalla de la app espera sola hasta que el dispositivo se conecta. Funciona en cualquier dispositivo donde puedas configurar un proxy."
       },
       {
         "name": "Empieza a navegar",
@@ -120,7 +120,7 @@
       },
       {
         "title": "Escanéalo con el otro teléfono",
-        "text": "El otro teléfono escanea y se conecta. Una computadora o una TV usa Laptop / manual setup: se une al Wi-Fi y escribe el host y el puerto."
+        "text": "El otro teléfono escanea y se conecta. Una computadora, o una TV con ajustes de proxy, usa Laptop / manual setup: se une al Wi-Fi y escribe el host y el puerto."
       },
       {
         "title": "Empieza a navegar",

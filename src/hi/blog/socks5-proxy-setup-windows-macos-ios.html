@@ -8,7 +8,7 @@ carrierTable: true
 h3Style: true
 sitemap:
   order: 39
-  lastmod: "2026-11-20"
+  lastmod: "2026-12-27"
   changefreq: "monthly"
   priority: "0.6"
 index:
@@ -24,7 +24,7 @@ extraJsonLd: |2-
         {
           "@type": "HowToStep",
           "name": "Install first, then join the phone's Wi-Fi",
-          "text": "While your device still has its normal internet, download what it needs: the setup file on a Windows PC, our script on a Mac, Potatso on an iPhone. Then open Tether Link Utility on the sharing phone, tap START SHARING, then Show QR code. A phone scans the code; for a laptop or TV, open Laptop / manual setup on the same screen. Then join the Wi-Fi shown with the Password shown, and enter the two values (SOCKS Host and Port). That Wi-Fi may show 'No internet'; that's normal. The app's screen waits by itself until the device connects."
+          "text": "While your device still has its normal internet, download what it needs: the setup file on a Windows PC, our script on a Mac, Potatso on an iPhone. Then open Tether Link Utility on the sharing phone, tap START SHARING, then Show QR code. A phone scans the code; for a laptop, or a TV with a proxy setting, open Laptop / manual setup on the same screen. Then join the Wi-Fi shown with the Password shown, and enter the two values (SOCKS Host and Port). That Wi-Fi may show 'No internet'; that's normal. The app's screen waits by itself until the device connects."
         },
         {
           "@type": "HowToStep",
@@ -85,7 +85,7 @@ extraJsonLd: |2-
         <p>उस डिवाइस पर इंटरनेट नहीं है? उसे कुछ मिनट के लिए किसी दूसरे Wi-Fi (घर, ऑफ़िस, कैफ़े) से जोड़ें और वहीं से डाउनलोड करें। Windows PC सेटअप फ़ाइल फ़ोन से भी ले सकता है: फ़ाइल फ़ोन पर डाउनलोड करें और Bluetooth या USB केबल से PC पर भेजें।</p>
       <!--help::install--></li>
       <li>शेयर करने वाले फ़ोन पर Tether Link Utility खोलें और <strong>START SHARING</strong> दबाएं। पहली बार ऐप <strong>One permission is needed</strong> दिखाता है: <strong>Allow</strong> दबाएं, फिर फ़ोन की <strong>कनेक्शन अनुरोध</strong> (Connection request) विंडो में <strong>ठीक है</strong> (OK) दबाएं।<!--help::start-sharing--></li>
-      <li><strong>Show QR code</strong> दबाएं। फ़ोन के लिए दूसरा फ़ोन यह कोड स्कैन करता है। लैपटॉप, TV या गेम कंसोल के लिए उसी स्क्रीन पर <strong>Laptop / manual setup</strong> खोलें, वहाँ Wi-Fi का नाम, पासवर्ड, होस्ट और पोर्ट दिखते हैं।<!--help::start-sharing--></li>
+      <li><strong>Show QR code</strong> दबाएं। फ़ोन के लिए दूसरा फ़ोन यह कोड स्कैन करता है। लैपटॉप, या प्रॉक्सी सेटिंग वाले TV के लिए उसी स्क्रीन पर <strong>Laptop / manual setup</strong> खोलें, वहाँ Wi-Fi का नाम, पासवर्ड, होस्ट और पोर्ट दिखते हैं।<!--help::start-sharing--></li>
       <li>Windows PC या Mac के लिए QR शीट की <strong>Laptop or TV?</strong> लिस्ट डाउनलोड करने वाली फ़ाइल दिखाती है। जिस फ़ोन में ऐप नहीं है, उसके लिए <strong>No app on the other phone? Send it</strong> दबाएं; ऐप इंस्टॉल करने का तरीका दिखाएगा। अभी फ़ोन के Wi-Fi से न जुड़ें।<!--help::install--></li>
       <li><strong>इसके बाद</strong> अपने डिवाइस पर ऐप में <strong>Wi-Fi</strong> के नीचे दिखे Wi-Fi से, <strong>Password</strong> के नीचे दिखे पासवर्ड के साथ जुड़ें। अगर "No internet" दिखे, तो यह सामान्य है।<!--help::join-wifi--></li>
       <li>ऐप में दिखी दो वैल्यू (<strong>SOCKS Host</strong> या <strong>Server</strong>, और <strong>Port</strong>) नीचे अपने डिवाइस के सेटअप में डालें। ऐप की स्क्रीन अपने आप इंतज़ार करती है और डिवाइस जुड़ते ही आगे बढ़ जाती है।<!--help::start-sharing--></li>
@@ -283,8 +283,8 @@ extraJsonLd: |2-
       <p><strong>DNS टिप:</strong> पक्का करें कि DNS क्वेरी भी प्रॉक्सी से जाएं। Firefox में <strong>SOCKS v5 उपयोग करने पर स्थानापन्न डीएनएस</strong> (Proxy DNS when using SOCKS v5) चेक करें; Shadowrocket यह डिफ़ॉल्ट रूप से करता है। macOS की System Settings वाली SOCKS सेटिंग DNS को प्रॉक्सी से नहीं भेजती, इसलिए Mac पर पूरी कवरेज के लिए <a href="#macos">हमारी स्क्रिप्ट</a> इस्तेमाल करें। ऊपर बताया गया sing-box का TUN मोड यह अपने आप संभालता है, क्योंकि यह हर ऐप की सेटिंग पर निर्भर रहने के बजाय बाकी ट्रैफ़िक के साथ DNS भी प्रॉक्सी से भेजता है।</p>
     </div>
 
-    <h2 id="other">TV और गेम कंसोल</h2>
-    <p>ज़्यादातर TV और गेम कंसोल इस तरह फ़ोन का इंटरनेट इस्तेमाल नहीं कर पाते। ऐप में <strong>Other (TV, game console…)</strong> दबाएं। फिर भी आज़माना हो तो <strong>Try anyway</strong> दबाएं, डिवाइस पर दिखे Wi-Fi से जुड़ें, और अगर उसकी नेटवर्क सेटिंग में प्रॉक्सी का विकल्प हो तो दो वैल्यू डालें। नहीं तो <strong>Choose another device</strong> दबाएं और उसकी जगह कोई फ़ोन, टैबलेट या कंप्यूटर जोड़ें।</p>
+    <h2 id="other">TV और दूसरे डिवाइस</h2>
+    <p>जिस भी डिवाइस में प्रॉक्सी सेट की जा सकती है, उस पर काम करता है। अगर TV की नेटवर्क सेटिंग में प्रॉक्सी का विकल्प है: ऐप में <strong>Other</strong> चुनें, <strong>Try anyway</strong> दबाएं, TV पर दिखाए गए Wi-Fi से जुड़ें और दो वैल्यू डालें।</p>
 
     <h2 id="still-not-connected">अब भी कनेक्ट नहीं हुआ?</h2>
     <p>ऐप की कनेक्ट स्क्रीन पर <strong>Still not connected?</strong> दबाएं और चुनें कि दूसरे डिवाइस पर क्या दिख रहा है:</p>

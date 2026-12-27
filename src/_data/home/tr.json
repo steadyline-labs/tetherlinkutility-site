@@ -39,7 +39,7 @@
       },
       {
         "name": "Diğer telefonla tara",
-        "text": "Diğer telefonda Tether Link Utility'yi aç, Başka bir telefonun internetini kullan'a, sonra QR kodu tara'ya dokun. Bilgisayar veya TV: paylaşan telefonda Bilgisayar / elle kurulum satırını aç, gösterilen Wi-Fi'ye bağlan (\"İnternet yok\" diyebilir; bu normal), sonra kurulum dosyasını (Windows) ya da betiği (Mac) kullan veya host ile portu yaz (Linux, Potatso'lu iPhone, TV, oyun konsolu). Uygulamanın ekranı, cihaz bağlanana kadar kendiliğinden bekler."
+        "text": "Diğer telefonda Tether Link Utility'yi aç, Başka bir telefonun internetini kullan'a, sonra QR kodu tara'ya dokun. Bilgisayar veya proxy ayarı olan TV: paylaşan telefonda Bilgisayar / elle kurulum satırını aç, gösterilen Wi-Fi'ye bağlan (\"İnternet yok\" diyebilir; bu normal), sonra kurulum dosyasını (Windows) ya da betiği (Mac) kullan veya host ile portu yaz (Linux, Potatso'lu iPhone, proxy ayarı olan TV). Uygulamanın ekranı, cihaz bağlanana kadar kendiliğinden bekler. Proxy ayarı yapılabilen her cihazda kullanabilirsiniz."
       },
       {
         "name": "Gezinmeye başla",
@@ -121,7 +121,7 @@
       },
       {
         "title": "Diğer telefonla tara",
-        "text": "Diğer telefon tarar ve bağlanır. Bilgisayar ya da TV, Bilgisayar / elle kurulum satırını kullanır: Wi-Fi'ye bağlanıp host ile portu girer."
+        "text": "Diğer telefon tarar ve bağlanır. Bilgisayar ya da proxy ayarı olan TV, Bilgisayar / elle kurulum satırını kullanır: Wi-Fi'ye bağlanıp host ile portu girer."
       },
       {
         "title": "Gezinmeye başla",

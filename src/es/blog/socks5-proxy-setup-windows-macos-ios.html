@@ -6,7 +6,7 @@ modified: "2026-11-03"
 h3Style: true
 sitemap:
   order: 81
-  lastmod: "2026-11-20"
+  lastmod: "2026-12-27"
   changefreq: "monthly"
   priority: "0.6"
 index:
@@ -22,7 +22,7 @@ extraJsonLd: |2
         {
           "@type": "HowToStep",
           "name": "Instala primero y luego únete al Wi-Fi del celular",
-          "text": "Mientras tu dispositivo todavía tiene su internet normal, descarga lo que necesita: el archivo de instalación en una PC con Windows, nuestro script en una Mac, Potatso en un iPhone. Luego abre Tether Link Utility en el celular que comparte, toca START SHARING y luego Show QR code. Un teléfono escanea el código; para una computadora o TV, abre Laptop / manual setup en la misma pantalla. Después únete al Wi-Fi que aparece con la contraseña de Password, y escribe los dos valores (SOCKS Host y Port). Ese Wi-Fi puede mostrar 'Sin internet'; es normal. La pantalla de la app espera sola hasta que el dispositivo se conecta."
+          "text": "Mientras tu dispositivo todavía tiene su internet normal, descarga lo que necesita: el archivo de instalación en una PC con Windows, nuestro script en una Mac, Potatso en un iPhone. Luego abre Tether Link Utility en el celular que comparte, toca START SHARING y luego Show QR code. Un teléfono escanea el código; para una computadora, o una TV con ajustes de proxy, abre Laptop / manual setup en la misma pantalla. Después únete al Wi-Fi que aparece con la contraseña de Password, y escribe los dos valores (SOCKS Host y Port). Ese Wi-Fi puede mostrar 'Sin internet'; es normal. La pantalla de la app espera sola hasta que el dispositivo se conecta."
         },
         {
           "@type": "HowToStep",
@@ -83,7 +83,7 @@ extraJsonLd: |2
         <p>¿Ese dispositivo no tiene internet? Conéctalo unos minutos a cualquier otro Wi-Fi (casa, trabajo, café) y descarga desde ahí. Una PC con Windows también puede recibir el archivo de instalación desde el celular: descárgalo en el celular y envíalo a la PC por Bluetooth o con un cable USB.</p>
       <!--help::install--></li>
       <li>En el celular que comparte, abre Tether Link Utility y toca <strong>START SHARING</strong>. La primera vez, la app muestra <strong>One permission is needed</strong>: toca <strong>Allow</strong> y luego <strong>Aceptar</strong> (u <strong>OK</strong>) en la ventana <strong>Solicitud de conexión</strong> del celular.<!--help::start-sharing--></li>
-      <li>Toca <strong>Show QR code</strong>. Para un teléfono, el otro teléfono escanea este código. Para una computadora, TV o consola, abre <strong>Laptop / manual setup</strong> en la misma pantalla y verás el nombre del Wi-Fi, la contraseña, el host y el puerto.<!--help::start-sharing--></li>
+      <li>Toca <strong>Show QR code</strong>. Para un teléfono, el otro teléfono escanea este código. Para una computadora, o una TV con ajustes de proxy, abre <strong>Laptop / manual setup</strong> en la misma pantalla y verás el nombre del Wi-Fi, la contraseña, el host y el puerto.<!--help::start-sharing--></li>
       <li>Para una PC con Windows o una Mac, la lista <strong>Laptop or TV?</strong> de la hoja del QR muestra el archivo que hay que descargar. Para un teléfono sin la app, toca <strong>No app on the other phone? Send it</strong> y la app te muestra cómo instalarla. Todavía no te unas al Wi-Fi del celular.<!--help::install--></li>
       <li><strong>Después</strong>, en tu dispositivo, únete al Wi-Fi que la app muestra en <strong>Wi-Fi</strong>, con la contraseña que aparece en <strong>Password</strong>. Si dice "Sin internet", es normal.<!--help::join-wifi--></li>
       <li>Escribe los dos valores que muestra la app (<strong>SOCKS Host</strong> o <strong>Server</strong>, y <strong>Port</strong>) como se explica abajo para tu dispositivo. La pantalla de la app espera sola y avanza cuando el dispositivo se conecta.<!--help::start-sharing--></li>
@@ -282,8 +282,8 @@ extraJsonLd: |2
       <p><strong>Consejo sobre DNS:</strong> haz que las consultas DNS también pasen por el proxy. En Firefox, marca <strong>Proxy DNS cuando uses SOCKS v5</strong>; Shadowrocket lo hace de forma predeterminada. El proxy SOCKS de Ajustes del Sistema en macOS no envía el DNS por el proxy, así que en una Mac usa <a href="#macos">nuestro script</a> para una cobertura completa. El modo TUN de sing-box se encarga del DNS de todas las apps automáticamente.</p>
     </div>
 
-    <h2 id="other">Televisores y consolas de videojuegos</h2>
-    <p>La mayoría de los televisores y consolas no pueden usar el internet del celular de esta forma. En la app, toca <strong>Other (TV, game console…)</strong>. Para intentarlo igual, toca <strong>Try anyway</strong>, une el dispositivo al Wi-Fi que aparece y, si sus ajustes de red tienen una opción de proxy, escribe los dos valores. Si no, toca <strong>Choose another device</strong> y conecta un celular, una tablet o una computadora.</p>
+    <h2 id="other">Televisores y otros dispositivos</h2>
+    <p>Funciona en cualquier dispositivo donde puedas configurar un proxy. En un televisor con opción de proxy en sus ajustes de red: en la app, elige <strong>Other</strong>, toca <strong>Try anyway</strong>, une el televisor al Wi-Fi que aparece y escribe los dos valores.</p>
 
     <h2 id="still-not-connected">¿Todavía no se conecta?</h2>
     <p>En la pantalla de conexión de la app, toca <strong>Still not connected?</strong> y elige lo que ves en el otro dispositivo:</p>
