@@ -9,6 +9,20 @@
       "guideAnchor": "windows-setup-file",
       "versions": [
         {
+          "version": "20261227",
+          "date": "2026-12-27",
+          "url": "/downloads/archive/windows/20261227/TLU-Windows-Setup.cmd",
+          "sha256": "dd6c0ccff26fd68731d64a18a1426b0843ea16ac885e408572c0dff668998d2c",
+          "size": 23139,
+          "notes": {
+            "en": "No more \"Unknown Publisher\" question each time you open the TLU connect shortcut.",
+            "es": "El acceso directo TLU connect ya no pregunta \"Editor desconocido\" cada vez que lo abres.",
+            "hi": "TLU connect शॉर्टकट खोलने पर अब हर बार \"Unknown Publisher\" वाला सवाल नहीं आता।",
+            "pt": "O atalho TLU connect não pergunta mais \"Editor desconhecido\" toda vez que você o abre.",
+            "tr": "TLU connect kısayolu artık her açılışta \"Bilinmeyen Yayımcı\" sorusu çıkarmıyor."
+          }
+        },
+        {
           "version": "20261226",
           "date": "2026-12-26",
           "url": "/downloads/archive/windows/20261226/TLU-Windows-Setup.cmd",

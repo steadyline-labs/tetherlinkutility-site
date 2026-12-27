@@ -21,7 +21,9 @@ rem      IPv6 off, so nothing skips the phone app. Both are put back when
 rem      you close the window (or on the next run, if that was missed).
 rem      If Windows restarts while connected, a small startup task
 rem      ("TLU network restore") puts them back and then removes itself.
-rem   6. Adds a "TLU connect" shortcut on your desktop for next time.
+rem   6. Adds a "TLU connect" shortcut on your desktop for next time. It
+rem      clears the "downloaded from the internet" mark on this file and on
+rem      what it installs, so Windows does not ask "Unknown Publisher" again.
 rem
 rem  The only other network call: it reads our small version file
 rem  (tetherlinkutility.com/downloads/desktop-versions.txt) and, when a
@@ -39,7 +41,7 @@ $ErrorActionPreference = 'Stop'
 $Host.UI.RawUI.WindowTitle = 'TLU connect'
 
 # --- This file's version (desktop-versions.txt "windows=" on the site) ---
-$ScriptVersion = 20261226
+$ScriptVersion = 20261227
 $ScriptUrl   = 'https://tetherlinkutility.com/downloads/TLU-Windows-Setup.cmd'
 $VersionsUrl = 'https://tetherlinkutility.com/downloads/desktop-versions.txt'
 
@@ -51,6 +53,15 @@ $Hashes  = @{
 }
 
 function Say($text, $color = 'Gray') { Write-Host $text -ForegroundColor $color }
+
+# Removes the "downloaded from the internet" mark (Mark of the Web) from $paths.
+# A browser puts it on this file; Copy-Item carries it to the copy the desktop
+# shortcut runs, and Windows then asks "Unknown Publisher" on every start.
+function Clear-DownloadMark($paths) {
+  foreach ($path in $paths) {
+    if ($path -and (Test-Path -LiteralPath $path)) { Unblock-File -LiteralPath $path -ErrorAction SilentlyContinue }
+  }
+}
 function Fail($text) {
   Say ''
   Say $text 'Red'
@@ -79,6 +90,8 @@ if (-not $isAdmin) {
   }
   exit 0
 }
+
+Clear-DownloadMark @($Self)
 
 Say ''
 Say 'Tether Link Utility - connect this PC to your phone' 'Cyan'
@@ -263,6 +276,7 @@ if ($latest -gt $ScriptVersion -and $Self) {
     }
     if ($ok) {
       Copy-Item $new $Self -Force
+      Clear-DownloadMark @($Self)
       Remove-Item $new -Force -ErrorAction SilentlyContinue
       Say 'Updated. Starting the new version ...' 'Green'
       & ([scriptblock]::Create([IO.File]::ReadAllText($Self))) -Self $Self -AppDir $AppDir -Desktop $Desktop
@@ -322,6 +336,7 @@ if (-not (Test-Path $exe)) {
   Say 'Download checked (SHA256 OK).' 'Green'
   Expand-Archive -Path $zip -DestinationPath $AppDir -Force
   Remove-Item $zip -Force
+  Clear-DownloadMark @(Get-ChildItem -LiteralPath (Join-Path $AppDir $name) -Recurse -File | ForEach-Object FullName)
 }
 
 # --- 5. config.json and start --------------------------------------------------
@@ -377,6 +392,7 @@ $cfgPath = Join-Path $AppDir 'config.json'
 # --- 6. Desktop shortcut "TLU connect" (runs this file again, no re-download) ---
 $copy = Join-Path $AppDir 'TLU-Windows-Setup.cmd'
 if ($Self -and ((Resolve-Path $Self).Path -ne $copy)) { Copy-Item $Self $copy -Force }
+Clear-DownloadMark @($copy, $exe)
 try {
   $lnk = (New-Object -ComObject WScript.Shell).CreateShortcut((Join-Path $Desktop 'TLU connect.lnk'))
   $lnk.TargetPath = $copy
