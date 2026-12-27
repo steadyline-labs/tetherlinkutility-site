@@ -188,7 +188,7 @@
       "promo": {
         "label": "New: desktop app",
         "title": "Tether Link Utility for Mac, Windows and Linux",
-        "text": "Stuck behind your carrier's hotspot limits on a laptop? The free desktop app connects your computer to your phone's mobile data in one click. Enter the IP and port shown on the phone once, and after that it connects by itself. In Whole computer mode every app on the computer goes through the phone.",
+        "text": "Stuck behind your carrier's hotspot limits on a laptop? The free desktop app connects your computer to your phone's mobile data in one click. Enter the IP and port shown on the phone once; the app saves it, and after that you just click Open tunnel. In Whole computer mode every app on the computer goes through the phone.",
         "mac": "Apple silicon and Intel. Signed and notarized by Apple.",
         "windows": "Windows 10 and 11, 64-bit.",
         "linux": "x86_64 AppImage and .deb.",
@@ -394,7 +394,7 @@
       "promo": {
         "label": "Yeni: bilgisayar uygulaması",
         "title": "Mac, Windows ve Linux için Tether Link Utility",
-        "text": "Dizüstünde operatörün hotspot limitlerine mi takıldın? Ücretsiz bilgisayar uygulaması bilgisayarını tek tıkla telefonunun mobil verisine bağlar. Telefonda yazan IP ve portu bir kez gir, sonrasında kendisi bağlanır. Tüm bilgisayar modunda bilgisayardaki her uygulama telefondan çıkar.",
+        "text": "Dizüstünde operatörün hotspot limitlerine mi takıldın? Ücretsiz bilgisayar uygulaması bilgisayarını tek tıkla telefonunun mobil verisine bağlar. Telefonda yazan IP ve portu bir kez gir; uygulama kaydeder, sonrasında Tüneli aç'a tıklaman yeter. Tüm bilgisayar modunda bilgisayardaki her uygulama telefondan çıkar.",
         "mac": "Apple silicon ve Intel. Apple tarafından imzalı ve noter onaylı.",
         "windows": "Windows 10 ve 11, 64 bit.",
         "linux": "x86_64 AppImage ve .deb.",
@@ -600,7 +600,7 @@
       "promo": {
         "label": "नया: कंप्यूटर ऐप",
         "title": "Mac, Windows और Linux के लिए Tether Link Utility",
-        "text": "लैपटॉप पर कैरियर की हॉटस्पॉट लिमिट रोक रही है? मुफ़्त कंप्यूटर ऐप आपके कंप्यूटर को एक क्लिक में फ़ोन के मोबाइल डेटा से जोड़ता है। फ़ोन पर दिख रहा IP और पोर्ट एक बार डालें, उसके बाद यह खुद जुड़ जाता है। पूरा कंप्यूटर मोड में कंप्यूटर का हर ऐप फ़ोन से चलता है।",
+        "text": "लैपटॉप पर कैरियर की हॉटस्पॉट लिमिट रोक रही है? मुफ़्त कंप्यूटर ऐप आपके कंप्यूटर को एक क्लिक में फ़ोन के मोबाइल डेटा से जोड़ता है। फ़ोन पर दिख रहा IP और पोर्ट एक बार डालें, ऐप इसे सेव कर लेता है, उसके बाद बस Open tunnel पर क्लिक करें। पूरा कंप्यूटर मोड में कंप्यूटर का हर ऐप फ़ोन से चलता है।",
         "mac": "Apple silicon और Intel। Apple द्वारा साइन और नोटराइज़्ड।",
         "windows": "Windows 10 और 11, 64-बिट।",
         "linux": "x86_64 AppImage और .deb।",
@@ -810,7 +810,7 @@
       "promo": {
         "label": "Nuevo: app de escritorio",
         "title": "Tether Link Utility para Mac, Windows y Linux",
-        "text": "¿Te frena el límite de hotspot de tu operador en la laptop? La app de escritorio gratuita conecta tu computadora a los datos móviles de tu teléfono con un clic. Escribe una vez la IP y el puerto que muestra el teléfono y después se conecta sola. En el modo Toda la computadora, cada app pasa por el teléfono.",
+        "text": "¿Te frena el límite de hotspot de tu operador en la laptop? La app de escritorio gratuita conecta tu computadora a los datos móviles de tu teléfono con un clic. Escribe una vez la IP y el puerto que muestra el teléfono; la app la guarda y después basta con hacer clic en Open tunnel. En el modo Toda la computadora, cada app pasa por el teléfono.",
         "mac": "Apple silicon e Intel. Firmada y notarizada por Apple.",
         "windows": "Windows 10 y 11, 64 bits.",
         "linux": "AppImage x86_64 y .deb.",
@@ -1019,7 +1019,7 @@
       "promo": {
         "label": "Novo: app para computador",
         "title": "Tether Link Utility para Mac, Windows e Linux",
-        "text": "O limite de roteamento da operadora atrapalha no notebook? O app gratuito para computador conecta o computador aos dados móveis do celular com um clique. Digite uma vez o IP e a porta que aparecem no celular e depois ele se conecta sozinho. No modo Computador inteiro, todos os apps passam pelo celular.",
+        "text": "O limite de roteamento da operadora atrapalha no notebook? O app gratuito para computador conecta o computador aos dados móveis do celular com um clique. Digite uma vez o IP e a porta que aparecem no celular; o app salva, e depois é só clicar em Open tunnel. No modo Computador inteiro, todos os apps passam pelo celular.",
         "mac": "Apple silicon e Intel. Assinado e notarizado pela Apple.",
         "windows": "Windows 10 e 11, 64 bits.",
         "linux": "AppImage x86_64 e .deb.",
