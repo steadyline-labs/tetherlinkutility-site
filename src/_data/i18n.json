@@ -127,16 +127,20 @@
       "how": [
         "On the phone, open Tether Link Utility and tap <strong>START SHARING</strong>.",
         "On the computer, join the phone's Wi-Fi and open the Tether Link Utility app. The Wi-Fi name and password are under the QR code on the phone.",
-        "The first time, enter the IP and port shown on the phone, or click <strong>Search the network</strong>. If the phone is an iPhone, the search can take a while and may not find it. The app saves the server (your last 10) and next time connects to it by itself, also when you switch between saved phones.",
-        "Click <strong>Connect</strong>. Your computer now uses the phone's mobile data.",
-        "When you are done, click <strong>Disconnect</strong>. The app puts your computer's settings back the way they were."
+        "The first time, enter the IP and port shown on the phone, or click <strong>Search the network for a TLU server</strong>. If the phone is an iPhone, the search can take a while and may not find it. The app saves the server (your last 10).",
+        "Click <strong>Open tunnel</strong>. The tunnel uses whichever saved server answers, also when you switch between saved phones. In <strong>Whole computer</strong> mode every app on your computer now uses the phone's mobile data.",
+        "When you are done, click <strong>Close tunnel</strong>. The app puts your computer's settings back the way they were."
       ],
       "factsTitle": "Good to know",
       "facts": [
         "The desktop app is free. It shows no ads from ad networks, only a small card about our other apps.",
         "Your phone app's plan sets how many devices can connect: Free allows 1 device at a time, Pro allows 5.",
         "In <strong>Whole computer</strong> mode every app on the computer uses the phone's connection.",
-        "If the connection drops, the app puts your computer's settings back and reconnects to a saved server by itself."
+        "If the phone goes away and comes back, there is nothing to do: the open tunnel picks it up again. While no saved server answers, traffic stops instead of going out over the computer's own connection.",
+        "Quitting or force-closing the app closes the tunnel. Closing the window can leave the app running in the menu bar or system tray (a setting), with the tunnel still open.",
+        "The window has a fixed size. The sing-box output shows long lines that scroll sideways, with errors in red.",
+        "The app checks for a new version when it starts and once a day. If there is one, it shows a banner with a <strong>Download</strong> button. It does not install updates by itself.",
+        "Version 1.1.8 also opens the tunnel more reliably on busy Windows PCs."
       ],
       "version": "Version",
       "released": "Released",
@@ -329,16 +333,20 @@
       "how": [
         "Telefonda Tether Link Utility'yi açın ve <strong>PAYLAŞIMI BAŞLAT</strong>'a dokunun.",
         "Bilgisayarda telefonun Wi-Fi ağına bağlanın ve Tether Link Utility uygulamasını açın. Ağ adı ve şifresi telefondaki QR kodun altında yazar.",
-        "İlk seferde telefonda yazan IP ve portu girin ya da <strong>Ağda TLU server ara</strong>'ya tıklayın. Telefon iPhone ise arama zaman alabilir ve her zaman bulacağı garanti değildir. Uygulama server'ı kaydeder (son 10 server) ve sonraki seferlerde ona kendisi bağlanır, kayıtlı telefonlar arasında geçerken de.",
-        "<strong>Bağlan</strong>'a tıklayın. Bilgisayarınız artık telefonun mobil verisini kullanır.",
-        "İşiniz bitince <strong>Bağlantıyı kes</strong>'e tıklayın. Uygulama bilgisayarınızın ayarlarını eski haline getirir."
+        "İlk seferde telefonda yazan IP ve portu girin ya da <strong>Ağda TLU server ara</strong>'ya tıklayın. Telefon iPhone ise arama zaman alabilir ve her zaman bulacağı garanti değildir. Uygulama server'ı kaydeder (son 10 server).",
+        "<strong>Tüneli aç</strong>'a tıklayın. Tünel, kayıtlı server'lardan hangisi yanıt veriyorsa onu kullanır, kayıtlı telefonlar arasında geçerken de. <strong>Tüm bilgisayar</strong> modunda bilgisayarınızdaki her uygulama artık telefonun mobil verisini kullanır.",
+        "İşiniz bitince <strong>Tüneli kapat</strong>'a tıklayın. Uygulama bilgisayarınızın ayarlarını eski haline getirir."
       ],
       "factsTitle": "Bilmeniz gerekenler",
       "facts": [
         "Bilgisayar uygulaması ücretsizdir. Reklam ağlarından reklam göstermez, yalnızca diğer uygulamalarımızı tanıtan küçük bir kart vardır.",
         "Kaç cihazın bağlanabileceğini telefondaki uygulamanın planı belirler: Ücretsiz planda aynı anda 1 cihaz, Pro'da 5 cihaz.",
         "<strong>Tüm bilgisayar</strong> modunda bilgisayardaki bütün uygulamalar telefonun bağlantısını kullanır.",
-        "Bağlantı koparsa uygulama bilgisayarınızın ayarlarını eski haline getirir ve kayıtlı bir server'a kendisi yeniden bağlanır."
+        "Telefon gidip geri gelirse bir şey yapmanız gerekmez: açık tünel onu yeniden kullanır. Kayıtlı hiçbir server yanıt vermezken trafik bilgisayarın kendi bağlantısından çıkmaz, durur.",
+        "Uygulamadan çıkınca ya da uygulama zorla kapatılınca tünel kapanır. Pencereyi kapattığınızda ise (ayara bağlı olarak) uygulama menü çubuğunda veya sistem tepsisinde çalışmaya devam edebilir ve tünel açık kalır.",
+        "Pencere boyutu sabittir. sing-box çıktısında uzun satırlar yana kaydırılır, hatalar kırmızı gösterilir.",
+        "Uygulama açılışta ve günde bir kez yeni sürümü kontrol eder. Yeni sürüm varsa <strong>İndir</strong> düğmeli bir bildirim şeridi gösterir. Güncellemeyi kendisi kurmaz.",
+        "1.1.8 sürümü yoğun çalışan Windows bilgisayarlarda tüneli daha güvenilir açar."
       ],
       "version": "Sürüm",
       "released": "Yayın tarihi",
@@ -531,16 +539,20 @@
       "how": [
         "फ़ोन पर Tether Link Utility खोलें और <strong>START SHARING</strong> पर टैप करें।",
         "कंप्यूटर पर फ़ोन के Wi-Fi से जुड़ें और Tether Link Utility ऐप खोलें। Wi-Fi का नाम और पासवर्ड फ़ोन पर QR कोड के नीचे लिखा होता है।",
-        "पहली बार फ़ोन पर दिख रहा IP और पोर्ट डालें, या <strong>Search the network</strong> पर क्लिक करें। अगर फ़ोन iPhone है, तो खोज में समय लग सकता है और यह पक्का नहीं कि फ़ोन मिल ही जाए। ऐप सर्वर को सेव कर लेता है (आख़िरी 10), और अगली बार उससे खुद जुड़ जाता है, सेव किए गए फ़ोनों के बीच बदलने पर भी।",
-        "<strong>Connect</strong> पर क्लिक करें। अब आपका कंप्यूटर फ़ोन का मोबाइल डेटा इस्तेमाल करता है।",
-        "काम पूरा होने पर <strong>Disconnect</strong> पर क्लिक करें। ऐप आपके कंप्यूटर की सेटिंग वैसी ही कर देता है जैसी पहले थी।"
+        "पहली बार फ़ोन पर दिख रहा IP और पोर्ट डालें, या <strong>Search the network for a TLU server</strong> पर क्लिक करें। अगर फ़ोन iPhone है, तो खोज में समय लग सकता है और यह पक्का नहीं कि फ़ोन मिल ही जाए। ऐप सर्वर को सेव कर लेता है (आख़िरी 10)।",
+        "<strong>Open tunnel</strong> पर क्लिक करें। सेव किए गए सर्वरों में से जो भी जवाब देता है, टनल उसी का इस्तेमाल करती है, सेव किए गए फ़ोनों के बीच बदलने पर भी। <strong>Whole computer</strong> मोड में अब कंप्यूटर का हर ऐप फ़ोन का मोबाइल डेटा इस्तेमाल करता है।",
+        "काम पूरा होने पर <strong>Close tunnel</strong> पर क्लिक करें। ऐप आपके कंप्यूटर की सेटिंग वैसी ही कर देता है जैसी पहले थी।"
       ],
       "factsTitle": "जानने लायक बातें",
       "facts": [
         "कंप्यूटर ऐप मुफ़्त है। इसमें विज्ञापन नेटवर्क के विज्ञापन नहीं हैं, सिर्फ़ हमारे दूसरे ऐप्स के बारे में एक छोटा कार्ड है।",
         "कितने डिवाइस जुड़ सकते हैं, यह फ़ोन ऐप के प्लान से तय होता है: Free में एक समय पर 1 डिवाइस, Pro में 5।",
         "<strong>Whole computer</strong> मोड में कंप्यूटर के सभी ऐप फ़ोन के कनेक्शन का इस्तेमाल करते हैं।",
-        "अगर कनेक्शन टूट जाए, तो ऐप कंप्यूटर की सेटिंग पहले जैसी कर देता है और सेव किए गए किसी सर्वर से खुद फिर से जुड़ जाता है।"
+        "अगर फ़ोन चला जाए और वापस आए, तो आपको कुछ नहीं करना: खुली टनल उसे फिर इस्तेमाल करने लगती है। जब तक कोई सेव किया गया सर्वर जवाब नहीं देता, ट्रैफ़िक कंप्यूटर के अपने कनेक्शन से बाहर जाने के बजाय रुक जाता है।",
+        "ऐप से बाहर निकलने या उसे ज़बरदस्ती बंद करने पर टनल बंद हो जाती है। सिर्फ़ विंडो बंद करने पर (सेटिंग के अनुसार) ऐप मेन्यू बार या सिस्टम ट्रे में चलता रह सकता है और टनल खुली रहती है।",
+        "विंडो का आकार तय है। sing-box आउटपुट की लंबी लाइनें बगल की ओर स्क्रॉल होती हैं और एरर लाल रंग में दिखते हैं।",
+        "ऐप शुरू होते समय और दिन में एक बार नया वर्शन जाँचता है। नया वर्शन होने पर <strong>Download</strong> बटन वाला एक बैनर दिखाता है। अपडेट खुद इंस्टॉल नहीं करता।",
+        "वर्शन 1.1.8 व्यस्त Windows PC पर टनल को ज़्यादा भरोसेमंद तरीके से खोलता है।"
       ],
       "version": "वर्शन",
       "released": "जारी होने की तारीख",
@@ -737,16 +749,20 @@
       "how": [
         "En el teléfono, abre Tether Link Utility y toca <strong>START SHARING</strong>.",
         "En la computadora, únete al Wi-Fi del teléfono y abre la app Tether Link Utility. El nombre y la contraseña del Wi-Fi están debajo del código QR en el teléfono.",
-        "La primera vez, escribe la IP y el puerto que muestra el teléfono, o haz clic en <strong>Search the network</strong>. Si el teléfono es un iPhone, la búsqueda puede tardar y no siempre lo encuentra. La app guarda el servidor (los últimos 10) y la próxima vez se conecta sola, también cuando cambias entre teléfonos guardados.",
-        "Haz clic en <strong>Connect</strong>. Tu computadora ya usa los datos móviles del teléfono.",
-        "Al terminar, haz clic en <strong>Disconnect</strong>. La app devuelve la configuración de tu computadora a como estaba."
+        "La primera vez, escribe la IP y el puerto que muestra el teléfono, o haz clic en <strong>Search the network for a TLU server</strong>. Si el teléfono es un iPhone, la búsqueda puede tardar y no siempre lo encuentra. La app guarda el servidor (los últimos 10).",
+        "Haz clic en <strong>Open tunnel</strong>. El túnel usa el servidor guardado que responda, también cuando cambias entre teléfonos guardados. En el modo <strong>Whole computer</strong> todas las apps de tu computadora ya usan los datos móviles del teléfono.",
+        "Al terminar, haz clic en <strong>Close tunnel</strong>. La app devuelve la configuración de tu computadora a como estaba."
       ],
       "factsTitle": "Conviene saber",
       "facts": [
         "La app de escritorio es gratuita. No muestra anuncios de redes publicitarias, solo una pequeña tarjeta sobre nuestras otras apps.",
         "El plan de la app del teléfono define cuántos dispositivos pueden conectarse: Free permite 1 dispositivo a la vez, Pro permite 5.",
         "En el modo <strong>Whole computer</strong> todas las apps de la computadora usan la conexión del teléfono.",
-        "Si la conexión se corta, la app devuelve la configuración de tu computadora a como estaba y se vuelve a conectar sola a un servidor guardado."
+        "Si el teléfono se va y vuelve, no tienes que hacer nada: el túnel abierto lo retoma. Mientras ningún servidor guardado responda, el tráfico se detiene en lugar de salir por la conexión propia de la computadora.",
+        "Al salir de la app o forzar su cierre, el túnel se cierra. Al cerrar solo la ventana, la app puede seguir en la barra de menús o en la bandeja del sistema (según un ajuste), con el túnel abierto.",
+        "La ventana tiene un tamaño fijo. En la salida de sing-box las líneas largas se desplazan de lado y los errores aparecen en rojo.",
+        "La app busca una versión nueva al iniciarse y una vez al día. Si la hay, muestra un aviso con el botón <strong>Download</strong>. No instala actualizaciones por sí sola.",
+        "La versión 1.1.8 además abre el túnel de forma más fiable en PC con Windows muy cargados."
       ],
       "version": "Versión",
       "released": "Publicada",
@@ -942,16 +958,20 @@
       "how": [
         "No celular, abra o Tether Link Utility e toque em <strong>START SHARING</strong>.",
         "No computador, entre no Wi-Fi do celular e abra o app Tether Link Utility. O nome e a senha do Wi-Fi ficam embaixo do código QR no celular.",
-        "Na primeira vez, digite o IP e a porta que aparecem no celular, ou clique em <strong>Search the network</strong>. Se o celular for um iPhone, a busca pode demorar e nem sempre o encontra. O app salva o servidor (os últimos 10) e da próxima vez se conecta sozinho, inclusive quando você troca entre celulares salvos.",
-        "Clique em <strong>Connect</strong>. Seu computador passa a usar os dados móveis do celular.",
-        "Ao terminar, clique em <strong>Disconnect</strong>. O app devolve as configurações do computador ao que eram."
+        "Na primeira vez, digite o IP e a porta que aparecem no celular, ou clique em <strong>Search the network for a TLU server</strong>. Se o celular for um iPhone, a busca pode demorar e nem sempre o encontra. O app salva o servidor (os últimos 10).",
+        "Clique em <strong>Open tunnel</strong>. O túnel usa o servidor salvo que responder, inclusive quando você troca entre celulares salvos. No modo <strong>Whole computer</strong>, todos os apps do computador passam a usar os dados móveis do celular.",
+        "Ao terminar, clique em <strong>Close tunnel</strong>. O app devolve as configurações do computador ao que eram."
       ],
       "factsTitle": "Bom saber",
       "facts": [
         "O app para computador é gratuito. Não mostra anúncios de redes de publicidade, só um pequeno cartão sobre nossos outros apps.",
         "O plano do app no celular define quantos dispositivos podem se conectar: Free permite 1 dispositivo por vez, Pro permite 5.",
         "No modo <strong>Whole computer</strong>, todos os apps do computador usam a conexão do celular.",
-        "Se a conexão cair, o app devolve as configurações do computador ao que eram e se reconecta sozinho a um servidor salvo."
+        "Se o celular sair e voltar, não é preciso fazer nada: o túnel aberto volta a usá-lo. Enquanto nenhum servidor salvo responder, o tráfego para em vez de sair pela conexão do próprio computador.",
+        "Ao sair do app ou forçar o encerramento, o túnel é fechado. Ao fechar só a janela, o app pode continuar na barra de menus ou na bandeja do sistema (conforme uma configuração), com o túnel aberto.",
+        "A janela tem tamanho fixo. Na saída do sing-box as linhas longas rolam para o lado e os erros aparecem em vermelho.",
+        "O app procura uma versão nova ao iniciar e uma vez por dia. Se houver, mostra um aviso com o botão <strong>Download</strong>. Ele não instala atualizações sozinho.",
+        "A versão 1.1.8 também abre o túnel com mais confiabilidade em PCs com Windows sobrecarregados."
       ],
       "version": "Versão",
       "released": "Lançada em",
