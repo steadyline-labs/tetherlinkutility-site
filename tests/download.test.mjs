@@ -108,3 +108,7 @@ test("desktop config.json: analytics measurement id of the TLU Desktop stream", 
   assert.equal(c.analytics.measurementId, site.desktopGaId);
   assert.equal(typeof c.analytics.apiSecret, "string");
 });
+
+test("the desktop app's update check reads the released version", () => {
+  assert.deepEqual(JSON.parse(read("/desktop/version.json")), { version: desktopApp.version });
+});
