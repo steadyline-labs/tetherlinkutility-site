@@ -75,6 +75,7 @@
       "macshort": "Watch the 24-second video"
     },
     "downloads": {
+      "testingNote": "The desktop app is still in testing. We recommend the sing-box setup for your computer:",
       "link": "Downloads",
       "metaTitle": "Downloads for Windows, Mac and Linux: Tether Link Utility",
       "metaDescription": "Download the Tether Link Utility setup file for Windows or the script for Mac and Linux. Every app on your computer then uses your phone's internet. Current versions, what's new and previous versions.",
@@ -276,6 +277,7 @@
       "mac": "Mac videosunu izle"
     },
     "downloads": {
+      "testingNote": "Masaüstü uygulaması hâlâ test aşamasında. Bilgisayarınız için sing-box kurulumunu öneriyoruz:",
       "link": "İndirmeler",
       "metaTitle": "Windows, Mac ve Linux için İndirmeler: Tether Link Utility",
       "metaDescription": "Windows için Tether Link Utility kurulum dosyasını ya da Mac ve Linux için betiği indir. Böylece bilgisayardaki tüm uygulamalar telefonunun internetini kullanır. Güncel sürümler, yenilikler ve önceki sürümler.",
@@ -477,6 +479,7 @@
       "note": "अंग्रेज़ी में"
     },
     "downloads": {
+      "testingNote": "डेस्कटॉप ऐप अभी टेस्टिंग में है। अपने कंप्यूटर के लिए हम sing-box सेटअप की सलाह देते हैं:",
       "link": "डाउनलोड",
       "metaTitle": "Windows, Mac और Linux के लिए डाउनलोड: Tether Link Utility",
       "metaDescription": "Windows के लिए Tether Link Utility की सेटअप फ़ाइल या Mac और Linux के लिए स्क्रिप्ट डाउनलोड करें। फिर आपके कंप्यूटर का हर ऐप आपके फ़ोन का इंटरनेट इस्तेमाल करता है। मौजूदा वर्ज़न, नया क्या है और पिछले वर्ज़न।",
@@ -682,6 +685,7 @@
       "note": "en inglés"
     },
     "downloads": {
+      "testingNote": "La app de escritorio todavía está en pruebas. Para tu computadora recomendamos la instalación con sing-box:",
       "link": "Descargas",
       "metaTitle": "Descargas para Windows, Mac y Linux: Tether Link Utility",
       "metaDescription": "Descarga el archivo de instalación de Tether Link Utility para Windows o el script para Mac y Linux. Así todas las apps de tu computadora usan el internet de tu teléfono. Versiones actuales, novedades y versiones anteriores.",
@@ -886,6 +890,7 @@
       "note": "em inglês"
     },
     "downloads": {
+      "testingNote": "O app para computador ainda está em fase de testes. Para o seu computador, recomendamos a instalação com sing-box:",
       "link": "Downloads",
       "metaTitle": "Downloads para Windows, Mac e Linux: Tether Link Utility",
       "metaDescription": "Baixe o arquivo de instalação do Tether Link Utility para Windows ou o script para Mac e Linux. Assim todos os apps do seu computador usam a internet do seu celular. Versões atuais, novidades e versões anteriores.",

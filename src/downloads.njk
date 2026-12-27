@@ -58,7 +58,11 @@ sitemap:
 {% include "partials/site-nav.njk" %}
 
 <main>
-  <h1>{{ dl.title }}</h1>
+{% if site.desktopAppLive %}  <aside class="dl-card dl-testing">
+    <p class="dl-need">{{ dl.testingNote }}</p>
+    <p class="dl-need">{% for p in downloads.platforms %}{% if p.status == "available" %}<a href="#{{ p.id }}">{{ p.name }}</a>{% if not loop.last %} &middot; {% endif %}{% endif %}{% endfor %}</p>
+  </aside>
+{% endif %}  <h1>{{ dl.title }}</h1>
   <p class="dl-intro">{{ dl.intro }}</p>
 {% if site.desktopAppLive %}{% set pr = t.desktopApp.promo %}  <section class="dl-card" aria-labelledby="desktop-promo-title">
     <p class="dl-meta">{{ pr.label }}</p>
