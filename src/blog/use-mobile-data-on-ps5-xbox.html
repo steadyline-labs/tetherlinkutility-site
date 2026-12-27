@@ -1,0 +1,142 @@
+---
+title: "Use Mobile Data on PS5 and Xbox: No Hotspot Limits (2026)"
+description: "Use mobile data on PS5, Xbox or a smart TV without carrier hotspot limits: a Windows PC is the bridge, with Tether Link Utility and an Ethernet cable."
+published: "2026-12-28"
+modified: "2026-12-28"
+bypassGuide: true
+quick:
+  checked: "Dec 2026"
+  rows:
+    - { k: "What you need", v: "An Android phone with mobile data, a Windows PC with Wi-Fi and an Ethernet port, and an Ethernet cable." }
+    - { k: "How", v: "Phone to PC over Wi-Fi, PC to console over the cable." }
+    - { k: "Apps", v: "Tether Link Utility on the phone and on Windows." }
+    - { k: "Data", v: "It comes from your mobile plan. Speed depends on your signal and carrier." }
+faq:
+  - { q: "Can you use mobile data on PS5 or Xbox?", a: "Yes. A Windows PC can be the bridge: it uses your phone's mobile data through Tether Link Utility and shares it with the console over an Ethernet cable using Windows Internet Connection Sharing." }
+  - { q: "Why use a PC for the console?", a: "Consoles have no proxy setting, so the PC does that part. Works on any device where you can set a proxy; for devices without a proxy setting, a PC can be the bridge." }
+  - { q: "Which IP settings do I enter on the console?", a: "IP 192.168.137.50, subnet mask 255.255.255.0, gateway 192.168.137.1 and DNS 192.168.137.1." }
+  - { q: "Does this work for a smart TV too?", a: "Yes, for a TV with an Ethernet port and manual network settings: connect it to the PC with a cable and enter the same values. A TV with its own proxy setting can connect to the phone directly." }
+sitemap:
+  lastmod: "2026-12-28"
+  changefreq: "monthly"
+  priority: "0.7"
+index:
+  order: 1
+  excerpt: "Mobile data on PS5, Xbox or a smart TV, past carrier hotspot limits, with a Windows PC as the bridge."
+llms:
+  text: "Use Mobile Data on PS5 and Xbox: No Hotspot Limits (2026)"
+extraJsonLd: |2
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "HowTo",
+      "name": "How to use mobile data on PS5 and Xbox through a Windows PC",
+      "inLanguage": "en",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "name": "Start sharing on the phone",
+          "text": "Turn on the phone's hotspot, open Tether Link Utility and tap START SHARING. Laptop / manual setup shows the IP and port; keep that screen handy."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Connect the Windows PC",
+          "text": "Join the phone's hotspot on the PC over Wi-Fi. Open Tether Link Utility for Windows, enter the IP and port shown on the phone and connect with Open tunnel in Whole computer mode. When it says Tunnel open, the PC is online through your phone.",
+          "image": "https://tetherlinkutility.com/assets/blog/tether-link-utility-windows-tunnel-open.webp"
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Turn on Internet Connection Sharing",
+          "text": "On the PC, open Control Panel > Network and Internet > Network Connections (or press Win+R and type ncpa.cpl). Right-click the Tether Link adapter, which appears as tun0, and choose Properties > Sharing. Tick Allow other network users to connect through this computer's Internet connection, pick the Ethernet adapter and click OK.",
+          "image": "https://tetherlinkutility.com/assets/blog/windows-internet-connection-sharing-ps5-xbox.webp"
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Plug the console into the PC",
+          "text": "Run an Ethernet cable from the PC's Ethernet port to the console. Keep Tether Link Utility open on the PC while you play or stream."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Set the console network by hand",
+          "text": "Choose a manual network setup on the console and enter these values: IP 192.168.137.50, Subnet mask 255.255.255.0, Gateway 192.168.137.1, DNS 192.168.137.1."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Run the network test",
+          "text": "Xbox: Settings > General > Network settings > Test network connection. PlayStation 5: Settings > Network > Connection Status > Test Internet Connection."
+        }
+      ]
+    }
+    </script>
+---
+    <div class="page-eyebrow">Blog</div>
+    <h1>Use Mobile Data on PS5 and Xbox: No Hotspot Limits (2026)</h1>
+    <div class="post-meta">Published December 28, 2026</div>
+
+    <p><strong>Short answer:</strong> you can use mobile data on PS5 and Xbox, past your carrier's hotspot limits, by letting a Windows PC be the bridge. The phone shares with Tether Link Utility, the PC connects with Tether Link Utility for Windows, and Windows Internet Connection Sharing passes that connection to the console over an Ethernet cable.</p>
+    <p>Works on any device where you can set a proxy; for devices without a proxy setting, a PC can be the bridge. That covers Xbox, PlayStation and many smart TVs.</p>
+
+    <h2>Before you start</h2>
+    <ul>
+      <li>An Android phone with mobile data and <a href="/">Tether Link Utility</a>.</li>
+      <li>A Windows PC with Wi-Fi and a free Ethernet port.</li>
+      <li><a href="/download/">Tether Link Utility for Windows</a>. Download it while the PC is still online.</li>
+      <li>An Ethernet cable and your console or TV.</li>
+    </ul>
+
+    <h2>Start sharing on the phone</h2>
+    <p>Turn on the phone's hotspot, open Tether Link Utility and tap <strong>START SHARING</strong>. <strong>Laptop / manual setup</strong> shows the IP and port; keep that screen handy.</p>
+
+    <h2>Connect the Windows PC</h2>
+    <p>Join the phone's hotspot on the PC over Wi-Fi. Open Tether Link Utility for Windows, enter the IP and port shown on the phone and connect with <strong>Open tunnel</strong> in <strong>Whole computer</strong> mode. When it says <strong>Tunnel open</strong>, the PC is online through your phone.</p>
+    <figure class="diagram">
+      <img src="/assets/blog/tether-link-utility-windows-tunnel-open.webp" alt="Tether Link Utility for Windows showing Tunnel open, with downloaded and uploaded data counters" width="864" height="711" loading="lazy" decoding="async" />
+      <figcaption>Tunnel open: the PC is online through the phone.</figcaption>
+    </figure>
+
+    <h2>Turn on Internet Connection Sharing</h2>
+    <p>On the PC, open <strong>Control Panel &gt; Network and Internet &gt; Network Connections</strong> (or press Win+R and type <code>ncpa.cpl</code>). Right-click the Tether Link adapter, which appears as <strong>tun0</strong>, and choose <strong>Properties &gt; Sharing</strong>. Tick <strong>Allow other network users to connect through this computer's Internet connection</strong>, pick the <strong>Ethernet</strong> adapter and click <strong>OK</strong>.</p>
+    <figure class="diagram">
+      <img src="/assets/blog/windows-internet-connection-sharing-ps5-xbox.webp" alt="Windows tun0 adapter Sharing tab with Internet Connection Sharing turned on for the Ethernet adapter" width="864" height="711" loading="lazy" decoding="async" />
+      <figcaption>The Sharing tab of tun0, with the Ethernet adapter picked.</figcaption>
+    </figure>
+
+    <h2>Plug the console into the PC</h2>
+    <p>Run an Ethernet cable from the PC's Ethernet port to the console. Keep Tether Link Utility open on the PC while you play or stream.</p>
+
+    <h2>Set the console network by hand</h2>
+    <p>Choose a manual network setup on the console and enter these values:</p>
+    <ul>
+      <li>IP: <code>192.168.137.50</code></li>
+      <li>Subnet mask: <code>255.255.255.0</code></li>
+      <li>Gateway: <code>192.168.137.1</code></li>
+      <li>DNS: <code>192.168.137.1</code></li>
+    </ul>
+    <p><strong>Xbox:</strong> Settings &gt; General &gt; Network settings &gt; Advanced settings &gt; IP settings &gt; Manual, then DNS settings &gt; Manual. If it asks for a second DNS, enter the same address.</p>
+    <p><strong>PlayStation 5:</strong> Settings &gt; Network &gt; Settings &gt; Set Up Internet Connection, choose the wired LAN, open Advanced Settings and set IP address and DNS to Manual.</p>
+    <p><strong>Smart TV:</strong> open the network settings, choose wired connection and manual IP, then enter the same values.</p>
+
+    <h2>Run the network test</h2>
+    <p><strong>Xbox:</strong> Settings &gt; General &gt; Network settings &gt; Test network connection. <strong>PlayStation 5:</strong> Settings &gt; Network &gt; Connection Status &gt; Test Internet Connection.</p>
+
+    <h2>Quick checks</h2>
+    <ul>
+      <li>Check that the phone still shows sharing and the PC still says Tunnel open.</li>
+      <li>If you closed and reopened the tunnel, open the Sharing tab again, untick the box, click OK, then tick it again.</li>
+      <li>Keep the PC awake while the console is online.</li>
+    </ul>
+
+    <div class="cta-box">
+      <h3>Tether Link Utility</h3>
+      <p>Get past carrier hotspot limits. Share your phone's mobile data with your PC, and let the PC pass it to your console.</p>
+      <a class="cta-button" href="/download/">Get the Windows app</a>
+    </div>
+    <div class="related">
+      <h3>Related reading</h3>
+      <ul>
+        <li><a href="/blog/socks5-proxy-setup-windows-macos-ios.html">How to Set Up a SOCKS5 Proxy on Windows, macOS &amp; iOS</a></li>
+        <li><a href="/blog/tether-link-utility-desktop-app.html">Tether Link Utility Now Has a Desktop App for Mac, Windows and Linux</a></li>
+        <li><a href="/blog/use-phone-internet-on-windows-pc-hotspot-blocked.html">Hotspot Blocked? Use Your Phone's Internet on a Windows PC (2026)</a></li>
+        <li><a href="/blog/share-mobile-data-android-to-android-qr.html">Share Mobile Data From Android to Android With a QR Code</a></li>
+      </ul>
+    </div>

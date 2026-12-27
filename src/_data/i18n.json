@@ -38,6 +38,7 @@
       "label": "GUIDE",
       "featuredBlurb": "Wi-Fi hotspot, USB, Bluetooth and SOCKS5 proxy compared.",
       "carriers": "Carrier limits",
+      "console": "Mobile data on PS5 and Xbox",
       "socks": "SOCKS5 setup: Windows, macOS, iOS",
       "unlimited": "Is my hotspot really unlimited?",
       "carrierOrder": [
@@ -250,6 +251,7 @@
       "label": "REHBER",
       "featuredBlurb": "Wi-Fi hotspot, USB, Bluetooth ve SOCKS5 proxy karşılaştırması.",
       "carriers": "Operatör sınırları",
+      "console": "PS5 ve Xbox'ta mobil veri",
       "socks": "SOCKS5 kurulumu: Windows, macOS, iOS",
       "unlimited": "Hotspot'um gerçekten sınırsız mı?",
       "carrierOrder": [
@@ -455,6 +457,7 @@
       "label": "गाइड",
       "featuredBlurb": "Wi-Fi हॉटस्पॉट, USB, Bluetooth और SOCKS5 प्रॉक्सी की तुलना।",
       "carriers": "ऑपरेटर लिमिट",
+      "console": "PS5 और Xbox पर mobile data",
       "socks": "SOCKS5 सेटअप: Windows, macOS, iOS",
       "unlimited": "क्या मेरा हॉटस्पॉट सच में अनलिमिटेड है?",
       "carrierOrder": [
@@ -665,6 +668,7 @@
       "label": "GUÍA",
       "featuredBlurb": "Por qué el hotspot va más lento que el celular y cómo revisar los límites de tu plan.",
       "carriers": "Límites por operador",
+      "console": "Datos móviles en PS5 y Xbox",
       "socks": "Configurar SOCKS5: Windows, macOS, iOS",
       "unlimited": "¿Mi punto de acceso es realmente ilimitado?",
       "carrierOrder": [
@@ -875,6 +879,7 @@
       "label": "GUIA",
       "featuredBlurb": "Por que o roteamento fica mais lento que o celular e como conferir os limites do seu plano.",
       "carriers": "Limites por operadora",
+      "console": "Internet do celular no PS5 e Xbox",
       "socks": "Configurar SOCKS5: Windows, macOS, iOS",
       "unlimited": "Meu ponto de acesso é mesmo ilimitado?",
       "carrierOrder": [

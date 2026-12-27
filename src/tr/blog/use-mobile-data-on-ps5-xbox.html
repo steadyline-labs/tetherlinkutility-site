@@ -1,0 +1,141 @@
+---
+title: "PS5 ve Xbox'ta Mobil Veri: Hotspot Limitine Takılma (2026)"
+description: "PS5, Xbox veya akıllı TV'de mobil veri kullan, operatörün hotspot limitlerine takılma: Windows bilgisayar köprü olur, Ethernet kablosu yeter."
+published: "2026-12-28"
+modified: "2026-12-28"
+bypassGuide: true
+quick:
+  checked: "Aralık 2026"
+  rows:
+    - { k: "Gerekenler", v: "Mobil verisi olan bir Android telefon, Wi-Fi'ı ve Ethernet girişi olan bir Windows bilgisayar, bir Ethernet kablosu." }
+    - { k: "Nasıl", v: "Telefondan bilgisayara Wi-Fi ile, bilgisayardan konsola kabloyla." }
+    - { k: "Uygulama", v: "Telefonda ve Windows'ta Tether Link Utility." }
+    - { k: "Veri", v: "Mobil paketinden gider. Hız sinyale ve operatöre bağlıdır." }
+faq:
+  - { q: "PS5 veya Xbox'ta mobil veri kullanılır mı?", a: "Evet. Windows bilgisayar köprü olur: telefonun mobil verisini Tether Link Utility ile alır ve Windows İnternet Bağlantısı Paylaşımı ile Ethernet kablosundan konsola verir." }
+  - { q: "Konsol için neden bilgisayar kullanılıyor?", a: "Konsollarda proxy ayarı yapılamadığı için o işi bilgisayar yapar. Proxy ayarı yapılabilen her cihazda kullanabilirsin; proxy ayarı olmayan cihazlarda bilgisayar köprü olur." }
+  - { q: "Konsola hangi IP ayarlarını girmeliyim?", a: "IP 192.168.137.50, alt ağ maskesi 255.255.255.0, ağ geçidi 192.168.137.1 ve DNS 192.168.137.1." }
+  - { q: "Akıllı TV'de de olur mu?", a: "Evet, Ethernet girişi ve elle ağ ayarı olan bir TV'yi bilgisayara kabloyla bağlayıp aynı değerleri girebilirsin. Proxy ayarı olan TV doğrudan telefona da bağlanabilir." }
+sitemap:
+  lastmod: "2026-12-28"
+  changefreq: "monthly"
+  priority: "0.7"
+index:
+  order: 1
+  excerpt: "PS5, Xbox veya akıllı TV'de mobil veri: Windows bilgisayar köprü olur, operatörün hotspot limitlerine takılmazsın."
+llms:
+  text: "PS5 ve Xbox'ta Mobil Veri: Hotspot Limitine Takılma (2026)"
+extraJsonLd: |2
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "HowTo",
+      "name": "Windows bilgisayar üzerinden PS5 ve Xbox'ta mobil veri nasıl kullanılır",
+      "inLanguage": "tr",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "name": "Telefonda paylaşımı başlat",
+          "text": "Telefonun hotspot'unu aç, Tether Link Utility'yi aç ve PAYLAŞIMI BAŞLAT'a dokun. IP ve port Bilgisayar / elle kurulum altında yazar; o ekran yanında olsun."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Windows bilgisayarı bağla",
+          "text": "Bilgisayarda telefonun hotspot'una Wi-Fi ile bağlan. Windows için Tether Link Utility'yi aç, telefonda yazan IP ve portu gir, Tüm bilgisayar modunda Tüneli aç'a tıkla. Tünel açılınca bilgisayar telefonun interneti üzerinden çevrimiçidir.",
+          "image": "https://tetherlinkutility.com/assets/blog/tether-link-utility-windows-tunnel-open.webp"
+        },
+        {
+          "@type": "HowToStep",
+          "name": "İnternet Bağlantısı Paylaşımı'nı aç",
+          "text": "Bilgisayarda Denetim Masası > Ağ ve İnternet > Ağ Bağlantıları'nı aç (ya da Win+R'ye basıp ncpa.cpl yaz). tun0 adıyla görünen Tether Link bağdaştırıcısına sağ tıkla, Özellikler > Paylaşım'ı seç. Diğer ağ kullanıcıları bu bilgisayarın İnternet bağlantısı üzerinden bağlanabilsin kutusunu işaretle, Ethernet bağdaştırıcısını seç ve Tamam'a tıkla.",
+          "image": "https://tetherlinkutility.com/assets/blog/windows-internet-connection-sharing-ps5-xbox.webp"
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Konsolu bilgisayara tak",
+          "text": "Bilgisayarın Ethernet girişinden konsola bir kablo çek. Oynarken ya da izlerken bilgisayarda Tether Link Utility açık kalsın."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Konsolda ağı elle ayarla",
+          "text": "Konsolda ağ kurulumunu elle yap ve şu değerleri gir: IP 192.168.137.50, Alt ağ maskesi 255.255.255.0, Ağ geçidi 192.168.137.1, DNS 192.168.137.1."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Ağ testini çalıştır",
+          "text": "Xbox: Ayarlar > Genel > Ağ ayarları > Ağ bağlantısını test et. PlayStation 5: Ayarlar > Ağ > Bağlantı Durumu > İnternet Bağlantısını Test Et."
+        }
+      ]
+    }
+    </script>
+---
+    <div class="page-eyebrow">Blog</div>
+    <h1>PS5 ve Xbox'ta Mobil Veri: Hotspot Limitine Takılma (2026)</h1>
+    <div class="post-meta">28 Aralık 2026'da yayınlandı</div>
+
+    <p><strong>Kısa cevap:</strong> PS5 ve Xbox'ta mobil veri kullanabilir, operatörün hotspot limitlerine takılmadan oynayabilirsin. Windows bilgisayar köprü olur: telefon Tether Link Utility ile paylaşır, bilgisayar Windows uygulamasıyla bağlanır, Windows İnternet Bağlantısı Paylaşımı da bu bağlantıyı Ethernet kablosuyla konsola aktarır.</p>
+    <p>Proxy ayarı yapılabilen her cihazda kullanabilirsin; proxy ayarı olmayan cihazlarda bilgisayar köprü olur. Xbox, PlayStation ve birçok akıllı TV buna girer.</p>
+
+    <h2>Başlamadan önce</h2>
+    <ul>
+      <li>Mobil verisi olan bir Android telefon ve <a href="/tr/">Tether Link Utility</a>.</li>
+      <li>Wi-Fi'ı ve boş bir Ethernet girişi olan Windows bilgisayar.</li>
+      <li><a href="/tr/download/">Windows için Tether Link Utility</a>. Bilgisayarda internet varken indir.</li>
+      <li>Bir Ethernet kablosu ve konsolun ya da TV'n.</li>
+    </ul>
+
+    <h2>Telefonda paylaşımı başlat</h2>
+    <p>Telefonun hotspot'unu aç, Tether Link Utility'yi aç ve <strong>PAYLAŞIMI BAŞLAT</strong>'a dokun. IP ve port <strong>Bilgisayar / elle kurulum</strong> altında yazar; o ekran yanında olsun.</p>
+
+    <h2>Windows bilgisayarı bağla</h2>
+    <p>Bilgisayarda telefonun hotspot'una Wi-Fi ile bağlan. Windows için Tether Link Utility'yi aç, telefonda yazan IP ve portu gir, <strong>Tüm bilgisayar</strong> modunda <strong>Tüneli aç</strong>'a tıkla. Tünel açılınca bilgisayar telefonun interneti üzerinden çevrimiçidir.</p>
+    <figure class="diagram">
+      <img src="/assets/blog/tether-link-utility-windows-tunnel-open.webp" alt="Windows için Tether Link Utility'de tünel açık, indirilen ve yüklenen veri sayaçları görünüyor" width="864" height="711" loading="lazy" decoding="async" />
+      <figcaption>Tünel açık: bilgisayar telefon üzerinden çevrimiçi (ekran İngilizce).</figcaption>
+    </figure>
+
+    <h2>İnternet Bağlantısı Paylaşımı'nı aç</h2>
+    <p>Bilgisayarda <strong>Denetim Masası &gt; Ağ ve İnternet &gt; Ağ Bağlantıları</strong>'nı aç (ya da Win+R'ye basıp <code>ncpa.cpl</code> yaz). <strong>tun0</strong> adıyla görünen Tether Link bağdaştırıcısına sağ tıkla, <strong>Özellikler &gt; Paylaşım</strong>'ı seç. <strong>Diğer ağ kullanıcıları bu bilgisayarın İnternet bağlantısı üzerinden bağlanabilsin</strong> kutusunu işaretle, <strong>Ethernet</strong> bağdaştırıcısını seç ve <strong>Tamam</strong>'a tıkla.</p>
+    <figure class="diagram">
+      <img src="/assets/blog/windows-internet-connection-sharing-ps5-xbox.webp" alt="Windows'ta tun0 bağdaştırıcısının Paylaşım sekmesinde Ethernet için İnternet Bağlantısı Paylaşımı açık" width="864" height="711" loading="lazy" decoding="async" />
+      <figcaption>tun0'ın Paylaşım sekmesi, Ethernet bağdaştırıcısı seçili.</figcaption>
+    </figure>
+
+    <h2>Konsolu bilgisayara tak</h2>
+    <p>Bilgisayarın Ethernet girişinden konsola bir kablo çek. Oynarken ya da izlerken bilgisayarda Tether Link Utility açık kalsın.</p>
+
+    <h2>Konsolda ağı elle ayarla</h2>
+    <p>Konsolda ağ kurulumunu elle yap ve şu değerleri gir:</p>
+    <ul>
+      <li>IP: <code>192.168.137.50</code></li>
+      <li>Alt ağ maskesi: <code>255.255.255.0</code></li>
+      <li>Ağ geçidi: <code>192.168.137.1</code></li>
+      <li>DNS: <code>192.168.137.1</code></li>
+    </ul>
+    <p><strong>Xbox:</strong> Ayarlar &gt; Genel &gt; Ağ ayarları &gt; Gelişmiş ayarlar &gt; IP ayarları &gt; El ile, sonra DNS ayarları &gt; El ile. İkinci DNS isterse aynı adresi yaz.</p>
+    <p><strong>PlayStation 5:</strong> Ayarlar &gt; Ağ &gt; Ayarlar &gt; İnternet Bağlantısı Kur, kablolu LAN'ı seç, Gelişmiş Ayarlar'ı aç, IP adresi ve DNS'i Manuel yap.</p>
+    <p><strong>Akıllı TV:</strong> ağ ayarlarında kablolu bağlantı ve elle IP seçeneğini aç, aynı değerleri gir.</p>
+
+    <h2>Ağ testini çalıştır</h2>
+    <p><strong>Xbox:</strong> Ayarlar &gt; Genel &gt; Ağ ayarları &gt; Ağ bağlantısını test et. <strong>PlayStation 5:</strong> Ayarlar &gt; Ağ &gt; Bağlantı Durumu &gt; İnternet Bağlantısını Test Et.</p>
+
+    <h2>Hızlı kontroller</h2>
+    <ul>
+      <li>Telefonda paylaşımın, bilgisayarda tünelin açık olduğuna bak.</li>
+      <li>Tüneli kapatıp yeniden açtıysan Paylaşım sekmesinde kutunun işaretini kaldır, Tamam de, sonra yeniden işaretle.</li>
+      <li>Konsol çevrimiçiyken bilgisayar uykuya geçmesin.</li>
+    </ul>
+
+    <div class="cta-box">
+      <h3>Tether Link Utility</h3>
+      <p>Operatörün hotspot limitlerine takılma. Telefonunun mobil verisini bilgisayarınla paylaş, bilgisayar da konsoluna aktarsın.</p>
+      <a class="cta-button" href="/tr/download/">Windows uygulamasını indir</a>
+    </div>
+    <div class="related">
+      <h3>İlgili yazılar</h3>
+      <ul>
+        <li><a href="/tr/blog/socks5-proxy-setup-windows-macos-ios.html">SOCKS5 Proxy Kurulumu: Windows, macOS ve iOS</a></li>
+        <li><a href="/tr/blog/tether-link-utility-desktop-app.html">Tether Link Utility'nin Artık Mac, Windows ve Linux İçin Bilgisayar Uygulaması Var</a></li>
+        <li><a href="/tr/blog/share-mobile-data-android-to-android-qr.html">QR Kod ile Android'den Android'e Mobil Veri Paylaşımı</a></li>
+      </ul>
+    </div>

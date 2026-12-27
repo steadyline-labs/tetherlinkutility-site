@@ -1,0 +1,141 @@
+---
+title: "Internet do celular no PS5 e Xbox, sem limite de hotspot"
+description: "Use a internet do celular no PS5, Xbox ou smart TV sem o limite de roteador da operadora: um PC com Windows faz a ponte com um cabo de rede."
+published: "2026-12-28"
+modified: "2026-12-28"
+bypassGuide: true
+quick:
+  checked: "Dez 2026"
+  rows:
+    - { k: "O que precisa", v: "Um celular Android com dados móveis, um PC Windows com Wi-Fi e porta Ethernet, e um cabo de rede." }
+    - { k: "Como", v: "Do celular ao PC por Wi-Fi, do PC ao console por cabo." }
+    - { k: "Apps", v: "Tether Link Utility no celular e no Windows." }
+    - { k: "Dados", v: "Saem do seu plano móvel. A velocidade depende do sinal e da operadora." }
+faq:
+  - { q: "Dá para usar a internet do celular no PS5 ou no Xbox?", a: "Sim. Um PC Windows faz a ponte: usa os dados do celular com o Tether Link Utility e os compartilha com o console por cabo de rede, pelo Compartilhamento de Conexão com a Internet do Windows." }
+  - { q: "Por que usar um PC para o console?", a: "Os consoles não têm opção de proxy, então o PC cuida dessa parte. Funciona em qualquer aparelho em que dá para configurar um proxy; para os que não têm essa opção, um PC pode ser a ponte." }
+  - { q: "Quais dados de IP coloco no console?", a: "IP 192.168.137.50, máscara de sub-rede 255.255.255.0, gateway 192.168.137.1 e DNS 192.168.137.1." }
+  - { q: "Serve também para smart TV?", a: "Sim, com uma TV que tenha porta Ethernet e rede manual: ligue-a ao PC com um cabo e digite os mesmos valores. Uma TV com opção de proxy pode se conectar direto ao celular." }
+sitemap:
+  lastmod: "2026-12-28"
+  changefreq: "monthly"
+  priority: "0.7"
+index:
+  order: 1
+  excerpt: "Internet do celular no PS5, Xbox ou smart TV sem o limite de hotspot da operadora, com um PC Windows como ponte."
+llms:
+  text: "Internet do celular no PS5 e Xbox, sem limite de hotspot"
+extraJsonLd: |2
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "HowTo",
+      "name": "Como usar a internet do celular no PS5 e no Xbox com um PC Windows",
+      "inLanguage": "pt-BR",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "name": "Comece a compartilhar no celular",
+          "text": "Ligue o roteador do celular, abra o Tether Link Utility e toque em START SHARING. Laptop / manual setup mostra o IP e a porta; deixe essa tela à mão."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Conecte o PC Windows",
+          "text": "No PC, entre no roteador do celular por Wi-Fi. Abra o Tether Link Utility para Windows, digite o IP e a porta que aparecem no celular e clique em Open tunnel no modo Whole computer. Quando aparecer Tunnel open, o PC já está online pelo celular.",
+          "image": "https://tetherlinkutility.com/assets/blog/tether-link-utility-windows-tunnel-open.webp"
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Ative o compartilhamento de conexão",
+          "text": "No PC, abra Painel de Controle > Rede e Internet > Conexões de Rede (ou pressione Win+R e digite ncpa.cpl). Clique com o botão direito no adaptador do Tether Link, que aparece como tun0, e escolha Propriedades > Compartilhamento. Marque Permitir que outros usuários da rede se conectem pela conexão deste computador à Internet, escolha o adaptador Ethernet e clique em OK.",
+          "image": "https://tetherlinkutility.com/assets/blog/windows-internet-connection-sharing-ps5-xbox.webp"
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Ligue o console ao PC",
+          "text": "Passe um cabo de rede da porta Ethernet do PC até o console. Deixe o Tether Link Utility aberto no PC enquanto joga ou assiste."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Configure a rede do console manualmente",
+          "text": "No console, escolha a configuração manual de rede e digite estes valores: IP 192.168.137.50, Máscara de sub-rede 255.255.255.0, Gateway 192.168.137.1, DNS 192.168.137.1."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Faça o teste de rede",
+          "text": "Xbox: Configurações > Geral > Configurações de rede > Testar conexão de rede. PlayStation 5: Configurações > Rede > Status da conexão > Testar conexão com a internet."
+        }
+      ]
+    }
+    </script>
+---
+    <div class="page-eyebrow">Blog</div>
+    <h1>Internet do celular no PS5 e Xbox, sem limite de hotspot</h1>
+    <div class="post-meta">Publicado em 28 de dezembro de 2026</div>
+
+    <p><strong>Resposta curta:</strong> dá para usar a internet do celular no PS5 e no Xbox, sem o limite de hotspot da operadora, com um PC Windows fazendo a ponte. O celular compartilha com o Tether Link Utility, o PC se conecta com o app para Windows e o Compartilhamento de Conexão com a Internet do Windows leva essa conexão ao console por cabo de rede.</p>
+    <p>Funciona em qualquer aparelho em que dá para configurar um proxy; para os que não têm essa opção, um PC pode ser a ponte. É o caso do Xbox, do PlayStation e de muitas smart TVs.</p>
+
+    <h2>Antes de começar</h2>
+    <ul>
+      <li>Um celular Android com dados móveis e o <a href="/pt/">Tether Link Utility</a>.</li>
+      <li>Um PC Windows com Wi-Fi e uma porta Ethernet livre.</li>
+      <li><a href="/pt/download/">Tether Link Utility para Windows</a>. Baixe enquanto o PC ainda tem internet.</li>
+      <li>Um cabo de rede e o seu console ou TV.</li>
+    </ul>
+
+    <h2>Comece a compartilhar no celular</h2>
+    <p>Ligue o roteador do celular, abra o Tether Link Utility e toque em <strong>START SHARING</strong>. <strong>Laptop / manual setup</strong> mostra o IP e a porta; deixe essa tela à mão.</p>
+
+    <h2>Conecte o PC Windows</h2>
+    <p>No PC, entre no roteador do celular por Wi-Fi. Abra o Tether Link Utility para Windows, digite o IP e a porta que aparecem no celular e clique em <strong>Open tunnel</strong> no modo <strong>Whole computer</strong>. Quando aparecer <strong>Tunnel open</strong>, o PC já está online pelo celular.</p>
+    <figure class="diagram">
+      <img src="/assets/blog/tether-link-utility-windows-tunnel-open.webp" alt="Tether Link Utility para Windows com o túnel aberto e os contadores de dados baixados e enviados" width="864" height="711" loading="lazy" decoding="async" />
+      <figcaption>Túnel aberto: o PC está online pelo celular (tela em inglês).</figcaption>
+    </figure>
+
+    <h2>Ative o compartilhamento de conexão</h2>
+    <p>No PC, abra <strong>Painel de Controle &gt; Rede e Internet &gt; Conexões de Rede</strong> (ou pressione Win+R e digite <code>ncpa.cpl</code>). Clique com o botão direito no adaptador do Tether Link, que aparece como <strong>tun0</strong>, e escolha <strong>Propriedades &gt; Compartilhamento</strong>. Marque <strong>Permitir que outros usuários da rede se conectem pela conexão deste computador à Internet</strong>, escolha o adaptador <strong>Ethernet</strong> e clique em <strong>OK</strong>.</p>
+    <figure class="diagram">
+      <img src="/assets/blog/windows-internet-connection-sharing-ps5-xbox.webp" alt="Aba Sharing do adaptador tun0 no Windows com o compartilhamento de conexão ligado para a Ethernet" width="864" height="711" loading="lazy" decoding="async" />
+      <figcaption>A aba de compartilhamento do tun0, com o adaptador Ethernet escolhido.</figcaption>
+    </figure>
+
+    <h2>Ligue o console ao PC</h2>
+    <p>Passe um cabo de rede da porta Ethernet do PC até o console. Deixe o Tether Link Utility aberto no PC enquanto joga ou assiste.</p>
+
+    <h2>Configure a rede do console manualmente</h2>
+    <p>No console, escolha a configuração manual de rede e digite estes valores:</p>
+    <ul>
+      <li>IP: <code>192.168.137.50</code></li>
+      <li>Máscara de sub-rede: <code>255.255.255.0</code></li>
+      <li>Gateway: <code>192.168.137.1</code></li>
+      <li>DNS: <code>192.168.137.1</code></li>
+    </ul>
+    <p><strong>Xbox:</strong> Configurações &gt; Geral &gt; Configurações de rede &gt; Configurações avançadas &gt; Configurações de IP &gt; Manual, depois Configurações de DNS &gt; Manual. Se pedir um segundo DNS, repita o mesmo endereço.</p>
+    <p><strong>PlayStation 5:</strong> Configurações &gt; Rede &gt; Configurações &gt; Configurar conexão com a internet, escolha a LAN com fio, abra as configurações avançadas e deixe o endereço IP e o DNS em Manual.</p>
+    <p><strong>Smart TV:</strong> abra as configurações de rede, escolha conexão com fio e IP manual e digite os mesmos valores.</p>
+
+    <h2>Faça o teste de rede</h2>
+    <p><strong>Xbox:</strong> Configurações &gt; Geral &gt; Configurações de rede &gt; Testar conexão de rede. <strong>PlayStation 5:</strong> Configurações &gt; Rede &gt; Status da conexão &gt; Testar conexão com a internet.</p>
+
+    <h2>Verificações rápidas</h2>
+    <ul>
+      <li>Confira se o celular continua compartilhando e se o PC continua com Tunnel open.</li>
+      <li>Se você fechou e reabriu o túnel, na aba Compartilhamento desmarque a caixa, clique em OK e marque de novo.</li>
+      <li>Não deixe o PC entrar em suspensão enquanto o console estiver online.</li>
+    </ul>
+
+    <div class="cta-box">
+      <h3>Tether Link Utility</h3>
+      <p>Sem o limite de roteador da operadora. Compartilhe os dados do celular com o PC e deixe o PC levá-los ao console.</p>
+      <a class="cta-button" href="/pt/download/">Baixar o app para Windows</a>
+    </div>
+    <div class="related">
+      <h3>Leia também</h3>
+      <ul>
+        <li><a href="/pt/blog/socks5-proxy-setup-windows-macos-ios.html">Como configurar proxy SOCKS5 no Windows, macOS e iOS</a></li>
+        <li><a href="/pt/blog/tether-link-utility-desktop-app.html">Tether Link Utility agora tem app para computador: Mac, Windows e Linux</a></li>
+        <li><a href="/pt/blog/share-mobile-data-android-to-android-qr.html">Compartilhar internet de Android para Android com QR Code</a></li>
+      </ul>
+    </div>

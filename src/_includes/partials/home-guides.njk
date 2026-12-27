@@ -30,7 +30,8 @@
 {% endif %}{% endfor %}{% endfor %}{% if carrierCount > chipOrder.length %}            <a class="guide-chip guide-chip-more" href="{{ t.prefix }}blog/" aria-label="+{{ carrierCount - chipOrder.length }} {{ g.moreLabel }}">+{{ carrierCount - chipOrder.length }}</a>
 {% endif %}          </div>
         </div>
-{% if collections | hasPost(lang, "socks5-proxy-setup-windows-macos-ios") %}        <a class="guide-row" href="{{ t.prefix }}blog/socks5-proxy-setup-windows-macos-ios.html"><span class="guide-row-title">{{ g.socks }}</span><span class="guide-arrow">&rarr;</span></a>
+{% if collections | hasPost(lang, "use-mobile-data-on-ps5-xbox") %}        <a class="guide-row" href="{{ t.prefix }}blog/use-mobile-data-on-ps5-xbox.html"><span class="guide-row-title">{{ g.console }}</span><span class="guide-arrow">&rarr;</span></a>
+{% endif %}{% if collections | hasPost(lang, "socks5-proxy-setup-windows-macos-ios") %}        <a class="guide-row" href="{{ t.prefix }}blog/socks5-proxy-setup-windows-macos-ios.html"><span class="guide-row-title">{{ g.socks }}</span><span class="guide-arrow">&rarr;</span></a>
 {% endif %}{% if collections | hasPost(lang, "how-to-check-if-hotspot-is-unlimited") %}        <a class="guide-row" href="{{ t.prefix }}blog/how-to-check-if-hotspot-is-unlimited.html"><span class="guide-row-title">{{ g.unlimited }}</span><span class="guide-arrow">&rarr;</span></a>
 {% endif %}      </div>
     </div>

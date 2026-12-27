@@ -16,8 +16,8 @@ import path from "node:path";
 const run = promisify(execFile);
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
 const CHROME = process.env.CHROME || "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome";
-const LANGS = { en: "src/blog", tr: "src/tr/blog", hi: "src/hi/blog" };
-const GUIDE = { en: "GUIDE", tr: "REHBER", hi: "गाइड" };
+const LANGS = { en: "src/blog", tr: "src/tr/blog", hi: "src/hi/blog", es: "src/es/blog", pt: "src/pt/blog" };
+const GUIDE = { en: "GUIDE", tr: "REHBER", hi: "गाइड", es: "GUÍA", pt: "GUIA" };
 const only = process.argv[2];
 
 const logo = fs.readFileSync(path.join(root, "public/favicon.png")).toString("base64");
