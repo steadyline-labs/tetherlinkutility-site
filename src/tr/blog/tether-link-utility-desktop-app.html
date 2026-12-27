@@ -4,14 +4,14 @@ description: "Tether Link Utility'nin artık Mac, Windows ve Linux için ücrets
 ogDescription: "Tether Link Utility'nin Mac, Windows ve Linux için ücretsiz bilgisayar uygulaması çıktı. Tek tıkla bilgisayarını telefonunun mobil verisine bağla."
 twitterDescription: "Yeni: Mac, Windows ve Linux için ücretsiz Tether Link Utility bilgisayar uygulaması. Tek tık, tüm uygulamalar telefondan."
 published: "2026-12-23"
-modified: "2026-12-23"
+modified: "2026-12-27"
 quick:
   checked: "Aralık 2026"
   rows:
     - { k: "Duyuru", v: "23 Aralık 2026" }
     - { k: "Platformlar", v: "Mac (Apple silicon ve Intel), Windows 10/11, Linux x86_64 (AppImage ve .deb)" }
     - { k: "Fiyat", v: "Ücretsiz" }
-    - { k: "Bağlanma", v: "Tek tık; uygulama telefonu Wi-Fi ağında kendisi bulur" }
+    - { k: "Bağlanma", v: "Telefonda yazan IP ve portu bir kez gir ya da ağda ara; sonrasında uygulama kendisi bağlanır" }
     - { k: "Tüm bilgisayar modu", v: "Bütün uygulamalar telefondan çıkar; bağlantıyı kesince ayarlar geri alınır" }
 sitemap:
   order: 2
@@ -28,7 +28,7 @@ index:
 
     <p>Dizüstü bilgisayarda operatörün hotspot limitine takılmak, Tether Link Utility'nin aşmak için yapıldığı sorundur. Şimdiye kadar bilgisayarı bağlamak bir kurulum dosyası, bir betik ya da proxy ayarı demekti. Bugün daha basit bir yol var: bilgisayarını tek tıkla telefonunun mobil verisine bağlayan, Mac, Windows ve Linux için ücretsiz bilgisayar uygulaması.</p>
     <h2>Nasıl çalışır</h2>
-    <ol><li>Telefonda Tether Link Utility'yi aç ve <strong>PAYLAŞIMI BAŞLAT</strong>'a dokun.</li><li>Bilgisayarda telefonun Wi-Fi ağına bağlan ve bilgisayar uygulamasını aç. Uygulama telefonu kendisi bulur.</li><li><strong>Bağlan</strong>'a tıkla. Bilgisayarın artık telefonun mobil verisini kullanır.</li><li>İşin bitince <strong>Bağlantıyı kes</strong>'e tıkla. Uygulama bilgisayarının ayarlarını geri alır.</li></ol>
+    <ol><li>Telefonda Tether Link Utility'yi aç ve <strong>PAYLAŞIMI BAŞLAT</strong>'a dokun.</li><li>Bilgisayarda telefonun Wi-Fi ağına bağlan ve bilgisayar uygulamasını aç.</li><li>İlk seferde telefonda yazan IP ve portu gir ya da <strong>Ağda TLU server ara</strong>'ya tıkla (telefon iPhone ise arama zaman alabilir ve her zaman bulacağı garanti değildir). Uygulama server'ı kaydeder, son 10 server'a kadar, ve sonraki seferlerde ona kendisi bağlanır, kayıtlı telefonlar arasında geçerken de. Bağlantı koparsa bilgisayarının ayarlarını eski haline getirir ve kayıtlı bir server'a yeniden bağlanır.</li><li><strong>Bağlan</strong>'a tıkla. Bilgisayarın artık telefonun mobil verisini kullanır.</li><li>İşin bitince <strong>Bağlantıyı kes</strong>'e tıkla. Uygulama bilgisayarının ayarlarını geri alır.</li></ol>
     <h2>Üç bağlanma yolu</h2>
     <ul><li><strong>Tüm bilgisayar</strong>: bilgisayarın bütün trafiği telefondan geçer. Yönlendirme tünele kilitlenir, DNS tünelden gider ve oturum boyunca IPv6 kapatılır. Bağlantıyı kesince her şey eski haline döner.</li><li><strong>Sistem proxy'si</strong>: bilgisayarın proxy ayarları telefonu gösterir.</li><li><strong>Yerel port</strong>: uygulama yerel bir port açar, tek bir uygulamayı ya da tarayıcıyı ona yöneltebilirsin.</li></ul>
     <h2>Gerçek cihazla test edildi</h2>

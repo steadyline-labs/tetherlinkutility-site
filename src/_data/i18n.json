@@ -125,7 +125,8 @@
       "howTitle": "How it works",
       "how": [
         "On the phone, open Tether Link Utility and tap <strong>START SHARING</strong>.",
-        "On the computer, join the phone's Wi-Fi and open the Tether Link Utility app. It finds the phone by itself.",
+        "On the computer, join the phone's Wi-Fi and open the Tether Link Utility app. The Wi-Fi name and password are under the QR code on the phone.",
+        "The first time, enter the IP and port shown on the phone, or click <strong>Search the network</strong>. If the phone is an iPhone, the search can take a while and may not find it. The app saves the server (your last 10) and next time connects to it by itself, also when you switch between saved phones.",
         "Click <strong>Connect</strong>. Your computer now uses the phone's mobile data.",
         "When you are done, click <strong>Disconnect</strong>. The app puts your computer's settings back the way they were."
       ],
@@ -133,7 +134,8 @@
       "facts": [
         "The desktop app is free. It shows no ads from ad networks, only a small card about our other apps.",
         "Your phone app's plan sets how many devices can connect: Free allows 1 device at a time, Pro allows 5.",
-        "In <strong>Whole computer</strong> mode every app on the computer uses the phone's connection."
+        "In <strong>Whole computer</strong> mode every app on the computer uses the phone's connection.",
+        "If the connection drops, the app puts your computer's settings back and reconnects to a saved server by itself."
       ],
       "version": "Version",
       "released": "Released",
@@ -181,7 +183,7 @@
       "promo": {
         "label": "New: desktop app",
         "title": "Tether Link Utility for Mac, Windows and Linux",
-        "text": "Stuck behind your carrier's hotspot limits on a laptop? The free desktop app connects your computer to your phone's mobile data in one click and finds the phone by itself. In Whole computer mode every app on the computer goes through the phone.",
+        "text": "Stuck behind your carrier's hotspot limits on a laptop? The free desktop app connects your computer to your phone's mobile data in one click. Enter the IP and port shown on the phone once, and after that it connects by itself. In Whole computer mode every app on the computer goes through the phone.",
         "mac": "Apple silicon and Intel. Signed and notarized by Apple.",
         "windows": "Windows 10 and 11, 64-bit.",
         "linux": "x86_64 AppImage and .deb.",
@@ -324,7 +326,8 @@
       "howTitle": "Nasıl çalışır",
       "how": [
         "Telefonda Tether Link Utility'yi açın ve <strong>PAYLAŞIMI BAŞLAT</strong>'a dokunun.",
-        "Bilgisayarda telefonun Wi-Fi ağına bağlanın ve Tether Link Utility uygulamasını açın. Uygulama telefonu kendisi bulur.",
+        "Bilgisayarda telefonun Wi-Fi ağına bağlanın ve Tether Link Utility uygulamasını açın. Ağ adı ve şifresi telefondaki QR kodun altında yazar.",
+        "İlk seferde telefonda yazan IP ve portu girin ya da <strong>Ağda TLU server ara</strong>'ya tıklayın. Telefon iPhone ise arama zaman alabilir ve her zaman bulacağı garanti değildir. Uygulama server'ı kaydeder (son 10 server) ve sonraki seferlerde ona kendisi bağlanır, kayıtlı telefonlar arasında geçerken de.",
         "<strong>Bağlan</strong>'a tıklayın. Bilgisayarınız artık telefonun mobil verisini kullanır.",
         "İşiniz bitince <strong>Bağlantıyı kes</strong>'e tıklayın. Uygulama bilgisayarınızın ayarlarını eski haline getirir."
       ],
@@ -332,7 +335,8 @@
       "facts": [
         "Bilgisayar uygulaması ücretsizdir. Reklam ağlarından reklam göstermez, yalnızca diğer uygulamalarımızı tanıtan küçük bir kart vardır.",
         "Kaç cihazın bağlanabileceğini telefondaki uygulamanın planı belirler: Ücretsiz planda aynı anda 1 cihaz, Pro'da 5 cihaz.",
-        "<strong>Tüm bilgisayar</strong> modunda bilgisayardaki bütün uygulamalar telefonun bağlantısını kullanır."
+        "<strong>Tüm bilgisayar</strong> modunda bilgisayardaki bütün uygulamalar telefonun bağlantısını kullanır.",
+        "Bağlantı koparsa uygulama bilgisayarınızın ayarlarını eski haline getirir ve kayıtlı bir server'a kendisi yeniden bağlanır."
       ],
       "version": "Sürüm",
       "released": "Yayın tarihi",
@@ -380,7 +384,7 @@
       "promo": {
         "label": "Yeni: bilgisayar uygulaması",
         "title": "Mac, Windows ve Linux için Tether Link Utility",
-        "text": "Dizüstünde operatörün hotspot limitlerine mi takıldın? Ücretsiz bilgisayar uygulaması bilgisayarını tek tıkla telefonunun mobil verisine bağlar ve telefonu kendisi bulur. Tüm bilgisayar modunda bilgisayardaki her uygulama telefondan çıkar.",
+        "text": "Dizüstünde operatörün hotspot limitlerine mi takıldın? Ücretsiz bilgisayar uygulaması bilgisayarını tek tıkla telefonunun mobil verisine bağlar. Telefonda yazan IP ve portu bir kez gir, sonrasında kendisi bağlanır. Tüm bilgisayar modunda bilgisayardaki her uygulama telefondan çıkar.",
         "mac": "Apple silicon ve Intel. Apple tarafından imzalı ve noter onaylı.",
         "windows": "Windows 10 ve 11, 64 bit.",
         "linux": "x86_64 AppImage ve .deb.",
@@ -523,7 +527,8 @@
       "howTitle": "यह कैसे काम करता है",
       "how": [
         "फ़ोन पर Tether Link Utility खोलें और <strong>START SHARING</strong> पर टैप करें।",
-        "कंप्यूटर पर फ़ोन के Wi-Fi से जुड़ें और Tether Link Utility ऐप खोलें। ऐप फ़ोन को खुद ढूँढ लेता है।",
+        "कंप्यूटर पर फ़ोन के Wi-Fi से जुड़ें और Tether Link Utility ऐप खोलें। Wi-Fi का नाम और पासवर्ड फ़ोन पर QR कोड के नीचे लिखा होता है।",
+        "पहली बार फ़ोन पर दिख रहा IP और पोर्ट डालें, या <strong>Search the network</strong> पर क्लिक करें। अगर फ़ोन iPhone है, तो खोज में समय लग सकता है और यह पक्का नहीं कि फ़ोन मिल ही जाए। ऐप सर्वर को सेव कर लेता है (आख़िरी 10), और अगली बार उससे खुद जुड़ जाता है, सेव किए गए फ़ोनों के बीच बदलने पर भी।",
         "<strong>Connect</strong> पर क्लिक करें। अब आपका कंप्यूटर फ़ोन का मोबाइल डेटा इस्तेमाल करता है।",
         "काम पूरा होने पर <strong>Disconnect</strong> पर क्लिक करें। ऐप आपके कंप्यूटर की सेटिंग वैसी ही कर देता है जैसी पहले थी।"
       ],
@@ -531,7 +536,8 @@
       "facts": [
         "कंप्यूटर ऐप मुफ़्त है। इसमें विज्ञापन नेटवर्क के विज्ञापन नहीं हैं, सिर्फ़ हमारे दूसरे ऐप्स के बारे में एक छोटा कार्ड है।",
         "कितने डिवाइस जुड़ सकते हैं, यह फ़ोन ऐप के प्लान से तय होता है: Free में एक समय पर 1 डिवाइस, Pro में 5।",
-        "<strong>Whole computer</strong> मोड में कंप्यूटर के सभी ऐप फ़ोन के कनेक्शन का इस्तेमाल करते हैं।"
+        "<strong>Whole computer</strong> मोड में कंप्यूटर के सभी ऐप फ़ोन के कनेक्शन का इस्तेमाल करते हैं।",
+        "अगर कनेक्शन टूट जाए, तो ऐप कंप्यूटर की सेटिंग पहले जैसी कर देता है और सेव किए गए किसी सर्वर से खुद फिर से जुड़ जाता है।"
       ],
       "version": "वर्शन",
       "released": "जारी होने की तारीख",
@@ -579,7 +585,7 @@
       "promo": {
         "label": "नया: कंप्यूटर ऐप",
         "title": "Mac, Windows और Linux के लिए Tether Link Utility",
-        "text": "लैपटॉप पर कैरियर की हॉटस्पॉट लिमिट रोक रही है? मुफ़्त कंप्यूटर ऐप आपके कंप्यूटर को एक क्लिक में फ़ोन के मोबाइल डेटा से जोड़ता है और फ़ोन को खुद ढूंढ लेता है। पूरा कंप्यूटर मोड में कंप्यूटर का हर ऐप फ़ोन से चलता है।",
+        "text": "लैपटॉप पर कैरियर की हॉटस्पॉट लिमिट रोक रही है? मुफ़्त कंप्यूटर ऐप आपके कंप्यूटर को एक क्लिक में फ़ोन के मोबाइल डेटा से जोड़ता है। फ़ोन पर दिख रहा IP और पोर्ट एक बार डालें, उसके बाद यह खुद जुड़ जाता है। पूरा कंप्यूटर मोड में कंप्यूटर का हर ऐप फ़ोन से चलता है।",
         "mac": "Apple silicon और Intel। Apple द्वारा साइन और नोटराइज़्ड।",
         "windows": "Windows 10 और 11, 64-बिट।",
         "linux": "x86_64 AppImage और .deb।",
@@ -726,7 +732,8 @@
       "howTitle": "Cómo funciona",
       "how": [
         "En el teléfono, abre Tether Link Utility y toca <strong>START SHARING</strong>.",
-        "En la computadora, únete al Wi-Fi del teléfono y abre la app Tether Link Utility. Encuentra el teléfono sola.",
+        "En la computadora, únete al Wi-Fi del teléfono y abre la app Tether Link Utility. El nombre y la contraseña del Wi-Fi están debajo del código QR en el teléfono.",
+        "La primera vez, escribe la IP y el puerto que muestra el teléfono, o haz clic en <strong>Search the network</strong>. Si el teléfono es un iPhone, la búsqueda puede tardar y no siempre lo encuentra. La app guarda el servidor (los últimos 10) y la próxima vez se conecta sola, también cuando cambias entre teléfonos guardados.",
         "Haz clic en <strong>Connect</strong>. Tu computadora ya usa los datos móviles del teléfono.",
         "Al terminar, haz clic en <strong>Disconnect</strong>. La app devuelve la configuración de tu computadora a como estaba."
       ],
@@ -734,7 +741,8 @@
       "facts": [
         "La app de escritorio es gratuita. No muestra anuncios de redes publicitarias, solo una pequeña tarjeta sobre nuestras otras apps.",
         "El plan de la app del teléfono define cuántos dispositivos pueden conectarse: Free permite 1 dispositivo a la vez, Pro permite 5.",
-        "En el modo <strong>Whole computer</strong> todas las apps de la computadora usan la conexión del teléfono."
+        "En el modo <strong>Whole computer</strong> todas las apps de la computadora usan la conexión del teléfono.",
+        "Si la conexión se corta, la app devuelve la configuración de tu computadora a como estaba y se vuelve a conectar sola a un servidor guardado."
       ],
       "version": "Versión",
       "released": "Publicada",
@@ -782,7 +790,7 @@
       "promo": {
         "label": "Nuevo: app de escritorio",
         "title": "Tether Link Utility para Mac, Windows y Linux",
-        "text": "¿Te frena el límite de hotspot de tu operador en la laptop? La app de escritorio gratuita conecta tu computadora a los datos móviles de tu teléfono con un clic y encuentra el teléfono sola. En el modo Toda la computadora, cada app pasa por el teléfono.",
+        "text": "¿Te frena el límite de hotspot de tu operador en la laptop? La app de escritorio gratuita conecta tu computadora a los datos móviles de tu teléfono con un clic. Escribe una vez la IP y el puerto que muestra el teléfono y después se conecta sola. En el modo Toda la computadora, cada app pasa por el teléfono.",
         "mac": "Apple silicon e Intel. Firmada y notarizada por Apple.",
         "windows": "Windows 10 y 11, 64 bits.",
         "linux": "AppImage x86_64 y .deb.",
@@ -928,7 +936,8 @@
       "howTitle": "Como funciona",
       "how": [
         "No celular, abra o Tether Link Utility e toque em <strong>START SHARING</strong>.",
-        "No computador, entre no Wi-Fi do celular e abra o app Tether Link Utility. Ele encontra o celular sozinho.",
+        "No computador, entre no Wi-Fi do celular e abra o app Tether Link Utility. O nome e a senha do Wi-Fi ficam embaixo do código QR no celular.",
+        "Na primeira vez, digite o IP e a porta que aparecem no celular, ou clique em <strong>Search the network</strong>. Se o celular for um iPhone, a busca pode demorar e nem sempre o encontra. O app salva o servidor (os últimos 10) e da próxima vez se conecta sozinho, inclusive quando você troca entre celulares salvos.",
         "Clique em <strong>Connect</strong>. Seu computador passa a usar os dados móveis do celular.",
         "Ao terminar, clique em <strong>Disconnect</strong>. O app devolve as configurações do computador ao que eram."
       ],
@@ -936,7 +945,8 @@
       "facts": [
         "O app para computador é gratuito. Não mostra anúncios de redes de publicidade, só um pequeno cartão sobre nossos outros apps.",
         "O plano do app no celular define quantos dispositivos podem se conectar: Free permite 1 dispositivo por vez, Pro permite 5.",
-        "No modo <strong>Whole computer</strong>, todos os apps do computador usam a conexão do celular."
+        "No modo <strong>Whole computer</strong>, todos os apps do computador usam a conexão do celular.",
+        "Se a conexão cair, o app devolve as configurações do computador ao que eram e se reconecta sozinho a um servidor salvo."
       ],
       "version": "Versão",
       "released": "Lançada em",
@@ -984,7 +994,7 @@
       "promo": {
         "label": "Novo: app para computador",
         "title": "Tether Link Utility para Mac, Windows e Linux",
-        "text": "O limite de roteamento da operadora atrapalha no notebook? O app gratuito para computador conecta o computador aos dados móveis do celular com um clique e encontra o celular sozinho. No modo Computador inteiro, todos os apps passam pelo celular.",
+        "text": "O limite de roteamento da operadora atrapalha no notebook? O app gratuito para computador conecta o computador aos dados móveis do celular com um clique. Digite uma vez o IP e a porta que aparecem no celular e depois ele se conecta sozinho. No modo Computador inteiro, todos os apps passam pelo celular.",
         "mac": "Apple silicon e Intel. Assinado e notarizado pela Apple.",
         "windows": "Windows 10 e 11, 64 bits.",
         "linux": "AppImage x86_64 e .deb.",
