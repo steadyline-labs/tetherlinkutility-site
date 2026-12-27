@@ -75,6 +75,20 @@
       "guideAnchor": "mac-script",
       "versions": [
         {
+          "version": "20261227",
+          "date": "2026-12-27",
+          "url": "/downloads/archive/mac/20261227/tlu-mac-tunnel.zip",
+          "sha256": "956fc1d49754b75b607b8947e5cfd1a1472ae7c78ed05f72e8b976673c28c40b",
+          "size": 7736,
+          "notes": {
+            "en": "Works on more mobile networks, including IPv6-only ones.",
+            "es": "Funciona en más redes móviles, incluidas las que solo usan IPv6.",
+            "hi": "अब ज़्यादा मोबाइल नेटवर्क पर चलता है, जिनमें सिर्फ़ IPv6 वाले नेटवर्क भी शामिल हैं।",
+            "pt": "Funciona em mais redes móveis, incluindo as que usam só IPv6.",
+            "tr": "Daha fazla mobil ağda çalışır, yalnızca IPv6 kullanan ağlar dahil."
+          }
+        },
+        {
           "version": "20261124",
           "date": "2026-11-24",
           "url": "/downloads/archive/mac/20261124/tlu-mac-tunnel.zip",
@@ -112,6 +126,20 @@
       "latestUrl": "/downloads/tlu-linux-tunnel.sh",
       "guideAnchor": "linux-script",
       "versions": [
+        {
+          "version": "20261227",
+          "date": "2026-12-27",
+          "url": "/downloads/archive/linux/20261227/tlu-linux-tunnel.sh",
+          "sha256": "e0f5b789675f6872fc7637d7cf8d4797118df0eab1833e2c6a044c0ebce8f8c2",
+          "size": 22431,
+          "notes": {
+            "en": "Works on more mobile networks, including IPv6-only ones.",
+            "es": "Funciona en más redes móviles, incluidas las que solo usan IPv6.",
+            "hi": "अब ज़्यादा मोबाइल नेटवर्क पर चलता है, जिनमें सिर्फ़ IPv6 वाले नेटवर्क भी शामिल हैं।",
+            "pt": "Funciona em mais redes móveis, incluindo as que usam só IPv6.",
+            "tr": "Daha fazla mobil ağda çalışır, yalnızca IPv6 kullanan ağlar dahil."
+          }
+        },
         {
           "version": "20261124",
           "date": "2026-11-24",

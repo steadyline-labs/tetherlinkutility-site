@@ -30,7 +30,7 @@
 set -u
 
 # --- This script's version (desktop-versions.txt "mac=" on the site) ---
-SCRIPT_VERSION=20261124
+SCRIPT_VERSION=20261227
 SCRIPT_URL="${TLU_SCRIPT_URL:-https://tetherlinkutility.com/downloads/tlu-mac-tunnel/tlu-mac-tunnel.sh}"
 VERSIONS_URL="${TLU_VERSIONS_URL:-https://tetherlinkutility.com/downloads/desktop-versions.txt}"
 UPDATE_CHECKED=0
@@ -267,6 +267,10 @@ phone_answers() {
 
 # --- config ---
 
+# DNS by name through the phone: every name gets a fake IPv4 address
+# (198.18.0.0/15), so each connection reaches the phone as a name, not an IPv4
+# address. That also works when the carrier network is IPv6-only. Other lookups
+# go to dns.google through the phone; AAAA and HTTPS answers stay empty.
 write_config() {
   mkdir -p "$APP_DIR" || fail "Could not create the folder $APP_DIR"
   cat > "$CONFIG_FILE" <<EOF
@@ -274,10 +278,14 @@ write_config() {
   "log": { "level": "info" },
   "dns": {
     "servers": [
-      { "type": "tcp", "tag": "remote", "server": "8.8.8.8", "detour": "phone-socks5" },
-      { "type": "local", "tag": "local", "detour": "direct" }
+      { "type": "tcp", "tag": "remote", "server": "dns.google", "detour": "phone-socks5" },
+      { "type": "local", "tag": "local", "detour": "direct" },
+      { "type": "fakeip", "tag": "fakeip", "inet4_range": "198.18.0.0/15" }
     ],
-    "rules": [ { "query_type": ["AAAA", "HTTPS"], "action": "predefined" } ],
+    "rules": [
+      { "query_type": ["AAAA", "HTTPS"], "action": "predefined" },
+      { "query_type": ["A"], "server": "fakeip" }
+    ],
     "final": "remote",
     "strategy": "ipv4_only"
   },
