@@ -40,19 +40,21 @@ for (const lang of LANGS) {
   });
 }
 
-test("home JSON-LD offers match the page currency (TRY on /tr/, USD elsewhere)", () => {
+test("home JSON-LD offers match the page currency (TRY on /tr/, INR on /hi/, USD elsewhere)", () => {
   for (const lang of LANGS) {
     const app = ldFind(jsonLd(read(prefix(lang))), "SoftwareApplication");
     assert.equal(app.length, 1, lang);
     const offers = [].concat(app[0].offers || ldFind(app, "Offer"));
     const paid = offers.find((o) => Number(o.price) > 0);
     assert.ok(paid, `${lang}: paid offer`);
-    assert.equal(paid.priceCurrency, lang === "tr" ? "TRY" : "USD", lang);
+    assert.equal(paid.priceCurrency, lang === "tr" ? "TRY" : lang === "hi" ? "INR" : "USD", lang);
   }
   const tr = ldFind(jsonLd(read("/tr/")), "Offer").find((o) => Number(o.price) > 0);
   assert.equal(tr.price, "109.99");
   const en = ldFind(jsonLd(read("/")), "Offer").find((o) => Number(o.price) > 0);
   assert.equal(en.price, "3.99");
+  const hi = ldFind(jsonLd(read("/hi/")), "Offer").find((o) => Number(o.price) > 0);
+  assert.equal(hi.price, "199");
 });
 
 test("home JSON-LD has SoftwareApplication, FAQPage and HowTo in every language", () => {
