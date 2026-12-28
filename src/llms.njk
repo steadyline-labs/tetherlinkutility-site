@@ -6,8 +6,19 @@ eleventyExcludeFromCollections: true
 
 Bypass carrier hotspot limits. No root. No tether fees.
 
-> Tether Link Utility bypasses carrier hotspot limits: an iPhone and Android app (App Store and Google Play) that shares a phone's mobile data with your laptop, tablet or another phone through a local SOCKS5 proxy shared over the phone's Wi-Fi hotspot. No root, no account, no remote server.
+> Tether Link Utility is now on iPhone (App Store: https://apps.apple.com/app/id6821497184 ) and on Android (Google Play). It gets you past carrier hotspot limits: the app shares a phone's mobile data with your laptop, tablet or another phone through a local SOCKS5 proxy shared over the phone's Wi-Fi hotspot. No root, no account, no remote server.
 
+## Tether Link Utility on iPhone
+- App Store (iPhone and iPad, iOS 17 or later): https://apps.apple.com/app/id6821497184
+- What the iPhone app does: it runs a local SOCKS5 proxy inside a Network Extension packet tunnel on the iPhone, so the iPhone's mobile data reaches your other devices without getting stuck on the carrier's hotspot limits. No traffic goes to our servers.
+- Role 1, the iPhone shares its connection: on "How will you use this phone?" choose "Share this phone's internet", turn on Settings > Personal Hotspot (iPhone apps cannot switch it on), tap START SHARING, allow the VPN permission once, then tap Show QR code and pick the device (Android, iPhone / iPad, Windows, Mac or Linux). "Add hotspot Wi-Fi details" once puts the hotspot name and password in the QR code, so another phone joins with a scan.
+- Role 2, the iPhone uses another phone's internet: choose "Use another phone's internet" (or "Connect to another phone" on the home screen), tap Scan QR code and scan the QR code on the sharing phone (Android or iPhone running Tether Link Utility), then allow joining the Wi-Fi and adding the VPN. Apps on the iPhone then go online through the sharing phone.
+- Free: 1 device at a time, with ads and a daily free sharing time (an optional ad adds more). Pro: up to 5 devices at once, no ads, no time limit. Data still comes out of the phone's plan, and the carrier's tethering terms still apply.
+
+## iPhone guides
+Every guide below has a "Now on iPhone too" section with these iPhone steps (English, Turkish, Hindi, Spanish, Portuguese):
+{% for l in ["en","tr","hi","es","pt"] %}{% for post in collections["posts_" + l] %}{% if post.data.iphone %}- {{ site.url }}{{ post.url }} : {{ post.data.title | plainText }}
+{% endif %}{% endfor %}{% endfor %}
 ## What it does
 - Runs entirely on-device: no remote server, no account required.
 - On Android, uses the VpnService API to run a local SOCKS5 proxy on the phone (on iPhone the app uses a Network Extension packet tunnel for the same purpose); connected devices send their traffic to that proxy and the phone forwards it over its mobile data connection.
