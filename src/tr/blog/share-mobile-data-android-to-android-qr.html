@@ -41,22 +41,16 @@ index:
           <li><strong>Yüklü değil, interneti de yok:</strong> bu cihaz uygulamayı gönderebilir. İki cihazı yan yana tut. İki cihazda da Play Store'u aç, sağ üstteki profil resmine, sonra <strong>Uygulamaları ve cihazı yönet</strong>'e dokun. <strong>Paylaş</strong>'a dokun. Bu cihazda <strong>Gönder</strong>'e, diğer cihazda <strong>Al</strong>'a dokun. Bu cihazda Tether Link Utility'yi işaretle ve gönder okuna dokun. Diğer cihazda <strong>Yükle</strong>'ye dokun. Olmadı mı? Diğer cihazı bir dakikalığına başka bir Wi-Fi'ye bağlayıp Play Store'dan kur.</li>
         </ul>
       <!--help:android:start-sharing--></li>
-      <li>Sayfayı açık bırak: diğer cihaz bağlanana kadar kendiliğinden bekler.<!--help:android:scan-qr--></li>
     </ol>
 
     <h2>Bağlanan cihazdaki adımlar</h2>
     <ol>
-      <li>Tether Link Utility'yi aç, <strong>Başka bir telefonun internetini kullan</strong>'a, sonra <strong>QR kodu tara</strong>'ya dokun.<!--help:android:scan-qr--></li>
+      <li>Tether Link Utility'yi aç, <strong>Başka bir cihazın internetini kullan</strong>'a, sonra <strong>QR kodu tara</strong>'ya dokun.<!--help:android:scan-qr--></li>
       <li>Kamerayı paylaşan cihazdaki QR koda tut.<!--help:android:scan-qr--></li>
       <li>Bağlanan cihaz paylaşan cihazın Wi-Fi'sine kendiliğinden bağlanır. Sorarsa <strong>Bağlan</strong>'a dokun. Wi-Fi "İnternet yok" diyebilir; bu normal, bağlı kal.<!--help:android:join-wifi--></li>
       <li>İlk seferde uygulama <strong>Bir izin gerekiyor</strong> der: <strong>İzin ver</strong>'e, sonra cihazın <strong>Bağlantı isteği</strong> penceresinde <strong>Tamam</strong>'a dokun. Bu, yukarıda anlatılan yerel VpnService bağlantısıdır. Tamam'a sadece sen dokunabilirsin; İptal'e dokunursan hiçbir şey başlamaz ve <strong>Tekrar izin ver</strong>'e dokunabilirsin.<!--help:android:other--></li>
       <li>Durum "bağlı" olarak göründüğünde bağlanan cihazdaki uygulamalar paylaşan cihazın mobil verisini kullanır. Kontrol için bir web sitesi aç.<!--help:android:no-internet--></li>
     </ol>
-
-    <h2>QR kodun içinde ne var?</h2>
-    <p>QR kod, proxy adresini ve Wi-Fi bilgilerini içeren kısa bir metindir:</p>
-    <p><strong>socks5://IP:PORT?ssid=AĞ_ADI&amp;pass=ŞİFRE#TetherLink</strong></p>
-    <p>Hotspot WPA3 kullanıyorsa sona <strong>&amp;sec=wpa3</strong> eklenir. Aynı metin QR kodun altında da yazılıdır; böylece kod okutamayan bir cihazda değerleri elle girebilirsin. QR kod Wi-Fi şifresini de içerdiği için onu yalnızca bağlantını paylaşmak istediğin kişilere göster.</p>
 
     <h2>Paylaşan cihazın kendi hotspot'unu kullanmak</h2>
     <p>Hotspot'u uygulamanın başlatması yerine paylaşan cihazın sistem hotspot'unu kendin açıyorsan (Android'de Mobil Hotspot, iPhone'da Kişisel Erişim Noktası), uygulamada <strong>Hotspot Wi-Fi bilgilerini ekle</strong>'ye dokunup hotspot'un adını ve şifresini bir kez kaydet. Bu bilgiler yalnızca cihazında saklanır ve uygulama hotspot'unu değiştirmez. Bilgiler QR koda eklenir, böylece diğer cihazlar kodu tarayarak ağa katılabilir. iPhone'da şifre <strong>Ayarlar &gt; Kişisel Erişim Noktası</strong> bölümündedir. Android uygulaması hotspot'u otomatik olarak kendisi başlattığında bu adımı atlayabilirsin.</p>
@@ -70,16 +64,7 @@ index:
       <li><strong>Bağlandı diyor ama siteler açılmıyor:</strong> paylaşan cihazda mobil verinin açık olduğundan emin ol. Diğer cihazda başka bir VPN uygulaması varsa kapat.</li>
       <li><strong>Diğer cihazda uygulamayı bulamıyorum:</strong> paylaşan cihazda <strong>Diğer telefonda uygulama yok mu? Gönder</strong>'e dokun; uygulama nasıl kuracağını gösterir.</li>
     </ul>
-    <p><strong>Diğer cihaz Wi-Fi'yi listesinde görmüyor mu?</strong> Görmesine gerek yok: orada Tether Link Utility'yi aç, <strong>Başka bir telefonun internetini kullan</strong>'a, sonra <strong>QR kodu tara</strong>'ya dokun ve paylaşan cihazdaki kodu tara. Wi-Fi'ye kendisi bağlanır. Yine bağlanmazsa cihazları yakın tut, paylaşan cihazın ekranı açık kalsın ve kodu tekrar tara. Hâlâ olmuyor mu? Paylaşan cihazda <strong>DURDUR</strong>'a dokun, cihazın ayarlarından kendi hotspot'unu aç, <strong>Hotspot Wi-Fi bilgilerini ekle</strong>'ye dokun, o hotspot'un adını ve şifresini yaz ve paylaşımı yeniden başlat (yukarıdaki kendi hotspot'unu kullanma bölümüne bak).<!--help:android:join-wifi--></p>
-
-    <h2>Sorun giderme</h2>
-    <ul>
-      <li><strong>Sunucu başlamıyor.</strong> Konum iznini (Android 13 ve üstünde yakındaki Wi-Fi cihazları iznini) kontrol et. Cihazın normal Mobil Hotspot'u zaten açıksa uygulama kendi hotspot'unu başlatamaz ve sunucuyu bunun yerine normal hotspot üzerinden çalıştırır. Normal hotspot'u kapatıp uygulamanın kendi hotspot'unu oluşturmasına izin verebilir ya da açık bırakıp ağ adını ve şifresini <strong>Hotspot Wi-Fi bilgilerini ekle</strong> ile bir kez kaydedebilirsin; böylece bu bilgiler QR koda eklenir.</li>
-      <li><strong>İstemci Wi-Fi ağına katılmıyor.</strong> Ağı onaylamanı isteyen bir sistem penceresi veya bildirim ara. Kapattıysan QR kodu tekrar okut.</li>
-      <li><strong>İstemci Android 9 veya daha eski.</strong> Otomatik katılma bu sürümlerde yok. QR metnindeki ağ adı ve şifreyle Wi-Fi ağına elle bağlan, ardından kodu okut ya da IP ve portu gir.</li>
-      <li><strong>Önce çalışıyordu, sonra durdu.</strong> Hotspot yeniden başladığında paylaşan cihazın IP adresi değişebilir. Uygulama bu durumda bir uyarı gösterir. Yeni QR kodu açıp tekrar okut.</li>
-      <li><strong>Bağlı ama yavaş.</strong> Hız; paylaşan cihazın mobil sinyaline, tarifene ve ağ koşullarına bağlıdır. Cihazları birbirine yakın tutmak Wi-Fi bağlantısına yardımcı olur.</li>
-    </ul>
+    <p><strong>Diğer cihaz Wi-Fi'yi listesinde görmüyor mu?</strong> Görmesine gerek yok: orada Tether Link Utility'yi aç, <strong>Başka bir cihazın internetini kullan</strong>'a, sonra <strong>QR kodu tara</strong>'ya dokun ve paylaşan cihazdaki kodu tara. Wi-Fi'ye kendisi bağlanır. Yine bağlanmazsa cihazları yakın tut, paylaşan cihazın ekranı açık kalsın ve kodu tekrar tara. Hâlâ olmuyor mu? Paylaşan cihazda <strong>DURDUR</strong>'a dokun, cihazın ayarlarından kendi hotspot'unu aç, <strong>Hotspot Wi-Fi bilgilerini ekle</strong>'ye dokun, o hotspot'un adını ve şifresini yaz ve paylaşımı yeniden başlat (yukarıdaki kendi hotspot'unu kullanma bölümüne bak).<!--help:android:join-wifi--></p>
 
     <h2>Bilmen gereken sınırlar</h2>
     <ul>
@@ -89,6 +74,7 @@ index:
     </ul>
 
     <p>İkinci bir Android telefon veya tablet yerine dizüstü bilgisayar veya iPhone bağlamak istiyorsan <a href="/tr/blog/socks5-proxy-setup-windows-macos-ios.html">SOCKS5 Proxy Kurulumu: Windows, macOS ve iOS</a> rehberine bak.</p>
+    <p><strong>Bilgisayarda:</strong> en kısa yol ücretsiz <a href="/tr/download/">Tether Link Utility masaüstü uygulaması</a> (Mac, Windows, Linux): paylaşan cihazın Wi-Fi ağına bağlan, IP ve portu yaz, <strong>Tüneli aç</strong>'a tıkla.</p>
 
     <!--help-end:android-->
 

@@ -13,19 +13,19 @@
     },
     "shareTitle": "Share your iPhone's mobile data",
     "share": [
-      "Install <strong>Tether Link Utility</strong> from the App Store and open it. On <strong>How will you use this phone?</strong>, choose <strong>Share this phone's internet</strong>, then tap <strong>Continue</strong>.",
+      "Install <strong>Tether Link Utility</strong> from the App Store and open it. On <strong>How will you use this device?</strong>, choose <strong>Share this device's internet</strong>, then tap <strong>Continue</strong>.",
       "Turn on <strong>Settings &gt; Personal Hotspot</strong>. iPhone apps can't switch it on for you.",
       "Back in the app, tap <strong>START SHARING</strong>. The first time, iPhone asks for the VPN permission: tap <strong>Allow</strong>, then enter your passcode if asked. It is a local configuration on your iPhone; no traffic goes to our servers."
     ],
     "shareLast": {
       "share": "Tap <strong>Show QR code</strong> and pick the device that will use the connection: Android, iPhone / iPad, Windows, Mac or Linux. The app shows the steps for it. Tip: tap <strong>Add hotspot Wi-Fi details</strong> once, and another device joins the network with a scan.",
-      "computer": "Tap <strong>Show QR code</strong> and pick Windows, Mac or Linux. Connect the computer to your iPhone's hotspot Wi-Fi and use the host and port your iPhone shows, as in the computer steps on this page.",
+      "computer": "Tap <strong>Show QR code</strong> and pick Windows, Mac or Linux. Connect the computer to your iPhone's hotspot Wi-Fi and use the host and port your iPhone shows, as in the computer steps on this page. <strong>On a computer:</strong> the free <a href=\"/download/\">Tether Link Utility desktop app</a> (Mac, Windows, Linux) is the shortest way: join the sharing device's Wi-Fi, type the IP and port, click <strong>Open tunnel</strong>.",
       "use": "Tap <strong>Show QR code</strong> and pick the device that will use the connection: Android, iPhone / iPad, Windows, Mac or Linux. The app shows the steps for it."
     },
     "useTitle": "Use another device's internet on your iPhone",
     "use": [
       "On the sharing device (Android or iPhone, with Tether Link Utility), tap <strong>START SHARING</strong>, then <strong>Show QR code</strong>.",
-      "On your iPhone, install Tether Link Utility from the App Store, choose <strong>Use another phone's internet</strong>, then tap <strong>Scan QR code</strong> and point the camera at the code.",
+      "On your iPhone, install Tether Link Utility from the App Store, choose <strong>Use another device's internet</strong>, then tap <strong>Scan QR code</strong> and point the camera at the code.",
       "Allow joining the Wi-Fi and adding the VPN when asked. The rest is automatic: apps on your iPhone now go online through the sharing device."
     ],
     "plans": "<strong>Free:</strong> 1 device at a time, with ads and a daily free sharing time (an optional ad adds more). <strong>Pro:</strong> up to 5 devices at once, no ads, no time limit.",
@@ -46,19 +46,19 @@
     },
     "shareTitle": "iPhone'unun mobil verisini paylaş",
     "share": [
-      "<strong>Tether Link Utility</strong>'yi App Store'dan yükle ve aç. <strong>Bu telefonu nasıl kullanacaksın?</strong> ekranında <strong>Bu telefonun internetini paylaş</strong>'ı seç, sonra <strong>Devam</strong>'a dokun.",
+      "<strong>Tether Link Utility</strong>'yi App Store'dan yükle ve aç. <strong>Bu cihazı nasıl kullanacaksınız?</strong> ekranında <strong>Bu cihazın internetini paylaş</strong>'ı seç, sonra <strong>Devam et</strong>'a dokun.",
       "<strong>Ayarlar &gt; Kişisel Erişim Noktası</strong>'nı aç. iPhone uygulamaları bunu senin yerine açamaz.",
       "Uygulamaya dön ve <strong>PAYLAŞIMI BAŞLAT</strong>'a dokun. İlk seferde iPhone VPN izni ister: <strong>İzin Ver</strong>'e dokun, sorarsa cihazının şifresini gir. Bu, iPhone'undaki yerel bir ayardır; hiçbir trafik bizim sunucularımıza gitmez."
     ],
     "shareLast": {
       "share": "<strong>QR kodu göster</strong>'e dokun ve bağlanacak cihazı seç: Android, iPhone / iPad, Windows, Mac ya da Linux. Uygulama o cihazın adımlarını gösterir. İpucu: <strong>Hotspot Wi-Fi bilgilerini ekle</strong>'ye bir kez dokunursan diğer cihaz ağa tek taramayla katılır.",
-      "computer": "<strong>QR kodu göster</strong>'e dokun ve Windows, Mac ya da Linux'u seç. Bilgisayarı iPhone'unun hotspot Wi-Fi'sine bağla ve bu sayfadaki bilgisayar adımlarında olduğu gibi iPhone'unun gösterdiği adres ve portu kullan.",
+      "computer": "<strong>QR kodu göster</strong>'e dokun ve Windows, Mac ya da Linux'u seç. Bilgisayarı iPhone'unun hotspot Wi-Fi'sine bağla ve bu sayfadaki bilgisayar adımlarında olduğu gibi iPhone'unun gösterdiği adres ve portu kullan. <strong>Bilgisayarda:</strong> en kısa yol ücretsiz <a href=\"/tr/download/\">Tether Link Utility masaüstü uygulaması</a> (Mac, Windows, Linux): paylaşan cihazın Wi-Fi ağına bağlan, IP ve portu yaz, <strong>Tüneli aç</strong>'a tıkla.",
       "use": "<strong>QR kodu göster</strong>'e dokun ve bağlanacak cihazı seç: Android, iPhone / iPad, Windows, Mac ya da Linux. Uygulama o cihazın adımlarını gösterir."
     },
     "useTitle": "iPhone'unda başka bir cihazın internetini kullan",
     "use": [
       "Paylaşan cihazda (Tether Link Utility yüklü bir Android ya da iPhone) <strong>PAYLAŞIMI BAŞLAT</strong>'a, sonra <strong>QR kodu göster</strong>'e dokun.",
-      "iPhone'una Tether Link Utility'yi App Store'dan yükle, <strong>Başka bir telefonun internetini kullan</strong>'ı seç, sonra <strong>QR kodu tara</strong>'ya dokun ve kamerayı koda tut.",
+      "iPhone'una Tether Link Utility'yi App Store'dan yükle, <strong>Başka bir cihazın internetini kullan</strong>'ı seç, sonra <strong>QR kodu tara</strong>'ya dokun ve kamerayı koda tut.",
       "Sorulduğunda Wi-Fi'ye katılmaya ve VPN eklenmesine izin ver. Gerisi otomatik: iPhone'undaki uygulamalar artık paylaşan cihaz üzerinden internete çıkar."
     ],
     "plans": "<strong>Ücretsiz:</strong> aynı anda 1 cihaz, reklamlı ve günlük ücretsiz paylaşım süresiyle (isteğe bağlı bir reklam süre ekler). <strong>Pro:</strong> aynı anda 5 cihaza kadar, reklamsız, süre sınırı yok.",
@@ -79,19 +79,19 @@
     },
     "shareTitle": "अपने iPhone का मोबाइल डेटा शेयर करें",
     "share": [
-      "App Store से <strong>Tether Link Utility</strong> इंस्टॉल करें और खोलें। <strong>आप इस फ़ोन का इस्तेमाल कैसे करेंगे?</strong> स्क्रीन पर <strong>इस फ़ोन का इंटरनेट शेयर करें</strong> चुनें, फिर <strong>जारी रखें</strong> पर टैप करें।",
+      "App Store से <strong>Tether Link Utility</strong> इंस्टॉल करें और खोलें। <strong>आप इस डिवाइस का इस्तेमाल कैसे करेंगे?</strong> स्क्रीन पर <strong>इस डिवाइस का इंटरनेट शेयर करें</strong> चुनें, फिर <strong>जारी रखें</strong> पर टैप करें।",
       "<strong>Settings &gt; निजी हॉटस्पॉट</strong> (Personal Hotspot) चालू करें। iPhone ऐप इसे आपके लिए चालू नहीं कर सकते।",
       "ऐप में वापस आकर <strong>शेयरिंग शुरू करें</strong> पर टैप करें। पहली बार iPhone VPN की अनुमति मांगता है: <strong>अनुमति दें</strong> पर टैप करें, और पूछे जाने पर पासकोड डालें। यह आपके iPhone पर एक लोकल सेटिंग है; कोई भी ट्रैफ़िक हमारे सर्वर पर नहीं जाता।"
     ],
     "shareLast": {
       "share": "<strong>QR कोड दिखाएं</strong> पर टैप करें और वह डिवाइस चुनें जो कनेक्शन इस्तेमाल करेगा: Android, iPhone / iPad, Windows, Mac या Linux। ऐप उसके स्टेप दिखाता है। टिप: एक बार <strong>हॉटस्पॉट Wi-Fi जानकारी जोड़ें</strong> पर टैप करें, फिर दूसरा डिवाइस सिर्फ़ स्कैन से नेटवर्क से जुड़ जाता है।",
-      "computer": "<strong>QR कोड दिखाएं</strong> पर टैप करें और Windows, Mac या Linux चुनें। कंप्यूटर को iPhone के हॉटस्पॉट Wi-Fi से जोड़ें और इस पेज के कंप्यूटर स्टेप की तरह वही होस्ट और पोर्ट डालें जो आपका iPhone दिखाता है।",
+      "computer": "<strong>QR कोड दिखाएं</strong> पर टैप करें और Windows, Mac या Linux चुनें। कंप्यूटर को iPhone के हॉटस्पॉट Wi-Fi से जोड़ें और इस पेज के कंप्यूटर स्टेप की तरह वही होस्ट और पोर्ट डालें जो आपका iPhone दिखाता है। <strong>कंप्यूटर पर:</strong> सबसे छोटा तरीका मुफ़्त <a href=\"/hi/download/\">Tether Link Utility डेस्कटॉप ऐप</a> (Mac, Windows, Linux) है: शेयर करने वाले डिवाइस के Wi-Fi से जुड़ें, IP और पोर्ट डालें, <strong>Open tunnel</strong> पर क्लिक करें।",
       "use": "<strong>QR कोड दिखाएं</strong> पर टैप करें और वह डिवाइस चुनें जो कनेक्शन इस्तेमाल करेगा: Android, iPhone / iPad, Windows, Mac या Linux। ऐप उसके स्टेप दिखाता है।"
     },
     "useTitle": "अपने iPhone पर दूसरे डिवाइस का इंटरनेट इस्तेमाल करें",
     "use": [
       "शेयर करने वाले डिवाइस पर (Tether Link Utility वाला Android या iPhone) <strong>शेयरिंग शुरू करें</strong>, फिर <strong>QR कोड दिखाएं</strong> पर टैप करें।",
-      "अपने iPhone पर App Store से Tether Link Utility इंस्टॉल करें, <strong>दूसरे फ़ोन का इंटरनेट इस्तेमाल करें</strong> चुनें, फिर <strong>QR कोड स्कैन करें</strong> पर टैप करके कैमरा कोड की ओर करें।",
+      "अपने iPhone पर App Store से Tether Link Utility इंस्टॉल करें, <strong>दूसरे डिवाइस का इंटरनेट इस्तेमाल करें</strong> चुनें, फिर <strong>QR कोड स्कैन करें</strong> पर टैप करके कैमरा कोड की ओर करें।",
       "पूछे जाने पर Wi-Fi से जुड़ने और VPN जोड़ने की अनुमति दें। बाकी काम अपने आप होता है: अब आपके iPhone के ऐप शेयर करने वाले डिवाइस के ज़रिए ऑनलाइन चलते हैं।"
     ],
     "plans": "<strong>फ़्री:</strong> एक समय में 1 डिवाइस, विज्ञापनों के साथ और रोज़ के फ़्री शेयरिंग समय के साथ (एक वैकल्पिक विज्ञापन और समय जोड़ता है)। <strong>Pro:</strong> एक साथ 5 डिवाइस तक, बिना विज्ञापन, बिना समय सीमा।",
@@ -112,19 +112,19 @@
     },
     "shareTitle": "Comparte los datos móviles de tu iPhone",
     "share": [
-      "Instala <strong>Tether Link Utility</strong> desde el App Store y ábrela. En <strong>¿Cómo vas a usar este teléfono?</strong>, elige <strong>Compartir el internet de este teléfono</strong> y toca <strong>Continuar</strong>.",
+      "Instala <strong>Tether Link Utility</strong> desde el App Store y ábrela. En <strong>¿Cómo vas a usar este dispositivo?</strong>, elige <strong>Compartir el internet de este dispositivo</strong> y toca <strong>Continuar</strong>.",
       "Activa <strong>Ajustes &gt; Compartir Internet</strong>. Las apps de iPhone no pueden activarlo por ti.",
       "De vuelta en la app, toca <strong>EMPEZAR A COMPARTIR</strong>. La primera vez, el iPhone pide el permiso de VPN: toca <strong>Permitir</strong> e ingresa tu código si te lo pide. Es una configuración local en tu iPhone; ningún tráfico va a nuestros servidores."
     ],
     "shareLast": {
       "share": "Toca <strong>Mostrar código QR</strong> y elige el dispositivo que usará la conexión: Android, iPhone / iPad, Windows, Mac o Linux. La app te muestra los pasos. Consejo: toca <strong>Agregar datos del punto de acceso Wi-Fi</strong> una vez y el otro dispositivo se une a la red con solo escanear.",
-      "computer": "Toca <strong>Mostrar código QR</strong> y elige Windows, Mac o Linux. Conecta la computadora a la red Wi-Fi del hotspot de tu iPhone y usa el host y el puerto que muestra tu iPhone, como en los pasos para la computadora de esta página.",
+      "computer": "Toca <strong>Mostrar código QR</strong> y elige Windows, Mac o Linux. Conecta la computadora a la red Wi-Fi del hotspot de tu iPhone y usa el host y el puerto que muestra tu iPhone, como en los pasos para la computadora de esta página. <strong>En una computadora:</strong> lo más corto es la <a href=\"/es/download/\">app de escritorio Tether Link Utility</a>, gratis (Mac, Windows, Linux): conéctate al Wi-Fi del dispositivo que comparte, escribe la IP y el puerto y haz clic en <strong>Open tunnel</strong>.",
       "use": "Toca <strong>Mostrar código QR</strong> y elige el dispositivo que usará la conexión: Android, iPhone / iPad, Windows, Mac o Linux. La app te muestra los pasos."
     },
     "useTitle": "Usa el internet de otro dispositivo en tu iPhone",
     "use": [
       "En el dispositivo que comparte (Android o iPhone, con Tether Link Utility), toca <strong>EMPEZAR A COMPARTIR</strong> y luego <strong>Mostrar código QR</strong>.",
-      "En tu iPhone, instala Tether Link Utility desde el App Store, elige <strong>Usar el internet de otro teléfono</strong>, toca <strong>Escanear código QR</strong> y apunta la cámara al código.",
+      "En tu iPhone, instala Tether Link Utility desde el App Store, elige <strong>Usar el internet de otro dispositivo</strong>, toca <strong>Escanear código QR</strong> y apunta la cámara al código.",
       "Permite unirte a la red Wi-Fi y agregar la VPN cuando te lo pida. El resto es automático: las apps de tu iPhone se conectan a internet a través del dispositivo que comparte."
     ],
     "plans": "<strong>Gratis:</strong> 1 dispositivo a la vez, con anuncios y un tiempo diario de uso gratis (un anuncio opcional suma más tiempo). <strong>Pro:</strong> hasta 5 dispositivos a la vez, sin anuncios y sin límite de tiempo.",
@@ -145,19 +145,19 @@
     },
     "shareTitle": "Compartilhe os dados móveis do seu iPhone",
     "share": [
-      "Instale o <strong>Tether Link Utility</strong> pela App Store e abra. Em <strong>Como você vai usar este celular?</strong>, escolha <strong>Compartilhar a internet deste celular</strong> e toque em <strong>Continuar</strong>.",
+      "Instale o <strong>Tether Link Utility</strong> pela App Store e abra. Em <strong>Como você vai usar este dispositivo?</strong>, escolha <strong>Compartilhar a internet deste dispositivo</strong> e toque em <strong>Continuar</strong>.",
       "Ative <strong>Ajustes &gt; Acesso Pessoal</strong>. Apps de iPhone não conseguem ativar isso por você.",
       "De volta ao app, toque em <strong>COMPARTILHAR INTERNET</strong>. Na primeira vez, o iPhone pede a permissão de VPN: toque em <strong>Permitir</strong> e digite seu código se ele pedir. É uma configuração local no seu iPhone; nenhum tráfego vai para os nossos servidores."
     ],
     "shareLast": {
       "share": "Toque em <strong>Mostrar código QR</strong> e escolha o aparelho que vai usar a conexão: Android, iPhone / iPad, Windows, Mac ou Linux. O app mostra os passos. Dica: toque em <strong>Adicionar dados do ponto de acesso Wi-Fi</strong> uma vez e o outro dispositivo entra na rede só escaneando.",
-      "computer": "Toque em <strong>Mostrar código QR</strong> e escolha Windows, Mac ou Linux. Conecte o computador ao Wi-Fi do Acesso Pessoal do iPhone e use o host e a porta que o iPhone mostra, como nos passos do computador nesta página.",
+      "computer": "Toque em <strong>Mostrar código QR</strong> e escolha Windows, Mac ou Linux. Conecte o computador ao Wi-Fi do Acesso Pessoal do iPhone e use o host e a porta que o iPhone mostra, como nos passos do computador nesta página. <strong>No computador:</strong> o caminho mais curto é o <a href=\"/pt/download/\">app de computador Tether Link Utility</a>, grátis (Mac, Windows, Linux): entre no Wi-Fi do dispositivo que compartilha, digite o IP e a porta e clique em <strong>Open tunnel</strong>.",
       "use": "Toque em <strong>Mostrar código QR</strong> e escolha o aparelho que vai usar a conexão: Android, iPhone / iPad, Windows, Mac ou Linux. O app mostra os passos."
     },
     "useTitle": "Use a internet de outro dispositivo no seu iPhone",
     "use": [
       "No dispositivo que compartilha (Android ou iPhone, com o Tether Link Utility), toque em <strong>COMPARTILHAR INTERNET</strong> e depois em <strong>Mostrar código QR</strong>.",
-      "No seu iPhone, instale o Tether Link Utility pela App Store, escolha <strong>Usar a internet de outro celular</strong>, toque em <strong>Escanear código QR</strong> e aponte a câmera para o código.",
+      "No seu iPhone, instale o Tether Link Utility pela App Store, escolha <strong>Usar a internet de outro dispositivo</strong>, toque em <strong>Escanear código QR</strong> e aponte a câmera para o código.",
       "Permita entrar no Wi-Fi e adicionar a VPN quando solicitado. O restante é automático: os apps do seu iPhone passam a acessar a internet pelo dispositivo que compartilha."
     ],
     "plans": "<strong>Grátis:</strong> 1 aparelho por vez, com anúncios e um tempo diário de uso grátis (um anúncio opcional adiciona mais tempo). <strong>Pro:</strong> até 5 aparelhos ao mesmo tempo, sem anúncios e sem limite de tempo.",

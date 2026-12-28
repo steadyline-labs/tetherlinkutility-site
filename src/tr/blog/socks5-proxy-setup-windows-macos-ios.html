@@ -42,8 +42,8 @@ extraJsonLd: |2
         },
         {
           "@type": "HowToStep",
-          "name": "Windows, sadece tarayıcı: Firefox veya FoxyProxy",
-          "text": "Bu yalnızca o tarayıcıyı kapsar. Firefox'ta Ayarlar'ı aç, arama kutusuna vekil yaz, Vekil sunucuyu yapılandır'a tıkla ve Vekil sunucuyu elle ayarla'yı seç. SOCKS sunucusu ve Port'u gir, SOCKS v5'i seç, SOCKS v5 kullanırken vekil sunucu DNS'ini kullan'ı işaretle ve Tamam'a tıkla. Chrome veya Edge'de FoxyProxy eklentisini kur ve aynı IP/portu SOCKS5 proxy olarak gir."
+          "name": "Windows, sadece tarayıcı: Firefox",
+          "text": "Bu yalnızca o tarayıcıyı kapsar. Firefox'ta Ayarlar'ı aç, arama kutusuna vekil yaz, Vekil sunucuyu yapılandır'a tıkla ve Vekil sunucuyu elle ayarla'yı seç. SOCKS sunucusu ve Port'u gir, SOCKS v5'i seç, SOCKS v5 kullanırken vekil sunucu DNS'ini kullan'ı işaretle ve Tamam'a tıkla."
         },
         {
           "@type": "HowToStep",
@@ -86,11 +86,10 @@ extraJsonLd: |2
       <!--help::install--></li>
       <li>Paylaşan cihazda Tether Link Utility'yi aç ve <strong>PAYLAŞIMI BAŞLAT</strong>'a dokun. İlk seferde uygulama <strong>Bir izin gerekiyor</strong> der: <strong>İzin ver</strong>'e, sonra cihazın <strong>Bağlantı isteği</strong> penceresinde <strong>Tamam</strong>'a dokun.<!--help::start-sharing--></li>
       <li><strong>QR kodu göster</strong>'e dokun. Telefon veya tablet bağlıyorsan o cihaz bu kodu tarar. Bilgisayar ya da proxy ayarı olan TV için aynı ekranda <strong>Bilgisayar / elle kurulum</strong>'u açıp Wi-Fi adını, şifreyi, host ve portu gör.<!--help::start-sharing--></li>
-      <li>Windows bilgisayar ya da Mac için QR sayfasındaki <strong>Bilgisayar veya TV?</strong> listesi indireceğin dosyayı gösterir. Bağlanan cihazda uygulama yoksa <strong>Diğer telefonda uygulama yok mu? Gönder</strong>'e dokun; uygulama nasıl kuracağını gösterir. Paylaşan cihazın Wi-Fi'ına henüz bağlanma.<!--help::install--></li>
       <li><strong>Sonra</strong> cihazda, uygulamanın <strong>Wi-Fi</strong> altında gösterdiği Wi-Fi'ye, <strong>Şifre</strong> altındaki şifreyle bağlan. "İnternet yok" derse bu normal.<!--help::join-wifi--></li>
       <li>Uygulamanın gösterdiği iki değeri (<strong>SOCKS sunucusu</strong> veya <strong>Sunucu</strong>, ve <strong>Port</strong>) aşağıda cihazın için anlatıldığı gibi gir. Uygulamanın ekranı kendiliğinden bekler ve cihaz bağlanınca ilerler.<!--help::start-sharing--></li>
     </ol>
-    <p><strong>Port hakkında:</strong> Uygulama portu kaydeder, yani her cihazda bir kere girmen yeterli. Port sadece paylaşan cihazdaki başka bir uygulama onu kullanmaya başlarsa değişir, bu durumda uygulama seni uyarır. Kendi portunu seçmek için Port satırındaki <strong>Düzenle</strong>'ye dokunup 1024 ile 65535 arasında bir sayı gir (1024 ile 32767 arası çakışmaya daha az açıktır). Seçtiğin port boştaysa, başka bir uygulama kullanmaya başlayana kadar sana ayrılır.</p>
+    <p><strong>Bilgisayarda:</strong> en kısa yol ücretsiz <a href="/tr/download/">Tether Link Utility masaüstü uygulaması</a> (Mac, Windows, Linux): paylaşan cihazın Wi-Fi ağına bağlan, IP ve portu yaz, <strong>Tüneli aç</strong>'a tıkla.</p>
 
     <h2>Paylaşan cihazın kendi hotspot'unu kullanmak</h2>
     <p>Hotspot'u uygulamanın başlatması yerine paylaşan cihazın sistem hotspot'unu kendin açıyorsan (Android'de Mobil Hotspot, iPhone'da Kişisel Erişim Noktası), uygulamada <strong>Hotspot Wi-Fi bilgilerini ekle</strong>'ye dokunup hotspot'un adını ve şifresini bir kez kaydet. Bu bilgiler yalnızca cihazında saklanır ve uygulama hotspot'unu değiştirmez. Bilgiler QR koda eklenir, böylece diğer cihazlar kodu tarayarak ağa katılabilir. iPhone'da şifre <strong>Ayarlar &gt; Kişisel Erişim Noktası</strong> bölümündedir. Android uygulaması hotspot'u otomatik olarak kendisi başlattığında bu adımı atlayabilirsin.</p>
@@ -108,7 +107,6 @@ extraJsonLd: |2
         <li>Önerilen IP'yi kullanmak için Enter'a bas (ya da uygulamadakini yaz), sonra portu yaz.</li>
         <li><strong>Connected. Keep this window open.</strong> yazısını görünce tamam. Durdurmak için pencereyi kapat. Bir dahaki sefere masaüstündeki <strong>TLU connect</strong>'e çift tıkla.</li>
       </ol>
-      <p style="margin-top: 8px; font-size: 14px;">Dosya düz metindir: Not Defteri'nde açıp her adımı okuyabilirsin. Hiçbir yere bir şey göndermez; tek ek işi, yeni sürüm var mı diye sürüm dosyamızı okumaktır. Elle yapmak mı istiyorsun? Aşağıdaki adımları izle.</p>
     </div>
     <div class="callout">
       <p><strong>Windows Ayarlar &gt; Proxy'yi kullanma.</strong> Bu uygulamayla çalışmaz. Aşağıdaki seçeneklerden birini kullan.</p>
@@ -121,7 +119,7 @@ extraJsonLd: |2
       <li>Başlat düğmesine sağ tıkla ve <strong>Terminal (Yönetici)</strong>'yi seç. <strong>Evet</strong>'e tıkla.<!--help:windows:set-proxy--></li>
       <li>Pencereye <code>cd</code> yaz ve bir boşluk bırak. sing-box klasörünü Dosya Gezgini'nden pencereye sürükle, sonra Enter'a bas. Sürükleyince bir şey çıkmazsa: sing-box klasörüne sağ tıkla, <strong>Yol olarak kopyala</strong>'yı seç, pencereye tıkla, Ctrl+V'ye bas, sonra Enter'a bas.<!--help:windows:set-proxy--></li>
       <li><code>.\sing-box.exe run --config config.json</code> yaz ve Enter'a bas. Bu pencereyi açık bırak.<!--help:windows:set-proxy--></li>
-      <li><code>sing-box started</code> yazısını görene kadar bekle. Satırlar akmaya devam eder; bu normal.<!--help:windows:no-internet--></li>
+      <li><code>sing-box started</code> yazısını görene kadar bekle. Satırlar akmaya devam eder; bu normal.<!--help:windows:set-proxy--></li>
     </ol>
     <h3>Sadece tarayıcı: Firefox (eklenti gerekmez)</h3>
     <ol>
@@ -131,18 +129,11 @@ extraJsonLd: |2
       <li>DNS sorgularının da proxy üzerinden gitmesi için <strong>SOCKS v5 kullanırken vekil sunucu DNS'ini kullan</strong>'ı işaretle, sonra <strong>Tamam</strong>'a tıkla.<!--help:windows:set-proxy--></li>
       <li>Firefox'ta herhangi bir site aç. Paylaşan cihazın internetini yalnızca Firefox kullanır; bilgisayardaki diğer uygulamalar kullanmaz.<!--help:windows:no-internet--></li>
     </ol>
-    <h3>Sadece tarayıcı: Chrome veya Edge, FoxyProxy ile</h3>
-    <ol>
-      <li>Chrome Web Mağazası'ndan FoxyProxy eklentisini kur.<!--help:windows:install--></li>
-      <li>Yeni bir proxy ekle: tür <strong>SOCKS5</strong>, host = paylaşan cihazın IP'si, port = uygulamada gösterilen port.<!--help:windows:set-proxy--></li>
-      <li>Araç çubuğundaki FoxyProxy simgesinden bu proxy'yi seç.<!--help:windows:set-proxy--></li>
-    </ol>
 
     <h2 id="macos">macOS</h2>
     <!--video:mac-->
 
     <h3>Önerilen: betiğimizle tüm uygulamalar (sing-box)</h3>
-    <p>Betiğimiz <a href="https://github.com/SagerNet/sing-box" target="_blank" rel="noopener">sing-box</a>'ı senin için TUN modunda kurup çalıştırır; tüm uygulamalar, DNS dahil, paylaşan cihazın internetini kullanır.</p>
 
     <div class="callout" id="mac-script">
       <p><strong>En kolay yol: betiğimizi indir</strong></p>
@@ -160,38 +151,22 @@ extraJsonLd: |2
         <li><strong>Connected.</strong> yazısını görünce tamamdır. Pencere küçülür, bağlantı çalışmaya devam eder.<!--help:mac:no-internet--></li>
       </ol>
       <p style="margin-top: 12px;"><strong>Durdurmak için:</strong> Dock'ta Terminal'e tıkla, penceresinde <strong>Control + C</strong>'ye bas. Uygulamada paylaşımı kapatmadan önce burada durdur; yoksa sen durdurana kadar Mac internetsiz kalır.</p>
-      <p style="margin-top: 8px; font-size: 14px;">Betik düz metindir: TextEdit'te açıp her adımı okuyabilirsin. Hiçbir yere bir şey göndermez; tek ek işi, yeni sürüm var mı diye sürüm dosyamızı okumaktır. TLU için ayarladığımız bir <a href="https://sing-box.sagernet.org" target="_blank" rel="noopener">sing-box</a> kurulumudur; sing-box biliyorsan doğrudan onu da kullanabilirsin.</p>
     </div>
 
-    <h3>Nasıl çalıştığını izleyin</h3>
-    <p>Betiğin Mac'te çalışırken görüntüsü: paylaşan cihaz mobil verisini paylaşırken bağlantı üzerinden 1GB'lık bir test dosyası indiriliyor, uygulamanın sayacı da o cihaz üzerinden geçen trafiği gösteriyor.</p>
-    <video controls playsinline preload="metadata" style="width:100%; border-radius: 8px; display: block; margin-top: 12px;" poster="/mac-tunnel-script-demo.png">
-      <source src="/sing-box-mac-how-to.mp4" type="video/mp4">
-    </video>
-
-<h3>Gerçekten çalışıyor mu? İşte kanıtı</h3>
+    <h3>Gerçekten çalışıyor mu? İşte kanıtı</h3>
     <p>Script'i çalıştırdık, tünel üzerinden 1GB'lık bir test dosyası indirdik ve öncesinde/sonrasında telefonun operatör hesabını kontrol ettik. Hotspot paylaşım veri paketi her iki seferde de aynı kalan miktarı gösterdi, hiçbir şey ondan düşülmedi, uygulamanın kendi sayacı tünel üzerinden 1GB'ın çok üzerinde bir aktarım gösterse bile.</p>
     <video controls playsinline preload="metadata" style="width:100%; border-radius: 8px; display: block; margin-top: 12px;" poster="/mac-tunnel-script-demo.png">
       <source src="/sing-box-proof-demo.mp4" type="video/mp4">
     </video>
     <p style="margin-top: 12px; font-size: 14px;">Gösterilen operatör hesabı Vodafone, <a href="/tr/blog/vodafone-hotspot-data-limit.html">tam Vodafone hotspot veri açıklamasına bakın</a>.</p>
 
-    <p>Ya da elle kur:</p>
-    <ol>
-      <li>Mac'in hâlâ interneti varken <a href="https://github.com/SagerNet/sing-box/releases" target="_blank" rel="noopener">github.com/SagerNet/sing-box/releases</a> adresini aç ve adı <strong>darwin-arm64.tar.gz</strong> ile biten dosyayı (Apple çipli Mac, M1 ve sonrası) ya da <strong>darwin-amd64.tar.gz</strong> ile biteni (Intel Mac) indir. İndirilenler'de üzerine çift tıklayıp aç. (Homebrew kullanıyorsan <code>brew install sing-box</code> da olur.)<!--help:mac:install--></li>
-      <li>TextEdit'i aç ve önce <strong>Biçim › Düz Metin Yap</strong>'a tıkla (yoksa dosya çalışmaz). Aşağıdaki <a href="#singbox-config">sing-box yapılandırması</a> kutusundaki metni yapıştır, <code>PHONE_IP</code> (iki yerde geçer) ve <code>PHONE_PORT</code> yerine uygulamada gösterilen sayıları yaz. <strong>Dosya › Kaydet</strong>'e tıkla, adını <code>config.json</code> koy, sing-box klasörünü seç (içinde sing-box olan) ve <strong>Kaydet</strong>'e tıkla. TextEdit sorarsa <strong>.json Kullan</strong>'a tıkla.<!--help:mac:set-proxy--></li>
-      <li><strong>Command + Boşluk</strong>'a bas, <strong>Terminal</strong> yaz, <strong>Return</strong>'e bas. <code>cd</code> yazıp bir boşluk bırak, sing-box klasörünü pencereye sürükle, sonra Return'e bas.<!--help:mac:set-proxy--></li>
-      <li><code>xattr -c sing-box</code> yazıp Return'e bas (macOS'un indirdiğin dosyayı açmasına izin verir). Sonra <code>sudo ./sing-box run --config config.json</code> yazıp Return'e bas (Homebrew ile: <code>sudo sing-box run --config config.json</code>). Mac şifreni yazıp Return'e bas; yazarken hiçbir şey görünmez.<!--help:mac:set-proxy--></li>
-      <li><code>sing-box started</code> yazısını bekle ve pencereyi açık bırak. Durdurmak için bu pencerede <strong>Control + C</strong>'ye bas; bunu uygulamada paylaşımı kapatmadan önce yap.<!--help:mac:no-internet--></li>
-      <li>Aşağıdaki yerleşik SOCKS proxy ayarı açıksa kapat, sing-box'ın TUN modu onun yerini alır.<!--help:mac:set-proxy--></li>
-    </ol>
 
     <h3>Diğer yol: yerleşik proxy ayarı (daha az uygulama)</h3>
     <ol>
       <li><strong>Sistem Ayarları › Wi-Fi</strong>'yi aç.<!--help:mac:set-proxy--></li>
       <li>Paylaşan cihazın Wi-Fi'ının yanındaki <strong>Ayrıntılar…</strong>'a, sonra <strong>Proxy'ler</strong>'e tıkla.<!--help:mac:set-proxy--></li>
       <li><strong>SOCKS proxy</strong>'yi aç, paylaşan cihazın IP adresini ve portunu gir, sonra <strong>Tamam</strong>'a tıkla.<!--help:mac:set-proxy--></li>
-      <li>Safari'de herhangi bir site aç.<!--help:mac:no-internet--></li>
+      <li>Safari'de herhangi bir site aç.<!--help:mac:set-proxy--></li>
     </ol>
     <p>Ek bir uygulama gerekmez. Ancak macOS'un yerleşik SOCKS ayarını her uygulama kullanmaz ve DNS sorguları bu ayarla proxy üzerinden gitmez. DNS dahil tam kapsama için yukarıdaki betiği kullan.</p>
 
@@ -248,7 +223,6 @@ extraJsonLd: |2
         <li><strong>Connected.</strong> yazısını görünce tamamdır. Terminali açık bırak.<!--help:linux:no-internet--></li>
       </ol>
       <p style="margin-top: 12px;"><strong>Durdurmak için:</strong> terminalde <strong>Control + C</strong>'ye bas. Uygulamada paylaşımı kapatmadan önce burada durdur. DNS ve IPv6 kendiliğinden eski haline döner.</p>
-      <p style="margin-top: 8px; font-size: 14px;">Betik düz metindir: herhangi bir metin düzenleyicide açıp her adımı okuyabilirsin. Hiçbir yere bir şey göndermez; tek ek işi, yeni sürüm var mı diye sürüm dosyamızı okumaktır.</p>
     </div>
     <h3>Seçenek A: Firefox</h3>
     <ol>
@@ -280,9 +254,6 @@ extraJsonLd: |2
       <li>Kaydet, sonra bağlanmak için üstteki anahtara dokun.<!--help:ios:ios-proxy-app--></li>
     </ol>
 
-    <div class="callout">
-      <p><strong>DNS ipucu:</strong> DNS sorgularının da proxy üzerinden gitmesini sağla. Firefox'ta <strong>SOCKS v5 kullanırken vekil sunucu DNS'ini kullan</strong>'ı işaretle; Shadowrocket bunu varsayılan olarak yapar. macOS'un Sistem Ayarları'ndaki SOCKS ayarı DNS'i proxy'den geçirmez, bu yüzden Mac'te tam kapsama için <a href="#macos">betiğimizi</a> kullan. Böylece alan adı çözümlemesi de aynı bağlantıyı kullanır ve bazı sitelerin açılmaması gibi sorunlar önlenir. sing-box TUN modu DNS'i diğer trafikle birlikte zaten yakalar.</p>
-    </div>
 
     <h2 id="other">TV ve diğer cihazlar</h2>
     <p>Proxy ayarı yapılabilen her cihazda kullanabilirsiniz. Ağ ayarlarında proxy seçeneği olan bir TV için: uygulamada <strong>Diğer</strong> seçeneğini seç, <strong>Yine de dene</strong>'ye dokun, TV'de gösterilen Wi-Fi'ye bağlan ve iki değeri gir.</p>
@@ -300,22 +271,7 @@ extraJsonLd: |2
     </ul>
 
     <h2>Android'den Android'e daha kolay</h2>
-    <p>İki cihaz da Android ise paylaşan cihazda <strong>QR kodu göster</strong>'e dokun. Diğer cihazda uygulama var mı?</p>
-    <ul>
-      <li><strong>Yüklü:</strong> ekrandaki kodu tara.</li>
-      <li><strong>Yüklü değil, ama interneti var:</strong> <strong>Diğer telefonda uygulama yok mu? Gönder</strong>'e dokun, sonra diğer cihazda kamerayı aç ve uygulamayı kurmak için gösterilen koda tut. Çıkan bağlantıya, sonra <strong>Yükle</strong>'ye dokun.</li>
-      <li><strong>Yüklü değil, interneti de yok:</strong> paylaşan cihaz uygulamayı gönderebilir. İki cihazda da Play Store'u aç, sağ üstteki profil resmine, sonra <strong>Uygulamaları ve cihazı yönet</strong>'e ve <strong>Paylaş</strong>'a dokun. Paylaşan cihazda <strong>Gönder</strong>'e, diğer cihazda <strong>Al</strong>'a dokun; Tether Link Utility'yi işaretle, gönder okuna dokun, sonra diğer cihazda <strong>Yükle</strong>'ye dokun.</li>
-    </ul>
-    <p>Sonra diğer cihazda Tether Link Utility'yi aç, <strong>Başka bir telefonun internetini kullan</strong>'a, ardından <strong>QR kodu tara</strong>'ya dokun ve kamerayı koda tut. Sorarsa <strong>Bağlan</strong>'a dokun. Adım adım: <a href="/tr/blog/share-mobile-data-android-to-android-qr.html">QR Kod ile Android'den Android'e Mobil Veri Paylaşımı</a>.</p>
-
-    <h2>Sık karşılaşılan sorunlar</h2>
-    <ul>
-      <li><strong>Bağlanıyor ama sayfalar açılmıyor:</strong> IP ve portun ekrandakiyle aynı olduğunu, bilgisayarın paylaşan cihazın Wi-Fi ağına bağlı olduğunu kontrol et.</li>
-      <li><strong>IP adresi değişti:</strong> Paylaşım yeniden başlatıldığında IP değişebilir. Bağlı cihazlardaki sunucu alanını yeni IP ile güncelle.</li>
-      <li><strong>Bazı uygulamalar internete çıkamıyor:</strong> Yalnızca tarayıcı proxy'si kullanıyorsan bu beklenen bir durum. Tüm uygulamalar için sing-box TUN modunu kullan.</li>
-    </ul>
-
-    <p>Bağlı cihazların kullandığı veri, paylaşan cihazın mobil tarifesinden düşer. Tarifenin paylaşım koşullarını ve kalan hakkını kontrol etmeyi unutma.</p>
+    <p>İki cihaz da Android ise paylaşan cihazdaki QR kodu diğer cihazdaki uygulamayla tara: <a href="/tr/blog/share-mobile-data-android-to-android-qr.html">QR Kodla Android'den Android'e Mobil Veri Paylaşımı</a>. Bağlı cihazların kullandığı veri paylaşan cihazın tarifesinden düşer.</p>
 
     <!--help-end:-->
 

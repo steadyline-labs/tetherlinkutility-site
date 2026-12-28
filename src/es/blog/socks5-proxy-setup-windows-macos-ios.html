@@ -23,7 +23,7 @@ extraJsonLd: |2
         {
           "@type": "HowToStep",
           "name": "Instala primero y luego únete al Wi-Fi del dispositivo que comparte",
-          "text": "Mientras tu dispositivo todavía tiene su internet normal, descarga lo que necesita: el archivo de instalación en una PC con Windows, nuestro script en una Mac, Potatso en un iPhone. Luego abre Tether Link Utility en el dispositivo que comparte, toca START SHARING y luego Show QR code. Un teléfono o tablet escanea el código; para una computadora, o una TV con ajustes de proxy, abre Laptop / manual setup en la misma pantalla. Después únete al Wi-Fi que aparece con la contraseña de Password, y escribe los dos valores (SOCKS Host y Port). Ese Wi-Fi puede mostrar 'Sin internet'; es normal. La pantalla de la app espera sola hasta que el dispositivo se conecta."
+          "text": "Mientras tu dispositivo todavía tiene su internet normal, descarga lo que necesita: el archivo de instalación en una PC con Windows, nuestro script en una Mac, Potatso en un iPhone. Luego abre Tether Link Utility en el dispositivo que comparte, toca EMPEZAR A COMPARTIR y luego Mostrar código QR. Un teléfono o tablet escanea el código; para una computadora, o una TV con ajustes de proxy, abre Portátil / configuración manual en la misma pantalla. Después únete al Wi-Fi que aparece con la contraseña de Password, y escribe los dos valores (SOCKS Host y Port). Ese Wi-Fi puede mostrar 'Sin internet'; es normal. La pantalla de la app espera sola hasta que el dispositivo se conecta."
         },
         {
           "@type": "HowToStep",
@@ -42,8 +42,8 @@ extraJsonLd: |2
         },
         {
           "@type": "HowToStep",
-          "name": "Windows, solo el navegador: Firefox o FoxyProxy",
-          "text": "Esto cubre solo ese navegador. En Firefox, abre Ajustes, escribe proxy en el cuadro de búsqueda, haz clic en Configurar proxy (o Configuración de proxy) y elige Configuración manual de proxy. Escribe la IP en Servidor SOCKS y el puerto en Puerto, elige SOCKS v5, marca Proxy DNS cuando uses SOCKS v5 y haz clic en Aceptar. En Chrome o Edge, instala la extensión FoxyProxy y agrega la misma IP y puerto como proxy SOCKS5."
+          "name": "Windows, solo el navegador: Firefox",
+          "text": "Esto cubre solo ese navegador. En Firefox, abre Ajustes, escribe proxy en el cuadro de búsqueda, haz clic en Configurar proxy (o Configuración de proxy) y elige Configuración manual de proxy. Escribe la IP en Servidor SOCKS y el puerto en Puerto, elige SOCKS v5, marca Proxy DNS cuando uses SOCKS v5 y haz clic en Aceptar."
         },
         {
           "@type": "HowToStep",
@@ -83,13 +83,12 @@ extraJsonLd: |2
         </ul>
         <p>¿Ese dispositivo no tiene internet? Conéctalo unos minutos a cualquier otro Wi-Fi (casa, trabajo, café) y descarga desde ahí. Una PC con Windows también puede recibir el archivo de instalación desde un teléfono o tablet: descárgalo ahí y envíalo a la PC por Bluetooth o con un cable USB.</p>
       <!--help::install--></li>
-      <li>En el dispositivo que comparte, abre Tether Link Utility y toca <strong>START SHARING</strong>. La primera vez, la app muestra <strong>One permission is needed</strong>: toca <strong>Allow</strong> y luego <strong>Aceptar</strong> (u <strong>OK</strong>) en la ventana <strong>Solicitud de conexión</strong> del sistema.<!--help::start-sharing--></li>
-      <li>Toca <strong>Show QR code</strong>. Para un teléfono o tablet, ese otro dispositivo escanea este código. Para una computadora, o una TV con ajustes de proxy, abre <strong>Laptop / manual setup</strong> en la misma pantalla y verás el nombre del Wi-Fi, la contraseña, el host y el puerto.<!--help::start-sharing--></li>
-      <li>Para una PC con Windows o una Mac, la lista <strong>Laptop or TV?</strong> de la hoja del QR muestra el archivo que hay que descargar. Para un teléfono o tablet sin la app, toca <strong>No app on the other phone? Send it</strong> y la app te muestra cómo instalarla. Todavía no te unas al Wi-Fi del dispositivo que comparte.<!--help::install--></li>
-      <li><strong>Después</strong>, en tu dispositivo, únete al Wi-Fi que la app muestra en <strong>Wi-Fi</strong>, con la contraseña que aparece en <strong>Password</strong>. Si dice "Sin internet", es normal.<!--help::join-wifi--></li>
+      <li>En el dispositivo que comparte, abre Tether Link Utility y toca <strong>EMPEZAR A COMPARTIR</strong>. La primera vez, la app muestra <strong>Se necesita un permiso</strong>: toca <strong>Permitir</strong> y luego <strong>Aceptar</strong> (u <strong>OK</strong>) en la ventana <strong>Solicitud de conexión</strong> del sistema.<!--help::start-sharing--></li>
+      <li>Toca <strong>Mostrar código QR</strong>. Para un teléfono o tablet, ese otro dispositivo escanea este código. Para una computadora, o una TV con ajustes de proxy, abre <strong>Portátil / configuración manual</strong> en la misma pantalla y verás el nombre del Wi-Fi, la contraseña, el host y el puerto.<!--help::start-sharing--></li>
+      <li><strong>Después</strong>, en tu dispositivo, únete al Wi-Fi que la app muestra en <strong>Wi-Fi</strong>, con la contraseña que aparece en <strong>Contraseña</strong>. Si dice "Sin internet", es normal.<!--help::join-wifi--></li>
       <li>Escribe los dos valores que muestra la app (<strong>SOCKS Host</strong> o <strong>Server</strong>, y <strong>Port</strong>) como se explica abajo para tu dispositivo. La pantalla de la app espera sola y avanza cuando el dispositivo se conecta.<!--help::start-sharing--></li>
     </ol>
-    <p><strong>Sobre el puerto:</strong> la app guarda el puerto, así que solo lo escribes una vez en cada dispositivo. Solo cambia si otra app del dispositivo que comparte empieza a usarlo, y en ese caso la app te avisa. Para elegir uno propio, toca <strong>Edit</strong> en la fila Port y escribe un número entre 1024 y 65535 (entre 1024 y 32767 es menos probable que choque con otra app). Si ese puerto está libre, queda reservado para ti hasta que otra app empiece a usarlo.</p>
+    <p><strong>En una computadora:</strong> lo más corto es la <a href="/es/download/">app de escritorio Tether Link Utility</a>, gratis (Mac, Windows, Linux): conéctate al Wi-Fi del dispositivo que comparte, escribe la IP y el puerto y haz clic en <strong>Open tunnel</strong>.</p>
 
     <h2>Usar el hotspot propio de tu dispositivo</h2>
     <p>Si prefieres encender tú mismo el hotspot del sistema (Hotspot móvil en Android, Compartir Internet en iPhone) en lugar de que lo inicie la app, toca <strong>Add hotspot Wi-Fi details</strong> en la app y guarda una sola vez el nombre y la contraseña del hotspot. Se guardan solo en tu dispositivo y la app no modifica tu hotspot. Esos datos se agregan al código QR, así otros dispositivos pueden unirse a la red escaneándolo. En iPhone, la contraseña está en <strong>Configuración &gt; Compartir Internet</strong>. Si la app de Android inicia su propio hotspot automáticamente, puedes saltarte este paso.</p>
@@ -107,7 +106,6 @@ extraJsonLd: |2
         <li>Pulsa Enter para usar la IP sugerida (o escribe la de la app) y luego escribe el puerto.</li>
         <li>Cuando veas <strong>Connected. Keep this window open.</strong>, ya está. Cierra la ventana para parar. La próxima vez, haz doble clic en <strong>TLU connect</strong> en el escritorio.</li>
       </ol>
-      <p style="margin-top: 8px; font-size: 14px;">El archivo es texto plano: puedes abrirlo en el Bloc de notas y leer cada paso. No envía nada a ningún sitio; solo lee nuestro archivo de versión para ver si hay una más nueva. ¿Prefieres hacerlo a mano? Sigue los pasos de abajo.</p>
     </div>
     <div class="callout">
       <p><strong>No uses Configuración de Windows &gt; Proxy.</strong> No funciona con esta app. Usa una de las opciones de abajo.</p>
@@ -120,7 +118,7 @@ extraJsonLd: |2
       <li>Haz clic derecho en el botón Inicio y elige <strong>Terminal (Administrador)</strong>. Haz clic en <strong>Sí</strong>.<!--help:windows:set-proxy--></li>
       <li>En la ventana, escribe <code>cd</code> y un espacio. Arrastra la carpeta de sing-box desde el Explorador de archivos a la ventana y presiona Enter. Si al arrastrar no aparece nada: haz clic derecho en la carpeta de sing-box, elige <strong>Copiar como ruta de acceso</strong>, haz clic en la ventana, presiona Ctrl+V y luego Enter.<!--help:windows:set-proxy--></li>
       <li>Escribe <code>.\sing-box.exe run --config config.json</code> y presiona Enter. Deja esta ventana abierta.<!--help:windows:set-proxy--></li>
-      <li>Espera hasta ver <code>sing-box started</code>. Las líneas seguirán apareciendo; es normal.<!--help:windows:no-internet--></li>
+      <li>Espera hasta ver <code>sing-box started</code>. Las líneas seguirán apareciendo; es normal.<!--help:windows:set-proxy--></li>
     </ol>
     <h3>Solo el navegador: Firefox (sin extensiones)</h3>
     <ol>
@@ -130,18 +128,11 @@ extraJsonLd: |2
       <li>Marca <strong>Proxy DNS cuando uses SOCKS v5</strong> (en algunas versiones: <strong>Proxy DNS al usar SOCKS v5</strong>) para que las consultas DNS también pasen por el proxy, y haz clic en <strong>Aceptar</strong>.<!--help:windows:set-proxy--></li>
       <li>Abre cualquier sitio web en Firefox. Solo Firefox usa el internet del dispositivo que comparte; las demás apps de la computadora no.<!--help:windows:no-internet--></li>
     </ol>
-    <h3>Solo el navegador: Chrome o Edge, con FoxyProxy</h3>
-    <ol>
-      <li>Instala la extensión FoxyProxy desde Chrome Web Store.<!--help:windows:install--></li>
-      <li>Agrega un proxy nuevo: tipo <strong>SOCKS5</strong>, host = IP del dispositivo que comparte, puerto = el puerto que muestra la app.<!--help:windows:set-proxy--></li>
-      <li>Activa ese proxy desde el ícono de FoxyProxy en la barra de herramientas.<!--help:windows:set-proxy--></li>
-    </ol>
 
     <h2 id="macos">macOS</h2>
     <!--video:mac-->
 
     <h3>Recomendado: todas las apps con nuestro script (sing-box)</h3>
-    <p>Nuestro script instala y ejecuta <a href="https://github.com/SagerNet/sing-box" target="_blank" rel="noopener">sing-box</a> por ti en modo TUN, así todas las apps, DNS incluido, usan el internet del dispositivo que comparte.</p>
 
     <div class="callout" id="mac-script">
       <p><strong>La forma más fácil: descarga nuestro script</strong></p>
@@ -159,38 +150,22 @@ extraJsonLd: |2
         <li>Cuando veas <strong>Connected.</strong>, listo. La ventana se minimiza y la conexión sigue funcionando.<!--help:mac:no-internet--></li>
       </ol>
       <p style="margin-top: 12px;"><strong>Para detenerlo:</strong> haz clic en Terminal en el Dock y presiona <strong>Control + C</strong> en su ventana. Detenlo aquí primero, antes de desactivar el uso compartido en la app; si no, la Mac se queda sin internet hasta que lo detengas.</p>
-      <p style="margin-top: 8px; font-size: 14px;">El script es texto plano: puedes abrirlo en TextEdit y leer cada paso. No envía nada a ningún lado; solo lee nuestro archivo de versión para ver si hay una más nueva. Es una configuración de <a href="https://sing-box.sagernet.org" target="_blank" rel="noopener">sing-box</a> ajustada para TLU; si conoces sing-box, puedes usarlo directamente.</p>
     </div>
 
-    <h3>Mira cómo funciona</h3>
-    <p>El script funcionando en una Mac: se descarga un archivo de prueba de 1 GB por la conexión mientras el celular comparte sus datos móviles, y el contador de la app muestra el tráfico que pasa por el celular.</p>
-    <video controls playsinline preload="metadata" style="width:100%; border-radius: 8px; display: block; margin-top: 12px;" poster="/mac-tunnel-script-demo.png">
-      <source src="/sing-box-mac-how-to.mp4" type="video/mp4">
-    </video>
-
-<h3>¿De verdad funciona? Aquí está la prueba</h3>
+    <h3>¿De verdad funciona? Aquí está la prueba</h3>
     <p>Ejecutamos el script, descargamos un archivo de prueba de 1 GB por el túnel y revisamos la cuenta del operador del celular antes y después. El paquete de datos para compartir mostró la misma cantidad restante las dos veces: no se descontó nada, aunque el contador de la propia app marca bastante más de 1 GB enviado por el túnel.</p>
     <video controls playsinline preload="metadata" style="width:100%; border-radius: 8px; display: block; margin-top: 12px;" poster="/mac-tunnel-script-demo.png">
       <source src="/sing-box-proof-demo.mp4" type="video/mp4">
     </video>
     <p style="margin-top: 12px; font-size: 14px;">La cuenta de operador que se muestra es de Vodafone.</p>
 
-    <p>O configúralo a mano:</p>
-    <ol>
-      <li>Mientras la Mac todavía tiene internet, abre <a href="https://github.com/SagerNet/sing-box/releases" target="_blank" rel="noopener">github.com/SagerNet/sing-box/releases</a> y descarga el archivo que termina en <strong>darwin-arm64.tar.gz</strong> (Mac con chip de Apple, M1 o posterior) o <strong>darwin-amd64.tar.gz</strong> (Mac con Intel). Haz doble clic en él en Descargas para descomprimirlo. (¿Ya usas Homebrew? <code>brew install sing-box</code> también sirve.)<!--help:mac:install--></li>
-      <li>Abre TextEdit y primero haz clic en <strong>Formato › Convertir a texto normal</strong> (si no, el archivo no funciona). Pega el texto del cuadro <a href="#singbox-config">Configuración de sing-box</a> de abajo y cambia <code>PHONE_IP</code> (aparece dos veces) y <code>PHONE_PORT</code> por los números que muestra la app. Haz clic en <strong>Archivo › Guardar</strong>, ponle de nombre <code>config.json</code>, elige la carpeta de sing-box (la que tiene sing-box dentro) y haz clic en <strong>Guardar</strong>. Si TextEdit pregunta, haz clic en <strong>Usar .json</strong>.<!--help:mac:set-proxy--></li>
-      <li>Presiona <strong>Comando + Espacio</strong>, escribe <strong>Terminal</strong> y presiona <strong>Return</strong>. Escribe <code>cd</code> y un espacio, arrastra la carpeta de sing-box a la ventana y presiona Return.<!--help:mac:set-proxy--></li>
-      <li>Escribe <code>xattr -c sing-box</code> y presiona Return (así macOS puede abrir el archivo que descargaste). Luego escribe <code>sudo ./sing-box run --config config.json</code> y presiona Return (con Homebrew: <code>sudo sing-box run --config config.json</code>). Escribe la contraseña de tu Mac y presiona Return; no aparece nada mientras la escribes.<!--help:mac:set-proxy--></li>
-      <li>Espera a ver <code>sing-box started</code> y deja la ventana abierta. Para detenerlo, presiona <strong>Control + C</strong> en esta ventana, antes de desactivar el uso compartido en la app.<!--help:mac:no-internet--></li>
-      <li>Si tenías activado el Proxy SOCKS integrado (ver abajo), desactívalo; el modo TUN de sing-box lo reemplaza.<!--help:mac:set-proxy--></li>
-    </ol>
 
     <h3>Otra opción: ajuste de proxy integrado (menos apps)</h3>
     <ol>
       <li>Abre <strong>Ajustes del Sistema → Wi-Fi</strong>.<!--help:mac:set-proxy--></li>
       <li>Haz clic en <strong>Detalles…</strong> junto al Wi-Fi del dispositivo que comparte y luego en <strong>Proxies</strong>.<!--help:mac:set-proxy--></li>
       <li>Activa <strong>Proxy SOCKS</strong>, escribe la dirección IP y el puerto del dispositivo que comparte y haz clic en <strong>OK</strong>.<!--help:mac:set-proxy--></li>
-      <li>Abre cualquier sitio web en Safari.<!--help:mac:no-internet--></li>
+      <li>Abre cualquier sitio web en Safari.<!--help:mac:set-proxy--></li>
     </ol>
     <p>No necesitas ninguna app de terceros. Ten en cuenta que este ajuste de macOS no envía las consultas DNS por el proxy, y las apps que ignoran el proxy del sistema tampoco quedan cubiertas. Para una cobertura completa, DNS incluido, usa el script de arriba.</p>
 
@@ -247,7 +222,6 @@ extraJsonLd: |2
         <li>Cuando veas <strong>Connected.</strong>, listo. Deja la terminal abierta.<!--help:linux:no-internet--></li>
       </ol>
       <p style="margin-top: 12px;"><strong>Para detenerlo:</strong> presiona <strong>Control + C</strong> en la terminal. Detenlo aquí primero, antes de desactivar el uso compartido en la app. El DNS y el IPv6 vuelven solos a la normalidad.</p>
-      <p style="margin-top: 8px; font-size: 14px;">El script es texto plano: puedes abrirlo en cualquier editor de texto y leer cada paso. No envía nada a ningún lado; solo lee nuestro archivo de versión para ver si hay una más nueva.</p>
     </div>
     <h3>Opción A: Firefox</h3>
     <ol>
@@ -279,15 +253,12 @@ extraJsonLd: |2
       <li>Guarda y toca el interruptor de arriba para conectarte.<!--help:ios:ios-proxy-app--></li>
     </ol>
 
-    <div class="callout">
-      <p><strong>Consejo sobre DNS:</strong> haz que las consultas DNS también pasen por el proxy. En Firefox, marca <strong>Proxy DNS cuando uses SOCKS v5</strong>; Shadowrocket lo hace de forma predeterminada. El proxy SOCKS de Ajustes del Sistema en macOS no envía el DNS por el proxy, así que en una Mac usa <a href="#macos">nuestro script</a> para una cobertura completa. El modo TUN de sing-box se encarga del DNS de todas las apps automáticamente.</p>
-    </div>
 
     <h2 id="other">Televisores y otros dispositivos</h2>
-    <p>Funciona en cualquier dispositivo donde puedas configurar un proxy. En un televisor con opción de proxy en sus ajustes de red: en la app, elige <strong>Other</strong>, toca <strong>Try anyway</strong>, une el televisor al Wi-Fi que aparece y escribe los dos valores.</p>
+    <p>Funciona en cualquier dispositivo donde puedas configurar un proxy. En un televisor con opción de proxy en sus ajustes de red: en la app, elige <strong>Other</strong>, toca <strong>Intentar de todos modos</strong>, une el televisor al Wi-Fi que aparece y escribe los dos valores.</p>
 
     <h2 id="still-not-connected">¿Todavía no se conecta?</h2>
-    <p>En la pantalla de conexión de la app, toca <strong>Still not connected?</strong> y elige lo que ves en el otro dispositivo:</p>
+    <p>En la pantalla de conexión de la app, toca <strong>¿Aún no se conecta?</strong> y elige lo que ves en el otro dispositivo:</p>
     <ul>
       <li><strong>Un celular o tablet Android se conecta, pero nada carga:</strong> abre Tether Link Utility en él y escanea el código QR. La opción de proxy de los ajustes de Wi-Fi no funciona con esta app.</li>
       <li><strong>I can't see the Wi-Fi name</strong> (no veo el nombre del Wi-Fi): mantén encendida la pantalla del dispositivo que comparte y acércalo al otro, luego actualiza la lista de Wi-Fi, o agrega la red a mano con el nombre y la contraseña que muestra la app. Si sigue sin aparecer, el dispositivo no puede ver este tipo de Wi-Fi: usa el hotspot propio del dispositivo que comparte (ver arriba).</li>
@@ -299,14 +270,7 @@ extraJsonLd: |2
     </ul>
 
     <h2>De Android a Android es más sencillo</h2>
-    <p>Si los dos dispositivos son Android, toca <strong>Show QR code</strong> en el dispositivo que comparte. ¿El otro dispositivo ya tiene la app?</p>
-    <ul>
-      <li><strong>Ya la tiene:</strong> solo escanea el código de la pantalla.</li>
-      <li><strong>No la tiene, pero hay internet:</strong> toca <strong>No app on the other phone? Send it</strong>, abre la cámara en el otro dispositivo, apúntala al código de instalación que aparece, toca el enlace y luego <strong>Instalar</strong>.</li>
-      <li><strong>No la tiene y no hay internet:</strong> el dispositivo que comparte puede enviarle la app. En los dos dispositivos, abre Play Store, toca tu foto de perfil arriba a la derecha y luego <strong>Administrar apps y dispositivos</strong> y <strong>Compartir</strong>. Toca <strong>Enviar</strong> en el dispositivo que comparte y <strong>Recibir</strong> en el otro, marca Tether Link Utility, toca la flecha de envío y luego <strong>Instalar</strong> en el otro dispositivo.</li>
-    </ul>
-    <p>Después, en el otro dispositivo, abre Tether Link Utility, toca <strong>Use another phone's internet</strong>, toca <strong>Scan QR code</strong> y apunta la cámara al código. Si te lo pide, toca <strong>Conectar</strong>. Paso a paso: <a href="/es/blog/share-mobile-data-android-to-android-qr.html">Compartir datos de Android a Android con código QR</a>.</p>
-    <p>Los datos que usan los dispositivos conectados cuentan para el plan móvil del dispositivo que comparte, así que revisa las condiciones de tu operador para compartir internet.</p>
+    <p>Si los dos dispositivos son Android, escanea con la app del otro el código QR del dispositivo que comparte: <a href="/es/blog/share-mobile-data-android-to-android-qr.html">Compartir datos de Android a Android con código QR</a>. Los datos que usan los dispositivos conectados cuentan para el plan del dispositivo que comparte.</p>
 
     <!--help-end:-->
 

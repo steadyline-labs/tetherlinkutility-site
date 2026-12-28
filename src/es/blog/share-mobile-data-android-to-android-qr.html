@@ -32,55 +32,40 @@ index:
 
     <h2>Pasos en el dispositivo que comparte</h2>
     <ol>
-      <li>Abre Tether Link Utility y toca <strong>START SHARING</strong>.<!--help:android:start-sharing--></li>
-      <li>Acepta los permisos que pide Android. Para iniciar un hotspot se necesita el permiso de ubicación en versiones anteriores de Android y el permiso de dispositivos Wi-Fi cercanos en Android 13 y posteriores. La primera vez, la app también muestra <strong>One permission is needed</strong>: toca <strong>Allow</strong> y luego <strong>Aceptar</strong> (u <strong>OK</strong>) en la ventana <strong>Solicitud de conexión</strong> del sistema.<!--help:android:start-sharing--></li>
-      <li>Toca <strong>Show QR code</strong>. La hoja dice <strong>Scan to connect</strong> y muestra un solo código QR. Al escanearlo también se une al Wi-Fi, así que no conectes el otro dispositivo a mano.<!--help:android:start-sharing--></li>
+      <li>Abre Tether Link Utility y toca <strong>EMPEZAR A COMPARTIR</strong>.<!--help:android:start-sharing--></li>
+      <li>Acepta los permisos que pide Android. Para iniciar un hotspot se necesita el permiso de ubicación en versiones anteriores de Android y el permiso de dispositivos Wi-Fi cercanos en Android 13 y posteriores. La primera vez, la app también muestra <strong>Se necesita un permiso</strong>: toca <strong>Permitir</strong> y luego <strong>Aceptar</strong> (u <strong>OK</strong>) en la ventana <strong>Solicitud de conexión</strong> del sistema.<!--help:android:start-sharing--></li>
+      <li>Toca <strong>Mostrar código QR</strong>. La hoja dice <strong>Scan to connect</strong> y muestra un solo código QR. Al escanearlo también se une al Wi-Fi, así que no conectes el otro dispositivo a mano.<!--help:android:start-sharing--></li>
       <li>¿El otro dispositivo ya tiene Tether Link Utility? Si no, instálala primero. No conectes el otro dispositivo al Wi-Fi de este a mano.
         <ul>
           <li><strong>Ya la tiene:</strong> sigue con el próximo paso.</li>
-          <li><strong>No la tiene, pero hay internet:</strong> toca <strong>No app on the other phone? Send it</strong>, luego abre la cámara en el otro dispositivo y apúntala al código de instalación que aparece. Toca el enlace y luego <strong>Instalar</strong>.</li>
+          <li><strong>No la tiene, pero hay internet:</strong> toca <strong>¿El otro dispositivo no tiene la app? Envíala</strong>, luego abre la cámara en el otro dispositivo y apúntala al código de instalación que aparece. Toca el enlace y luego <strong>Instalar</strong>.</li>
           <li><strong>No la tiene y no hay internet:</strong> este dispositivo puede enviarle la app. Mantén los dos dispositivos cerca. En los dos, abre Play Store, toca tu foto de perfil arriba a la derecha y luego <strong>Administrar apps y dispositivos</strong>. Toca <strong>Compartir</strong>. Toca <strong>Enviar</strong> en este dispositivo y <strong>Recibir</strong> en el otro. En este dispositivo, marca Tether Link Utility y toca la flecha de envío. En el otro dispositivo, toca <strong>Instalar</strong>. ¿No funcionó? Conecta el otro dispositivo a cualquier otro Wi-Fi un minuto e instala desde Play Store.</li>
         </ul>
       <!--help:android:start-sharing--></li>
-      <li>Deja la hoja abierta: espera sola hasta que el otro dispositivo se conecta.<!--help:android:scan-qr--></li>
     </ol>
 
     <h2>Pasos en el dispositivo que se conecta</h2>
     <ol>
-      <li>Abre Tether Link Utility, toca <strong>Use another phone's internet</strong> y luego <strong>Scan QR code</strong>.<!--help:android:scan-qr--></li>
+      <li>Abre Tether Link Utility, toca <strong>Usar el internet de otro dispositivo</strong> y luego <strong>Escanear código QR</strong>.<!--help:android:scan-qr--></li>
       <li>Apunta la cámara al código QR del dispositivo que comparte.<!--help:android:scan-qr--></li>
       <li>El dispositivo se une solo al Wi-Fi del que comparte. Si te lo pide, toca <strong>Conectar</strong>. El Wi-Fi puede decir "Sin internet"; es normal, quédate conectado.<!--help:android:join-wifi--></li>
-      <li>La primera vez, la app muestra <strong>One permission is needed</strong>: toca <strong>Allow</strong> y luego <strong>Aceptar</strong> (u <strong>OK</strong>) en la ventana <strong>Solicitud de conexión</strong> del sistema. Es la conexión local de VpnService descrita arriba. Solo tú puedes aceptarla; si tocas Cancelar, no se inicia nada y puedes tocar <strong>Allow again</strong>.<!--help:android:other--></li>
+      <li>La primera vez, la app muestra <strong>Se necesita un permiso</strong>: toca <strong>Permitir</strong> y luego <strong>Aceptar</strong> (u <strong>OK</strong>) en la ventana <strong>Solicitud de conexión</strong> del sistema. Es la conexión local de VpnService descrita arriba. Solo tú puedes aceptarla; si tocas Cancelar, no se inicia nada y puedes tocar <strong>Permitir de nuevo</strong>.<!--help:android:other--></li>
       <li>Cuando el estado indique que está conectado, las apps del dispositivo que se conecta usan los datos móviles del que comparte. Abre un sitio web para comprobarlo.<!--help:android:no-internet--></li>
     </ol>
-
-    <h2>Qué contiene el código QR</h2>
-    <p>El código QR es un texto corto con la dirección del proxy y los datos del Wi-Fi, con este formato:</p>
-    <p><strong>socks5://IP:PORT?ssid=NETWORK_NAME&amp;pass=PASSWORD#TetherLink</strong></p>
-    <p>Si el hotspot usa WPA3, se agrega <strong>&amp;sec=wpa3</strong>. El mismo texto aparece debajo del código QR, así que puedes leer los valores y escribirlos a mano en un dispositivo que no pueda escanearlo. Como el código QR incluye la contraseña del Wi-Fi, muéstralo solo a las personas con quienes quieras compartir tu conexión.</p>
 
     <h2>Usar el hotspot propio de tu dispositivo</h2>
     <p>Si prefieres encender tú mismo el hotspot del sistema (Hotspot móvil en Android, Compartir Internet en iPhone) en lugar de que lo inicie la app, toca <strong>Add hotspot Wi-Fi details</strong> en la app y guarda una sola vez el nombre y la contraseña del hotspot. Se guardan solo en tu dispositivo y la app no modifica tu hotspot. Esos datos se agregan al código QR, así otros dispositivos pueden unirse a la red escaneándolo. En iPhone, la contraseña está en <strong>Configuración &gt; Compartir Internet</strong>. Si la app de Android inicia su propio hotspot automáticamente, puedes saltarte este paso.</p>
 
     <h2>¿Todavía no se conecta?</h2>
-    <p>En la pantalla de conexión del dispositivo que comparte, toca <strong>Still not connected?</strong> y elige lo que ves en el otro dispositivo:</p>
+    <p>En la pantalla de conexión del dispositivo que comparte, toca <strong>¿Aún no se conecta?</strong> y elige lo que ves en el otro dispositivo:</p>
     <ul>
       <li><strong>It couldn't join the Wi-Fi</strong> (no pudo unirse al Wi-Fi): en el otro dispositivo, abre los ajustes de Wi-Fi, toca el nombre de red que aparece y escribe la contraseña que aparece. Luego vuelve a escanear el código.</li>
       <li><strong>The camera doesn't read the code</strong> (la cámara no lee el código): pon los dispositivos a un palmo de distancia y sube el brillo de la pantalla del que comparte.</li>
       <li><strong>Wi-Fi says "No internet"</strong> (el Wi-Fi dice "Sin internet"): es normal. Quédate en ese Wi-Fi y vuelve a Tether Link Utility.</li>
       <li><strong>It says connected, but websites don't open</strong> (dice conectado, pero los sitios no abren): revisa que los datos móviles estén activos en el dispositivo que comparte. Si el otro dispositivo tiene otra app de VPN, apágala.</li>
-      <li><strong>No encuentro la app en el otro dispositivo:</strong> en el dispositivo que comparte, toca <strong>No app on the other phone? Send it</strong> y la app te muestra cómo instalarla.</li>
+      <li><strong>No encuentro la app en el otro dispositivo:</strong> en el dispositivo que comparte, toca <strong>¿El otro dispositivo no tiene la app? Envíala</strong> y la app te muestra cómo instalarla.</li>
     </ul>
-    <p><strong>¿El otro dispositivo no ve el Wi-Fi en su lista?</strong> No hace falta: abre Tether Link Utility en él, toca <strong>Use another phone's internet</strong>, luego <strong>Scan QR code</strong>, y escanea el código del dispositivo que comparte. Se une al Wi-Fi solo. Si aun así no se une, mantén los dispositivos cerca con la pantalla del que comparte encendida y vuelve a escanear. ¿Sigue sin funcionar? En el dispositivo que comparte, toca <strong>STOP</strong>, enciende su hotspot propio en los ajustes, toca <strong>Add hotspot Wi-Fi details</strong>, escribe el nombre y la contraseña de ese hotspot y vuelve a compartir (mira la sección sobre el hotspot propio, más arriba).<!--help:android:join-wifi--></p>
-
-    <h2>Solución de problemas</h2>
-    <ul>
-      <li><strong>El servidor no inicia.</strong> Revisa que el permiso de ubicación (o de dispositivos Wi-Fi cercanos en Android 13+) esté concedido. Si el Hotspot móvil normal del dispositivo ya está encendido, la app no puede iniciar su propio hotspot y ejecuta el servidor sobre el hotspot normal. Puedes apagar el hotspot normal y dejar que la app cree el suyo, o mantenerlo encendido y guardar una vez su nombre y contraseña con <strong>Add hotspot Wi-Fi details</strong> para que el código QR los incluya.</li>
-      <li><strong>El cliente no se une al Wi-Fi.</strong> Busca un aviso o una notificación del sistema que pida confirmar la red. Si la descartaste, vuelve a escanear el código QR.</li>
-      <li><strong>Cliente con Android 9 o anterior.</strong> No está disponible la conexión automática. Conéctate a la red Wi-Fi a mano con el nombre y la contraseña que aparecen en el texto del QR, y luego escanea el código o escribe la IP y el puerto.</li>
-      <li><strong>Antes funcionaba y dejó de hacerlo.</strong> La dirección IP del dispositivo que comparte puede cambiar cuando el hotspot se reinicia. La app muestra un aviso cuando esto pasa. Muestra el nuevo código QR y vuelve a escanearlo.</li>
-      <li><strong>Conectado pero lento.</strong> La velocidad depende de la señal móvil del dispositivo que comparte, de tu plan y de las condiciones de la red. Tener los dos dispositivos cerca ayuda al enlace Wi-Fi.</li>
-    </ul>
+    <p><strong>¿El otro dispositivo no ve el Wi-Fi en su lista?</strong> No hace falta: abre Tether Link Utility en él, toca <strong>Usar el internet de otro dispositivo</strong>, luego <strong>Escanear código QR</strong>, y escanea el código del dispositivo que comparte. Se une al Wi-Fi solo. Si aun así no se une, mantén los dispositivos cerca con la pantalla del que comparte encendida y vuelve a escanear. ¿Sigue sin funcionar? En el dispositivo que comparte, toca <strong>PARAR</strong>, enciende su hotspot propio en los ajustes, toca <strong>Add hotspot Wi-Fi details</strong>, escribe el nombre y la contraseña de ese hotspot y vuelve a compartir (mira la sección sobre el hotspot propio, más arriba).<!--help:android:join-wifi--></p>
 
     <h2>Límites que conviene conocer</h2>
     <ul>
@@ -90,6 +75,7 @@ index:
     </ul>
 
     <p>Si quieres conectar una computadora o un iPhone en lugar de un segundo Android, mira <a href="/es/blog/socks5-proxy-setup-windows-macos-ios.html">Cómo configurar un proxy SOCKS5 en Windows, macOS y iOS</a>.</p>
+    <p><strong>En una computadora:</strong> lo más corto es la <a href="/es/download/">app de escritorio Tether Link Utility</a>, gratis (Mac, Windows, Linux): conéctate al Wi-Fi del dispositivo que comparte, escribe la IP y el puerto y haz clic en <strong>Open tunnel</strong>.</p>
 
     <!--help-end:android-->
 
