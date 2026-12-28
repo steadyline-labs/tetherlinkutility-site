@@ -58,13 +58,13 @@ index:
     </ul>
 
     <h2>4. SOCKS5 proxy uygulaması</h2>
-    <p>Bu yöntemde telefonda bir uygulama, cihazın içinde yerel bir SOCKS5 proxy sunucusu çalıştırır. <a href="/tr/">Tether Link Utility</a> bu şekilde çalışır:</p>
+    <p>Bu yöntemde paylaşan cihazda (telefon veya tablet) bir uygulama, cihazın içinde yerel bir SOCKS5 proxy sunucusu çalıştırır. <a href="/tr/">Tether Link Utility</a> bu şekilde çalışır:</p>
     <ol>
-      <li>Paylaşan telefonda <strong>PAYLAŞIMI BAŞLAT</strong>'a dokunursun. Uygulama Android'in yerel erişim noktası özelliğiyle (LocalOnlyHotspot) bir Wi-Fi ağı açar ve aynı anda telefonda yerel bir SOCKS5 proxy başlatır. Sonra <strong>QR kodu göster</strong>'e dokunursun; başka bir telefon kodu tarar, bilgisayar ya da proxy ayarı olan TV ise <strong>Bilgisayar / elle kurulum</strong> satırından Wi-Fi bilgilerini görür.</li>
-      <li><strong>Diğer cihaz Android ise:</strong> O cihazda uygulamayı açıp <strong>Başka bir telefonun internetini kullan</strong>'a, sonra <strong>QR kodu tara</strong>'ya dokunur ve QR kodu okutursun. QR kod, Wi-Fi bilgilerini ve proxy adresini içerir. Android 10 ve üzerinde telefon Wi-Fi ağına kendisi katılır (sistem bir onay isteyebilir), ardından cihazın trafiği Android'in VpnService özelliğiyle oluşturulan yerel bir arayüz üzerinden proxy'ye yönlendirilir. Uzak bir sunucu kullanılmaz.</li>
-      <li><strong>Bilgisayar veya iPhone ise:</strong> önce telefonun Wi-Fi ağına bağlanırsın. Windows bilgisayarda <a href="/downloads/TLU-Windows-Setup.cmd">kurulum dosyasını</a>, Mac'te <a href="/downloads/tlu-mac-tunnel.zip">betiğimizi</a> çalıştırıp iki değeri (IP ve port) yazarsın; ikisi de sing-box'ı senin için kurup çalıştırır, böylece tüm uygulamalar telefonun internetini kullanır. iPhone'da Potatso gibi bir uygulama kullanılır. Adımlar için <a href="/tr/blog/socks5-proxy-setup-windows-macos-ios.html#windows">kurulum rehberine</a> bak.<!--video-hint:windows--><!--video-hint:mac--></li>
+      <li>Paylaşan cihazda <strong>PAYLAŞIMI BAŞLAT</strong>'a dokunursun. Uygulama Android'in yerel erişim noktası özelliğiyle (LocalOnlyHotspot) bir Wi-Fi ağı açar ve aynı anda cihazda yerel bir SOCKS5 proxy başlatır. Sonra <strong>QR kodu göster</strong>'e dokunursun; bağlanan telefon veya tablet kodu tarar, bilgisayar ya da proxy ayarı olan TV ise <strong>Bilgisayar / elle kurulum</strong> satırından Wi-Fi bilgilerini görür.</li>
+      <li><strong>Diğer cihaz Android ise:</strong> O cihazda uygulamayı açıp <strong>Başka bir telefonun internetini kullan</strong>'a, sonra <strong>QR kodu tara</strong>'ya dokunur ve QR kodu okutursun. QR kod, Wi-Fi bilgilerini ve proxy adresini içerir. Android 10 ve üzerinde bağlanan cihaz Wi-Fi ağına kendisi katılır (sistem bir onay isteyebilir), ardından cihazın trafiği Android'in VpnService özelliğiyle oluşturulan yerel bir arayüz üzerinden proxy'ye yönlendirilir. Uzak bir sunucu kullanılmaz.</li>
+      <li><strong>Bilgisayar veya iPhone ise:</strong> önce paylaşan cihazın Wi-Fi ağına bağlanırsın. Windows bilgisayarda <a href="/downloads/TLU-Windows-Setup.cmd">kurulum dosyasını</a>, Mac'te <a href="/downloads/tlu-mac-tunnel.zip">betiğimizi</a> çalıştırıp iki değeri (IP ve port) yazarsın; ikisi de sing-box'ı senin için kurup çalıştırır, böylece tüm uygulamalar paylaşan cihazın internetini kullanır. iPhone'da Potatso gibi bir uygulama kullanılır. Adımlar için <a href="/tr/blog/socks5-proxy-setup-windows-macos-ios.html#windows">kurulum rehberine</a> bak.<!--video-hint:windows--><!--video-hint:mac--></li>
     </ol>
-    <p>Ücretsiz sürümde aynı anda 1 cihaz bağlanabilir ve reklam gösterilir; Pro sürümde en fazla 5 cihaz bağlanabilir ve reklam yoktur. Root veya hesap gerekmez. Bu yöntemde de bağlı cihazların kullandığı veri telefonunun mobil tarifesinden düşer.</p>
+    <p>Ücretsiz sürümde aynı anda 1 cihaz bağlanabilir ve reklam gösterilir; Pro sürümde en fazla 5 cihaz bağlanabilir ve reklam yoktur. Root veya hesap gerekmez. Bu yöntemde de bağlı cihazların kullandığı veri paylaşan cihazın mobil tarifesinden düşer.</p>
 
     <h2>5. Taşınabilir modem veya operatörün paylaşım paketi</h2>
     <p>Telefonunun internetini sık ve yoğun paylaşıyorsan resmi seçeneklere bakmak mantıklı olabilir:</p>
@@ -88,15 +88,15 @@ index:
       <li><strong>Hızlı ve basit bir çözüm istiyorsan:</strong> Wi-Fi hotspot.</li>
       <li><strong>Tek bilgisayar ve kararlı bağlantı istiyorsan:</strong> USB ile paylaşım; telefon aynı anda şarj olur.</li>
       <li><strong>Sadece mesajlaşma ve e-posta için:</strong> Bluetooth, pil dostu ama yavaş.</li>
-      <li><strong>İki Android telefon arasında QR ile hızlı kurulum veya bilgisayarda proxy tabanlı bağlantı istiyorsan:</strong> SOCKS5 proxy uygulaması.</li>
+      <li><strong>İki Android telefon veya tablet arasında QR ile hızlı kurulum veya bilgisayarda proxy tabanlı bağlantı istiyorsan:</strong> SOCKS5 proxy uygulaması.</li>
       <li><strong>Her gün uzun süre paylaşım yapıyorsan:</strong> operatörünün paylaşım paketi, daha uygun bir tarife veya taşınabilir modem.</li>
     </ul>
 
-    <p>Telefonunun mobil verisini bir dizüstü bilgisayar veya başka bir telefonla paylaşmak istersen, Tether Link Utility bunu yerel bir SOCKS5 proxy üzerinden yapan Android ve iPhone için bir uygulamadır. Bağlı cihazların kullandığı veri yine mobil tarifenden düşer, bu yüzden operatörünün paylaşım (tethering) koşullarını kontrol et.</p>
+    <p>Telefonunun veya tabletinin mobil verisini bir dizüstü bilgisayar ya da başka bir cihazla paylaşmak istersen, Tether Link Utility bunu yerel bir SOCKS5 proxy üzerinden yapan Android ve iPhone için bir uygulamadır. Bağlı cihazların kullandığı veri yine mobil tarifenden düşer, bu yüzden operatörünün paylaşım (tethering) koşullarını kontrol et.</p>
 
     <div class="cta-box">
       <h3>Tether Link Utility</h3>
-      <p>Operatörün hotspot sınırlarını aş. Telefonunun mobil verisini yerel bir SOCKS5 proxy üzerinden diğer cihazlarınla paylaşan bir uygulama. Root yok. Ek hotspot ücreti yok. <span class="cta-ios">iPhone (iOS) için de indirebilirsiniz.</span><br><a href="https://apps.apple.com/app/id6821497184" class="appstore-badge" aria-label="App Store'dan indir"><img src="/assets/badges/app-store-tr.svg" alt="App Store'dan indir" height="40" width="120"></a></p>
+      <p>Operatörün hotspot sınırlarını aş. Telefonunun veya tabletinin mobil verisini yerel bir SOCKS5 proxy üzerinden diğer cihazlarınla paylaşan bir uygulama. Root yok. Ek hotspot ücreti yok. <span class="cta-ios">iPhone (iOS) için de indirebilirsiniz.</span><br><a href="https://apps.apple.com/app/id6821497184" class="appstore-badge" aria-label="App Store'dan indir"><img src="/assets/badges/app-store-tr.svg" alt="App Store'dan indir" height="40" width="120"></a></p>
       <a class="cta-button" href="/tr/">Nasıl çalıştığını gör</a>
     </div>
 

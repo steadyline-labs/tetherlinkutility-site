@@ -22,23 +22,23 @@ extraJsonLd: |2
       "step": [
         {
           "@type": "HowToStep",
-          "name": "Önce kur, sonra telefonun Wi-Fi'ına bağlan",
-          "text": "Cihazında normal internet hâlâ varken gerekeni indir: Windows bilgisayarda kurulum dosyası, Mac'te betiğimiz, iPhone'da Potatso. Sonra paylaşan telefonda Tether Link Utility'yi aç, PAYLAŞIMI BAŞLAT'a, sonra QR kodu göster'e dokun. Telefon kodu tarar; bilgisayar veya proxy ayarı olan TV için aynı ekranda Bilgisayar / elle kurulum'u aç. Sonra gösterilen Wi-Fi'ye, Şifre altındaki şifreyle bağlan ve iki değeri (SOCKS sunucusu ve Port) gir. Bu Wi-Fi 'İnternet yok' diyebilir; bu normal. Uygulamanın ekranı, cihaz bağlanana kadar kendiliğinden bekler."
+          "name": "Önce kur, sonra paylaşan cihazın Wi-Fi'ına bağlan",
+          "text": "Cihazında normal internet hâlâ varken gerekeni indir: Windows bilgisayarda kurulum dosyası, Mac'te betiğimiz, iPhone'da Potatso. Sonra paylaşan cihazda Tether Link Utility'yi aç, PAYLAŞIMI BAŞLAT'a, sonra QR kodu göster'e dokun. Bağlanan telefon veya tablet kodu tarar; bilgisayar veya proxy ayarı olan TV için aynı ekranda Bilgisayar / elle kurulum'u aç. Sonra gösterilen Wi-Fi'ye, Şifre altındaki şifreyle bağlan ve iki değeri (SOCKS sunucusu ve Port) gir. Bu Wi-Fi 'İnternet yok' diyebilir; bu normal. Uygulamanın ekranı, cihaz bağlanana kadar kendiliğinden bekler."
         },
         {
           "@type": "HowToStep",
           "name": "Windows (önerilen): kurulum dosyası",
-          "text": "Bilgisayarında internet hâlâ varken tetherlinkutility.com/downloads/TLU-Windows-Setup.cmd adresinden TLU-Windows-Setup.cmd dosyasını indir. sing-box'ı senin için kurup çalıştırır; bilgisayardaki tüm uygulamalar, DNS dahil, telefonun internetini kullanır. Telefonun Wi-Fi'ına bağlan, dosyaya çift tıkla, Çalıştır'a, sonra Evet'e tıkla, önerilen IP için Enter'a bas, portu yaz ve 'Connected. Keep this window open.' yazısını bekle. Windows Ayarlar > Proxy'yi kullanma; bu uygulamayla çalışmaz."
+          "text": "Bilgisayarında internet hâlâ varken tetherlinkutility.com/downloads/TLU-Windows-Setup.cmd adresinden TLU-Windows-Setup.cmd dosyasını indir. sing-box'ı senin için kurup çalıştırır; bilgisayardaki tüm uygulamalar, DNS dahil, paylaşan cihazın internetini kullanır. Paylaşan cihazın Wi-Fi'ına bağlan, dosyaya çift tıkla, Çalıştır'a, sonra Evet'e tıkla, önerilen IP için Enter'a bas, portu yaz ve 'Connected. Keep this window open.' yazısını bekle. Windows Ayarlar > Proxy'yi kullanma; bu uygulamayla çalışmaz."
         },
         {
           "@type": "HowToStep",
           "name": "macOS (önerilen): betiğimiz",
-          "text": "Mac'inde internet hâlâ varken tetherlinkutility.com/downloads/tlu-mac-tunnel.zip adresinden tlu-mac-tunnel.zip dosyasını indir. sing-box'ı senin için kurup çalıştırır; tüm uygulamalar, DNS dahil, telefonun internetini kullanır. Telefonun Wi-Fi'ına bağlan, Terminal'i aç, cd ~/Downloads/tlu-mac-tunnel yaz, sonra bash tlu-mac-tunnel.sh yaz. IP'yi, portu ve Mac şifreni yaz ve 'Connected.' yazısını bekle."
+          "text": "Mac'inde internet hâlâ varken tetherlinkutility.com/downloads/tlu-mac-tunnel.zip adresinden tlu-mac-tunnel.zip dosyasını indir. sing-box'ı senin için kurup çalıştırır; tüm uygulamalar, DNS dahil, paylaşan cihazın internetini kullanır. Paylaşan cihazın Wi-Fi'ına bağlan, Terminal'i aç, cd ~/Downloads/tlu-mac-tunnel yaz, sonra bash tlu-mac-tunnel.sh yaz. IP'yi, portu ve Mac şifreni yaz ve 'Connected.' yazısını bekle."
         },
         {
           "@type": "HowToStep",
           "name": "Windows, macOS ve Linux: sing-box ile elle kurulum",
-          "text": "Tüm uygulamalar ve DNS için sing-box'ı telefonun Wi-Fi'ına bağlanmadan önce kur (macOS'ta betiğimiz, ya da Windows sürümünü indir), telefonun IP/portuna giden bir SOCKS çıkışıyla bir TUN girişi yapılandır ve yönetici yetkisiyle çalıştır. Windows'ta: github.com/SagerNet/sing-box/releases adresinden adı windows-amd64.zip ile biten dosyayı indir (Snapdragon veya Surface Pro X'te windows-arm64.zip) ve ayıkla. Not Defteri'nde yapılandırmayı yapıştır, PHONE_IP ve PHONE_PORT'u değiştir, Kayıt türü Tüm dosyalar olacak şekilde sing-box klasörüne config.json adıyla kaydet. Terminal (Yönetici)'yi aç, cd yazıp bir boşluk bırak, sing-box klasörünü pencereye sürükleyip Enter'a bas, sonra .\\sing-box.exe run --config config.json yazıp Enter'a bas. sing-box started yazısını bekle ve pencereyi açık bırak. Windows Ayarlar > Proxy'yi kullanma; bu uygulamayla çalışmaz. macOS'ta: betiğimizi çalıştır (Terminal'de bash tlu-mac-tunnel.sh); sing-box'ı kendisi indirir, Homebrew gerekmez."
+          "text": "Tüm uygulamalar ve DNS için sing-box'ı paylaşan cihazın Wi-Fi'ına bağlanmadan önce kur (macOS'ta betiğimiz, ya da Windows sürümünü indir), paylaşan cihazın IP/portuna giden bir SOCKS çıkışıyla bir TUN girişi yapılandır ve yönetici yetkisiyle çalıştır. Windows'ta: github.com/SagerNet/sing-box/releases adresinden adı windows-amd64.zip ile biten dosyayı indir (Snapdragon veya Surface Pro X'te windows-arm64.zip) ve ayıkla. Not Defteri'nde yapılandırmayı yapıştır, PHONE_IP ve PHONE_PORT'u değiştir, Kayıt türü Tüm dosyalar olacak şekilde sing-box klasörüne config.json adıyla kaydet. Terminal (Yönetici)'yi aç, cd yazıp bir boşluk bırak, sing-box klasörünü pencereye sürükleyip Enter'a bas, sonra .\\sing-box.exe run --config config.json yazıp Enter'a bas. sing-box started yazısını bekle ve pencereyi açık bırak. Windows Ayarlar > Proxy'yi kullanma; bu uygulamayla çalışmaz. macOS'ta: betiğimizi çalıştır (Terminal'de bash tlu-mac-tunnel.sh); sing-box'ı kendisi indirir, Homebrew gerekmez."
         },
         {
           "@type": "HowToStep",
@@ -48,7 +48,7 @@ extraJsonLd: |2
         {
           "@type": "HowToStep",
           "name": "macOS, diğer yol: yerleşik proxy ayarı",
-          "text": "Sistem Ayarları › Wi-Fi'yi aç, telefonun Wi-Fi'ının yanındaki Ayrıntılar…'a, sonra Proxy'ler'e tıkla. SOCKS proxy'yi aç, IP adresini ve portu gir, Tamam'a tıkla. Sistem proxy ayarını kullanan uygulamaları kapsar, DNS'i kapsamaz."
+          "text": "Sistem Ayarları › Wi-Fi'yi aç, paylaşan cihazın Wi-Fi'ının yanındaki Ayrıntılar…'a, sonra Proxy'ler'e tıkla. SOCKS proxy'yi aç, IP adresini ve portu gir, Tamam'a tıkla. Sistem proxy ayarını kullanan uygulamaları kapsar, DNS'i kapsamaz."
         },
         {
           "@type": "HowToStep",
@@ -68,11 +68,11 @@ extraJsonLd: |2
     <h1>SOCKS5 Proxy Kurulumu: Windows, macOS ve iOS</h1>
     <div class="post-meta">18 Eylül 2026'da yayınlandı &middot; 28 Aralık 2026'da güncellendi</div>
 
-    <p>SOCKS5, bir cihazın internet trafiğini başka bir cihazdaki proxy sunucusu üzerinden iletmesini sağlayan yaygın bir protokol. Tether Link Utility bu proxy'yi Android telefonunda çalıştırır. Windows bilgisayarda ya da Mac'te tek bir dosya her şeyi senin için kurar: sing-box'ı kurup çalıştırır, böylece bilgisayardaki tüm uygulamalar telefonun internetini kullanır. Bu rehberde bunu, sadece tarayıcıyı kapsayan diğer yolları ve iOS uygulamalarını adım adım anlatıyoruz. Operatörün tethering sınırını aş: Tether Link Utility, telefonunun verisini dizüstü bilgisayarınla veya tabletinle paylaşır; root gerekmez, ek hotspot ücreti yok.</p>
-    <p>Örnekler, Android telefonda yerel bir SOCKS5 proxy çalıştıran Tether Link Utility'ye göre yazıldı, ama adımlar IP adresi ve portu bilinen herhangi bir SOCKS5 sunucusu için aynıdır.</p>
+    <p>SOCKS5, bir cihazın internet trafiğini başka bir cihazdaki proxy sunucusu üzerinden iletmesini sağlayan yaygın bir protokol. Tether Link Utility bu proxy'yi Android telefon veya tabletinde çalıştırır. Windows bilgisayarda ya da Mac'te tek bir dosya her şeyi senin için kurar: sing-box'ı kurup çalıştırır, böylece bilgisayardaki tüm uygulamalar paylaşan cihazın internetini kullanır. Bu rehberde bunu, sadece tarayıcıyı kapsayan diğer yolları ve iOS uygulamalarını adım adım anlatıyoruz. Operatörün tethering sınırını aş: Tether Link Utility, telefonunun veya tabletinin verisini diğer cihazlarınla paylaşır; root gerekmez, ek hotspot ücreti yok.</p>
+    <p>Örnekler, Android telefon veya tablette yerel bir SOCKS5 proxy çalıştıran Tether Link Utility'ye göre yazıldı, ama adımlar IP adresi ve portu bilinen herhangi bir SOCKS5 sunucusu için aynıdır.</p>
 
     <h2>Başlamadan önce</h2>
-    <p>Adımları bu sırayla yap. Telefonun Wi-Fi'ının kendi interneti olmayabilir (yalnızca telefondaki proxy'ye ulaşır), bu yüzden gerekenleri önceden kur.</p>
+    <p>Adımları bu sırayla yap. Paylaşan cihazın Wi-Fi'ının kendi interneti olmayabilir (yalnızca o cihazdaki proxy'ye ulaşır), bu yüzden gerekenleri önceden kur.</p>
     <ol>
       <li><strong>Önce gerekenleri kur</strong>, cihaz henüz kendi internetine bağlıyken:
         <ul>
@@ -80,30 +80,30 @@ extraJsonLd: |2
           <li>iPhone veya iPad: App Store'dan Tether Link Utility, ya da Potatso (ücretsiz) veya Shadowrocket (ücretli): her SOCKS5 uygulaması çalışır.</li>
           <li>Windows bilgisayar: kurulum dosyası (bkz. <a href="#windows">Windows</a>). sing-box'ı senin için kurup çalıştırır, tüm uygulamalar çalışır.</li>
           <li>Linux bilgisayar: betiğimiz (bkz. <a href="#linux">Linux</a>). sing-box'ı senin için kurup çalıştırır, böylece tüm uygulamalar çalışır. Sadece o tarayıcı için Firefox da olur.</li>
-          <li>Mac: betiğimiz (bkz. <a href="#macos">macOS</a>). sing-box'ı senin için kurup çalıştırır, gerekirse telefon üzerinden de indirir.</li>
+          <li>Mac: betiğimiz (bkz. <a href="#macos">macOS</a>). sing-box'ı senin için kurup çalıştırır, gerekirse paylaşan cihaz üzerinden de indirir.</li>
         </ul>
-        <p>Cihazın interneti yok mu? Birkaç dakikalığına başka bir Wi-Fi'ye bağla (ev, iş, kafe) ve oradan indir. Windows bilgisayar kurulum dosyasını telefondan da alabilir: dosyayı telefona indir ve Bluetooth ya da USB kabloyla bilgisayara gönder.</p>
+        <p>Cihazın interneti yok mu? Birkaç dakikalığına başka bir Wi-Fi'ye bağla (ev, iş, kafe) ve oradan indir. Windows bilgisayar kurulum dosyasını paylaşan cihazdan da alabilir: dosyayı o cihaza indir ve Bluetooth ya da USB kabloyla bilgisayara gönder.</p>
       <!--help::install--></li>
-      <li>Paylaşan telefonda Tether Link Utility'yi aç ve <strong>PAYLAŞIMI BAŞLAT</strong>'a dokun. İlk seferde uygulama <strong>Bir izin gerekiyor</strong> der: <strong>İzin ver</strong>'e, sonra telefonun <strong>Bağlantı isteği</strong> penceresinde <strong>Tamam</strong>'a dokun.<!--help::start-sharing--></li>
-      <li><strong>QR kodu göster</strong>'e dokun. Telefon için diğer telefon bu kodu tarar. Bilgisayar ya da proxy ayarı olan TV için aynı ekranda <strong>Bilgisayar / elle kurulum</strong>'u açıp Wi-Fi adını, şifreyi, host ve portu gör.<!--help::start-sharing--></li>
-      <li>Windows bilgisayar ya da Mac için QR sayfasındaki <strong>Bilgisayar veya TV?</strong> listesi indireceğin dosyayı gösterir. Telefonda uygulama yoksa <strong>Diğer telefonda uygulama yok mu? Gönder</strong>'e dokun; uygulama nasıl kuracağını gösterir. Telefonun Wi-Fi'ına henüz bağlanma.<!--help::install--></li>
+      <li>Paylaşan cihazda Tether Link Utility'yi aç ve <strong>PAYLAŞIMI BAŞLAT</strong>'a dokun. İlk seferde uygulama <strong>Bir izin gerekiyor</strong> der: <strong>İzin ver</strong>'e, sonra cihazın <strong>Bağlantı isteği</strong> penceresinde <strong>Tamam</strong>'a dokun.<!--help::start-sharing--></li>
+      <li><strong>QR kodu göster</strong>'e dokun. Telefon veya tablet bağlıyorsan o cihaz bu kodu tarar. Bilgisayar ya da proxy ayarı olan TV için aynı ekranda <strong>Bilgisayar / elle kurulum</strong>'u açıp Wi-Fi adını, şifreyi, host ve portu gör.<!--help::start-sharing--></li>
+      <li>Windows bilgisayar ya da Mac için QR sayfasındaki <strong>Bilgisayar veya TV?</strong> listesi indireceğin dosyayı gösterir. Bağlanan cihazda uygulama yoksa <strong>Diğer telefonda uygulama yok mu? Gönder</strong>'e dokun; uygulama nasıl kuracağını gösterir. Paylaşan cihazın Wi-Fi'ına henüz bağlanma.<!--help::install--></li>
       <li><strong>Sonra</strong> cihazda, uygulamanın <strong>Wi-Fi</strong> altında gösterdiği Wi-Fi'ye, <strong>Şifre</strong> altındaki şifreyle bağlan. "İnternet yok" derse bu normal.<!--help::join-wifi--></li>
       <li>Uygulamanın gösterdiği iki değeri (<strong>SOCKS sunucusu</strong> veya <strong>Sunucu</strong>, ve <strong>Port</strong>) aşağıda cihazın için anlatıldığı gibi gir. Uygulamanın ekranı kendiliğinden bekler ve cihaz bağlanınca ilerler.<!--help::start-sharing--></li>
     </ol>
-    <p><strong>Port hakkında:</strong> Uygulama portu kaydeder, yani her cihazda bir kere girmen yeterli. Port sadece telefondaki başka bir uygulama onu kullanmaya başlarsa değişir, bu durumda uygulama seni uyarır. Kendi portunu seçmek için Port satırındaki <strong>Düzenle</strong>'ye dokunup 1024 ile 65535 arasında bir sayı gir (1024 ile 32767 arası çakışmaya daha az açıktır). Seçtiğin port boştaysa, başka bir uygulama kullanmaya başlayana kadar sana ayrılır.</p>
+    <p><strong>Port hakkında:</strong> Uygulama portu kaydeder, yani her cihazda bir kere girmen yeterli. Port sadece paylaşan cihazdaki başka bir uygulama onu kullanmaya başlarsa değişir, bu durumda uygulama seni uyarır. Kendi portunu seçmek için Port satırındaki <strong>Düzenle</strong>'ye dokunup 1024 ile 65535 arasında bir sayı gir (1024 ile 32767 arası çakışmaya daha az açıktır). Seçtiğin port boştaysa, başka bir uygulama kullanmaya başlayana kadar sana ayrılır.</p>
 
-    <h2>Telefonunun kendi hotspot'unu kullanmak</h2>
-    <p>Hotspot'u uygulamanın başlatması yerine telefonunun sistem hotspot'unu kendin açıyorsan (Android'de Mobil Hotspot, iPhone'da Kişisel Erişim Noktası), uygulamada <strong>Hotspot Wi-Fi bilgilerini ekle</strong>'ye dokunup hotspot'un adını ve şifresini bir kez kaydet. Bu bilgiler yalnızca cihazında saklanır ve uygulama hotspot'unu değiştirmez. Bilgiler QR koda eklenir, böylece diğer cihazlar kodu tarayarak ağa katılabilir. iPhone'da şifre <strong>Ayarlar &gt; Kişisel Erişim Noktası</strong> bölümündedir. Android uygulaması hotspot'u otomatik olarak kendisi başlattığında bu adımı atlayabilirsin.</p>
+    <h2>Paylaşan cihazın kendi hotspot'unu kullanmak</h2>
+    <p>Hotspot'u uygulamanın başlatması yerine paylaşan cihazın sistem hotspot'unu kendin açıyorsan (Android'de Mobil Hotspot, iPhone'da Kişisel Erişim Noktası), uygulamada <strong>Hotspot Wi-Fi bilgilerini ekle</strong>'ye dokunup hotspot'un adını ve şifresini bir kez kaydet. Bu bilgiler yalnızca cihazında saklanır ve uygulama hotspot'unu değiştirmez. Bilgiler QR koda eklenir, böylece diğer cihazlar kodu tarayarak ağa katılabilir. iPhone'da şifre <strong>Ayarlar &gt; Kişisel Erişim Noktası</strong> bölümündedir. Android uygulaması hotspot'u otomatik olarak kendisi başlattığında bu adımı atlayabilirsin.</p>
 
     <h2 id="windows">Windows</h2>
     <!--video:windows-->
     <div class="callout" id="windows-setup-file">
       <p><strong>Önerilen: kurulum dosyası (tüm uygulamalar)</strong></p>
-      <p>Tek küçük bir dosya, PC'deki tüm uygulamalar için kurulumu baştan sona yapar, DNS dahil. Uygulamada görünen IP ve portu sorar, telefonun cevap verdiğini kontrol eder, sing-box'ı resmi GitHub sayfasından bir kez indirir (SHA256 ile doğrulanır) ve bağlanır.</p>
+      <p>Tek küçük bir dosya, PC'deki tüm uygulamalar için kurulumu baştan sona yapar, DNS dahil. Uygulamada görünen IP ve portu sorar, paylaşan cihazın cevap verdiğini kontrol eder, sing-box'ı resmi GitHub sayfasından bir kez indirir (SHA256 ile doğrulanır) ve bağlanır.</p>
       <p style="margin-top: 16px;"><a href="/downloads/TLU-Windows-Setup.cmd" class="cta-button" style="display:inline-block;" download>TLU-Windows-Setup.cmd indir</a></p>
       <ol style="margin-top: 12px;">
-        <li>Dosyayı, PC'nin kendi interneti varken yukarıdan indir. Edge dosyanın cihazına zarar verebileceğini söylerse, dosya adının altındaki soldaki düğmeye tıkla (dosyayı tutan düğme, silen değil). Göremiyor musun? Edge'in sağ üstündeki indirme okuna tıkla. PC'de indirmek için internet yok mu? Dosyayı telefona indir, Bluetooth ya da USB kabloyla PC'ye gönder.</li>
-        <li>Telefonun Wi-Fi ağına bağlan ve uygulamada paylaşımı aç.</li>
+        <li>Dosyayı, PC'nin kendi interneti varken yukarıdan indir. Edge dosyanın cihazına zarar verebileceğini söylerse, dosya adının altındaki soldaki düğmeye tıkla (dosyayı tutan düğme, silen değil). Göremiyor musun? Edge'in sağ üstündeki indirme okuna tıkla. PC'de indirmek için internet yok mu? Dosyayı paylaşan cihaza indir, Bluetooth ya da USB kabloyla PC'ye gönder.</li>
+        <li>Paylaşan cihazın Wi-Fi ağına bağlan ve uygulamada paylaşımı aç.</li>
         <li>Dosyaya çift tıkla. Windows bu yazılımı çalıştırmak isteyip istemediğini sorarsa soldaki düğmeye tıkla (çalıştır, iptal değil). Bunun yerine <strong>Windows kişisel bilgisayarınızı korudu</strong> derse <strong>Ek bilgi</strong>'ye, sonra <strong>Yine de çalıştır</strong>'a tıkla. Windows değişiklik izni isterse <strong>Evet</strong>'e tıkla (<strong>Windows PowerShell</strong> yazar, bu dosyadır).</li>
         <li>Önerilen IP'yi kullanmak için Enter'a bas (ya da uygulamadakini yaz), sonra portu yaz.</li>
         <li><strong>Connected. Keep this window open.</strong> yazısını görünce tamam. Durdurmak için pencereyi kapat. Bir dahaki sefere masaüstündeki <strong>TLU connect</strong>'e çift tıkla.</li>
@@ -127,14 +127,14 @@ extraJsonLd: |2
     <ol>
       <li>Firefox'ta <strong>Ayarlar</strong>'ı aç, üstteki arama kutusuna <strong>vekil</strong> yaz ve <strong>Vekil sunucuyu yapılandır</strong>'a tıkla.<!--help:windows:set-proxy--></li>
       <li><strong>Vekil sunucuyu elle ayarla</strong>'yı seç.<!--help:windows:set-proxy--></li>
-      <li>Telefonun IP'sini <strong>SOCKS sunucusu</strong> alanına, portu <strong>Port</strong> alanına gir ve <strong>SOCKS v5</strong>'i seç.<!--help:windows:set-proxy--></li>
+      <li>Paylaşan cihazın IP'sini <strong>SOCKS sunucusu</strong> alanına, portu <strong>Port</strong> alanına gir ve <strong>SOCKS v5</strong>'i seç.<!--help:windows:set-proxy--></li>
       <li>DNS sorgularının da proxy üzerinden gitmesi için <strong>SOCKS v5 kullanırken vekil sunucu DNS'ini kullan</strong>'ı işaretle, sonra <strong>Tamam</strong>'a tıkla.<!--help:windows:set-proxy--></li>
-      <li>Firefox'ta herhangi bir site aç. Telefonun internetini yalnızca Firefox kullanır; bilgisayardaki diğer uygulamalar kullanmaz.<!--help:windows:no-internet--></li>
+      <li>Firefox'ta herhangi bir site aç. Paylaşan cihazın internetini yalnızca Firefox kullanır; bilgisayardaki diğer uygulamalar kullanmaz.<!--help:windows:no-internet--></li>
     </ol>
     <h3>Sadece tarayıcı: Chrome veya Edge, FoxyProxy ile</h3>
     <ol>
       <li>Chrome Web Mağazası'ndan FoxyProxy eklentisini kur.<!--help:windows:install--></li>
-      <li>Yeni bir proxy ekle: tür <strong>SOCKS5</strong>, host = telefonun IP'si, port = uygulamada gösterilen port.<!--help:windows:set-proxy--></li>
+      <li>Yeni bir proxy ekle: tür <strong>SOCKS5</strong>, host = paylaşan cihazın IP'si, port = uygulamada gösterilen port.<!--help:windows:set-proxy--></li>
       <li>Araç çubuğundaki FoxyProxy simgesinden bu proxy'yi seç.<!--help:windows:set-proxy--></li>
     </ol>
 
@@ -142,16 +142,16 @@ extraJsonLd: |2
     <!--video:mac-->
 
     <h3>Önerilen: betiğimizle tüm uygulamalar (sing-box)</h3>
-    <p>Betiğimiz <a href="https://github.com/SagerNet/sing-box" target="_blank" rel="noopener">sing-box</a>'ı senin için TUN modunda kurup çalıştırır; tüm uygulamalar, DNS dahil, telefonun internetini kullanır.</p>
+    <p>Betiğimiz <a href="https://github.com/SagerNet/sing-box" target="_blank" rel="noopener">sing-box</a>'ı senin için TUN modunda kurup çalıştırır; tüm uygulamalar, DNS dahil, paylaşan cihazın internetini kullanır.</p>
 
     <div class="callout" id="mac-script">
       <p><strong>En kolay yol: betiğimizi indir</strong></p>
-      <p>Başka bir şey kurman gerekmez, Homebrew da gerekmez. Betik ilk seferde sing-box'ı resmi GitHub sayfasından indirir (SHA256 hash ile kontrol edilir); Mac'in kendi interneti yoksa telefon üzerinden indirir. Uygulamada gösterilen IP'yi ve portu sorar, sonra arka planda çalışır (Terminal penceresi küçülür, yalnızca bir sorun olursa geri gelir).</p>
-      <p style="margin-top: 16px;"><img src="/mac-tunnel-script-demo.png" alt="tlu-mac-tunnel.sh çalıştıran, telefonun IP'sini ve portunu isteyen, sonra bağlantının kurulduğunu doğrulayan Terminal" style="width:100%; border-radius: 8px; display: block;" /></p>
+      <p>Başka bir şey kurman gerekmez, Homebrew da gerekmez. Betik ilk seferde sing-box'ı resmi GitHub sayfasından indirir (SHA256 hash ile kontrol edilir); Mac'in kendi interneti yoksa paylaşan cihaz üzerinden indirir. Uygulamada gösterilen IP'yi ve portu sorar, sonra arka planda çalışır (Terminal penceresi küçülür, yalnızca bir sorun olursa geri gelir).</p>
+      <p style="margin-top: 16px;"><img src="/mac-tunnel-script-demo.png" alt="tlu-mac-tunnel.sh çalıştıran, paylaşan cihazın IP'sini ve portunu isteyen, sonra bağlantının kurulduğunu doğrulayan Terminal" style="width:100%; border-radius: 8px; display: block;" /></p>
       <p style="margin-top: 16px;"><a href="/downloads/tlu-mac-tunnel.zip" class="cta-button" style="display:inline-block;">tlu-mac-tunnel.zip indir</a></p>
       <ol style="margin-top: 12px;">
         <li>Safari zip'i senin için açar. .zip dosyası görürsen üzerine çift tıkla. İndirilenler'de <strong>tlu-mac-tunnel</strong> klasörü belirir.<!--help:mac:install--></li>
-        <li>Telefonun Wi-Fi'ına bağlan ve uygulamada paylaşımı aç.<!--help:mac:join-wifi--></li>
+        <li>Paylaşan cihazın Wi-Fi'ına bağlan ve uygulamada paylaşımı aç.<!--help:mac:join-wifi--></li>
         <li><strong>Command + Boşluk</strong>'a bas, <strong>Terminal</strong> yaz, <strong>Return</strong>'e bas.<!--help:mac:set-proxy--></li>
         <li><code>cd ~/Downloads/tlu-mac-tunnel</code> yaz ve Return'e bas.<!--help:mac:set-proxy--></li>
         <li><code>bash tlu-mac-tunnel.sh</code> yaz ve Return'e bas.<!--help:mac:set-proxy--></li>
@@ -164,7 +164,7 @@ extraJsonLd: |2
     </div>
 
     <h3>Nasıl çalıştığını izleyin</h3>
-    <p>Betiğin Mac'te çalışırken görüntüsü: telefon mobil verisini paylaşırken bağlantı üzerinden 1GB'lık bir test dosyası indiriliyor, uygulamanın sayacı da telefon üzerinden geçen trafiği gösteriyor.</p>
+    <p>Betiğin Mac'te çalışırken görüntüsü: paylaşan cihaz mobil verisini paylaşırken bağlantı üzerinden 1GB'lık bir test dosyası indiriliyor, uygulamanın sayacı da o cihaz üzerinden geçen trafiği gösteriyor.</p>
     <video controls playsinline preload="metadata" style="width:100%; border-radius: 8px; display: block; margin-top: 12px;" poster="/mac-tunnel-script-demo.png">
       <source src="/sing-box-mac-how-to.mp4" type="video/mp4">
     </video>
@@ -189,8 +189,8 @@ extraJsonLd: |2
     <h3>Diğer yol: yerleşik proxy ayarı (daha az uygulama)</h3>
     <ol>
       <li><strong>Sistem Ayarları › Wi-Fi</strong>'yi aç.<!--help:mac:set-proxy--></li>
-      <li>Telefonun Wi-Fi'ının yanındaki <strong>Ayrıntılar…</strong>'a, sonra <strong>Proxy'ler</strong>'e tıkla.<!--help:mac:set-proxy--></li>
-      <li><strong>SOCKS proxy</strong>'yi aç, telefonun IP adresini ve portunu gir, sonra <strong>Tamam</strong>'a tıkla.<!--help:mac:set-proxy--></li>
+      <li>Paylaşan cihazın Wi-Fi'ının yanındaki <strong>Ayrıntılar…</strong>'a, sonra <strong>Proxy'ler</strong>'e tıkla.<!--help:mac:set-proxy--></li>
+      <li><strong>SOCKS proxy</strong>'yi aç, paylaşan cihazın IP adresini ve portunu gir, sonra <strong>Tamam</strong>'a tıkla.<!--help:mac:set-proxy--></li>
       <li>Safari'de herhangi bir site aç.<!--help:mac:no-internet--></li>
     </ol>
     <p>Ek bir uygulama gerekmez. Ancak macOS'un yerleşik SOCKS ayarını her uygulama kullanmaz ve DNS sorguları bu ayarla proxy üzerinden gitmez. DNS dahil tam kapsama için yukarıdaki betiği kullan.</p>
@@ -226,21 +226,21 @@ extraJsonLd: |2
     "default_domain_resolver": "remote"
   }
 }</pre>
-      <p><code>PHONE_IP</code> ve <code>PHONE_PORT</code> değerlerini uygulamada gösterilenlerle değiştir (<code>PHONE_IP/32</code> kuralındaki IP'yi de). Bu kural, sing-box'ın telefona giden kendi bağlantısını yine kendi üzerinden yönlendirmeye çalışmasını önler. Uygulamanın güncel sürümü SOCKS5 UDP ASSOCIATE desteklediği için DNS ve QUIC/HTTP3 trafiği de proxy üzerinden çalışır.</p>
+      <p><code>PHONE_IP</code> ve <code>PHONE_PORT</code> değerlerini uygulamada gösterilenlerle değiştir (<code>PHONE_IP/32</code> kuralındaki IP'yi de). Bu kural, sing-box'ın paylaşan cihaza giden kendi bağlantısını yine kendi üzerinden yönlendirmeye çalışmasını önler. Uygulamanın güncel sürümü SOCKS5 UDP ASSOCIATE desteklediği için DNS ve QUIC/HTTP3 trafiği de proxy üzerinden çalışır.</p>
     </div>
 
     <h2 id="linux">Linux</h2>
 
     <h3>Önerilen: betiğimizle tüm uygulamalar (sing-box)</h3>
-    <p>Betiğimiz <a href="https://github.com/SagerNet/sing-box" target="_blank" rel="noopener">sing-box</a>'ı senin için TUN modunda kurup çalıştırır; tüm uygulamalar, DNS dahil, telefonun internetini kullanır. Ubuntu, Debian, Fedora, Mint ve diğer dağıtımların çoğunda çalışır.</p>
+    <p>Betiğimiz <a href="https://github.com/SagerNet/sing-box" target="_blank" rel="noopener">sing-box</a>'ı senin için TUN modunda kurup çalıştırır; tüm uygulamalar, DNS dahil, paylaşan cihazın internetini kullanır. Ubuntu, Debian, Fedora, Mint ve diğer dağıtımların çoğunda çalışır.</p>
 
     <div class="callout" id="linux-script">
       <p><strong>En kolay yol: betiğimizi indir</strong></p>
-      <p>İlk seferde betik sing-box'ı resmi GitHub sayfasından indirir (SHA256 özetiyle doğrulanır); bilgisayarın kendi interneti yoksa telefon üzerinden indirir. Uygulamada gösterilen IP'yi ve portu sorar.</p>
+      <p>İlk seferde betik sing-box'ı resmi GitHub sayfasından indirir (SHA256 özetiyle doğrulanır); bilgisayarın kendi interneti yoksa paylaşan cihaz üzerinden indirir. Uygulamada gösterilen IP'yi ve portu sorar.</p>
       <p style="margin-top: 16px;"><a href="/downloads/tlu-linux-tunnel.sh" class="cta-button" style="display:inline-block;" download>tlu-linux-tunnel.sh indir</a></p>
       <ol style="margin-top: 12px;">
         <li>Bilgisayarın kendi interneti hâlâ varken betiği indir. İndirilenler klasörüne gider.<!--help:linux:install--></li>
-        <li>Telefonun Wi-Fi'ına bağlan ve uygulamada paylaşımı aç.<!--help:linux:join-wifi--></li>
+        <li>Paylaşan cihazın Wi-Fi'ına bağlan ve uygulamada paylaşımı aç.<!--help:linux:join-wifi--></li>
         <li>Bir terminal aç, <code>cd ~/İndirilenler</code> (ya da <code>cd ~/Downloads</code>) yaz ve Enter'a bas.<!--help:linux:set-proxy--></li>
         <li><code>bash tlu-linux-tunnel.sh</code> yaz ve Enter'a bas.<!--help:linux:set-proxy--></li>
         <li>Uygulamada gösterilen IP'yi ve portu yaz, her birinden sonra Enter'a bas. Sonraki seferde <strong>Connect to IP:port? (y/n)</strong> diye sorar: aynılarını kullanmak için <code>y</code> yazıp Enter'a bas, yenilerini yazmak için <code>n</code>.<!--help:linux:set-proxy--></li>
@@ -253,18 +253,18 @@ extraJsonLd: |2
     <h3>Seçenek A: Firefox</h3>
     <ol>
       <li>Firefox'ta <strong>Ayarlar</strong>'ı aç, arama kutusuna <strong>vekil</strong> yaz, <strong>Vekil sunucuyu yapılandır</strong>'a tıkla ve <strong>Vekil sunucuyu elle ayarla</strong>'yı seç.<!--help:linux:set-proxy--></li>
-      <li>Telefonun IP'sini <strong>SOCKS sunucusu</strong> alanına, portu <strong>Port</strong> alanına gir ve <strong>SOCKS v5</strong>'i seç.<!--help:linux:set-proxy--></li>
+      <li>Paylaşan cihazın IP'sini <strong>SOCKS sunucusu</strong> alanına, portu <strong>Port</strong> alanına gir ve <strong>SOCKS v5</strong>'i seç.<!--help:linux:set-proxy--></li>
       <li><strong>SOCKS v5 kullanırken vekil sunucu DNS'ini kullan</strong>'ı işaretle ve <strong>Tamam</strong>'a tıkla.<!--help:linux:set-proxy--></li>
     </ol>
     <h3>Seçenek B: sing-box ile tüm uygulamalar</h3>
     <ol>
-      <li>Telefonun Wi-Fi'ına bağlanmadan önce sing-box'ı dağıtımının paketlerinden veya <a href="https://github.com/SagerNet/sing-box/releases" target="_blank" rel="noopener">GitHub sürümlerinden</a> kur.<!--help:linux:install--></li>
+      <li>Paylaşan cihazın Wi-Fi'ına bağlanmadan önce sing-box'ı dağıtımının paketlerinden veya <a href="https://github.com/SagerNet/sing-box/releases" target="_blank" rel="noopener">GitHub sürümlerinden</a> kur.<!--help:linux:install--></li>
       <li>Yukarıdaki yapılandırmayı <code>config.json</code> olarak kaydet, IP ve portu uygulamada gösterilenlerle değiştir.<!--help:linux:set-proxy--></li>
       <li>root olarak çalıştır: <code>sudo sing-box run --config config.json</code><!--help:linux:set-proxy--></li>
     </ol>
 
     <h2>iOS</h2>
-    <p>Tether Link Utility App Store'da: iPhone'a kur ve paylaşan telefondaki QR kodu tara. Aşağıdaki seçenekler her SOCKS5 uygulamasıyla çalışır.</p>
+    <p>Tether Link Utility App Store'da: iPhone'a kur ve paylaşan cihazdaki QR kodu tara. Aşağıdaki seçenekler her SOCKS5 uygulamasıyla çalışır.</p>
     <p>iOS'ta macOS'taki gibi yerleşik bir SOCKS5 ayarı yok, bu yüzden SOCKS5 destekleyen bir uygulama gerekir.</p>
     <h3>Seçenek A: Potatso (ücretsiz)</h3>
     <ol>
@@ -276,7 +276,7 @@ extraJsonLd: |2
     <ol>
       <li>Shadowrocket'ı aç ve sağ üstteki <strong>+</strong> düğmesine dokun.<!--help:ios:ios-proxy-app--></li>
       <li>Tür olarak <strong>Socks5</strong>'i seç.<!--help:ios:ios-proxy-app--></li>
-      <li>Adres olarak telefonun IP'sini, port olarak uygulamada gösterilen portu gir.<!--help:ios:ios-proxy-app--></li>
+      <li>Adres olarak paylaşan cihazın IP'sini, port olarak uygulamada gösterilen portu gir.<!--help:ios:ios-proxy-app--></li>
       <li>Kaydet, sonra bağlanmak için üstteki anahtara dokun.<!--help:ios:ios-proxy-app--></li>
     </ol>
 
@@ -291,31 +291,31 @@ extraJsonLd: |2
     <p>Uygulamanın bağlantı ekranında <strong>Hâlâ bağlanmadı mı?</strong>'ya dokun ve diğer cihazda ne gördüğünü seç:</p>
     <ul>
       <li><strong>Android telefon ya da tablet bağlanıyor ama hiçbir şey açılmıyor:</strong> üzerinde Tether Link Utility'yi aç ve QR kodu tara. Wi-Fi ayarlarındaki proxy seçeneği bu uygulamayla çalışmaz.</li>
-      <li><strong>Wi-Fi adını göremiyorum:</strong> telefonun ekranını açık tutup cihaza yaklaştır, sonra Wi-Fi listesini yenile ya da uygulamada gösterilen ad ve şifreyle ağı elle ekle. Hâlâ yoksa cihaz bu tür Wi-Fi'yi göremiyor: bunun yerine telefonunun kendi hotspot'unu kullan (yukarıya bak).</li>
+      <li><strong>Wi-Fi adını göremiyorum:</strong> paylaşan cihazın ekranını açık tutup diğer cihaza yaklaştır, sonra Wi-Fi listesini yenile ya da uygulamada gösterilen ad ve şifreyle ağı elle ekle. Hâlâ yoksa bağlanan cihaz bu tür Wi-Fi'yi göremiyor: bunun yerine paylaşan cihazın kendi hotspot'unu kullan (yukarıya bak).</li>
       <li><strong>Wi-Fi "İnternet yok" diyor:</strong> bu normal. Bağlı kal ve adımları bitir.</li>
-      <li><strong>Kurulum dosyası bağlanmıyor</strong> (Windows): pencerede uygulamada gösterilen IP ve portun yazdığından emin ol, telefonda paylaşımı ve mobil veriyi açık tut, sonra pencereyi kapatıp masaüstündeki <strong>TLU connect</strong>'e çift tıkla.</li>
-      <li><strong>Firefox, vekil sunucunun bağlantıları reddettiğini söylüyor:</strong> iki değeri (SOCKS sunucusu ve Port) kontrol et ve telefonda paylaşımın hâlâ açık olduğundan emin ol.</li>
-      <li><strong>Firefox çalışıyor, diğer uygulamalar çalışmıyor:</strong> bu beklenen bir durum. Telefonun internetini yalnızca Firefox kullanır. Tüm uygulamalar için sing-box kullan (yukarıya bak).</li>
-      <li><strong>Siteler açılmıyor</strong> (iPhone, Mac, diğer cihazlar): iki değeri kontrol et, telefonda mobil verinin ve paylaşımın açık olduğundan emin ol, cihazdaki başka VPN uygulamalarını kapat.</li>
+      <li><strong>Kurulum dosyası bağlanmıyor</strong> (Windows): pencerede uygulamada gösterilen IP ve portun yazdığından emin ol, paylaşan cihazda paylaşımı ve mobil veriyi açık tut, sonra pencereyi kapatıp masaüstündeki <strong>TLU connect</strong>'e çift tıkla.</li>
+      <li><strong>Firefox, vekil sunucunun bağlantıları reddettiğini söylüyor:</strong> iki değeri (SOCKS sunucusu ve Port) kontrol et ve paylaşan cihazda paylaşımın hâlâ açık olduğundan emin ol.</li>
+      <li><strong>Firefox çalışıyor, diğer uygulamalar çalışmıyor:</strong> bu beklenen bir durum. Paylaşan cihazın internetini yalnızca Firefox kullanır. Tüm uygulamalar için sing-box kullan (yukarıya bak).</li>
+      <li><strong>Siteler açılmıyor</strong> (iPhone, Mac, diğer cihazlar): iki değeri kontrol et, paylaşan cihazda mobil verinin ve paylaşımın açık olduğundan emin ol, cihazdaki başka VPN uygulamalarını kapat.</li>
     </ul>
 
     <h2>Android'den Android'e daha kolay</h2>
-    <p>İki cihaz da Android ise paylaşan telefonda <strong>QR kodu göster</strong>'e dokun. Diğer telefonda uygulama var mı?</p>
+    <p>İki cihaz da Android ise paylaşan cihazda <strong>QR kodu göster</strong>'e dokun. Diğer cihazda uygulama var mı?</p>
     <ul>
       <li><strong>Yüklü:</strong> ekrandaki kodu tara.</li>
-      <li><strong>Yüklü değil, ama interneti var:</strong> <strong>Diğer telefonda uygulama yok mu? Gönder</strong>'e dokun, sonra diğer telefonda kamerayı aç ve uygulamayı kurmak için gösterilen koda tut. Çıkan bağlantıya, sonra <strong>Yükle</strong>'ye dokun.</li>
-      <li><strong>Yüklü değil, interneti de yok:</strong> paylaşan telefon uygulamayı gönderebilir. İki telefonda da Play Store'u aç, sağ üstteki profil resmine, sonra <strong>Uygulamaları ve cihazı yönet</strong>'e ve <strong>Paylaş</strong>'a dokun. Paylaşan telefonda <strong>Gönder</strong>'e, diğer telefonda <strong>Al</strong>'a dokun; Tether Link Utility'yi işaretle, gönder okuna dokun, sonra diğer telefonda <strong>Yükle</strong>'ye dokun.</li>
+      <li><strong>Yüklü değil, ama interneti var:</strong> <strong>Diğer telefonda uygulama yok mu? Gönder</strong>'e dokun, sonra diğer cihazda kamerayı aç ve uygulamayı kurmak için gösterilen koda tut. Çıkan bağlantıya, sonra <strong>Yükle</strong>'ye dokun.</li>
+      <li><strong>Yüklü değil, interneti de yok:</strong> paylaşan cihaz uygulamayı gönderebilir. İki cihazda da Play Store'u aç, sağ üstteki profil resmine, sonra <strong>Uygulamaları ve cihazı yönet</strong>'e ve <strong>Paylaş</strong>'a dokun. Paylaşan cihazda <strong>Gönder</strong>'e, diğer cihazda <strong>Al</strong>'a dokun; Tether Link Utility'yi işaretle, gönder okuna dokun, sonra diğer cihazda <strong>Yükle</strong>'ye dokun.</li>
     </ul>
-    <p>Sonra diğer telefonda Tether Link Utility'yi aç, <strong>Başka bir telefonun internetini kullan</strong>'a, ardından <strong>QR kodu tara</strong>'ya dokun ve kamerayı koda tut. Sorarsa <strong>Bağlan</strong>'a dokun. Adım adım: <a href="/tr/blog/share-mobile-data-android-to-android-qr.html">QR Kod ile Android'den Android'e Mobil Veri Paylaşımı</a>.</p>
+    <p>Sonra diğer cihazda Tether Link Utility'yi aç, <strong>Başka bir telefonun internetini kullan</strong>'a, ardından <strong>QR kodu tara</strong>'ya dokun ve kamerayı koda tut. Sorarsa <strong>Bağlan</strong>'a dokun. Adım adım: <a href="/tr/blog/share-mobile-data-android-to-android-qr.html">QR Kod ile Android'den Android'e Mobil Veri Paylaşımı</a>.</p>
 
     <h2>Sık karşılaşılan sorunlar</h2>
     <ul>
-      <li><strong>Bağlanıyor ama sayfalar açılmıyor:</strong> IP ve portun ekrandakiyle aynı olduğunu, bilgisayarın telefonun Wi-Fi ağına bağlı olduğunu kontrol et.</li>
+      <li><strong>Bağlanıyor ama sayfalar açılmıyor:</strong> IP ve portun ekrandakiyle aynı olduğunu, bilgisayarın paylaşan cihazın Wi-Fi ağına bağlı olduğunu kontrol et.</li>
       <li><strong>IP adresi değişti:</strong> Paylaşım yeniden başlatıldığında IP değişebilir. Bağlı cihazlardaki sunucu alanını yeni IP ile güncelle.</li>
       <li><strong>Bazı uygulamalar internete çıkamıyor:</strong> Yalnızca tarayıcı proxy'si kullanıyorsan bu beklenen bir durum. Tüm uygulamalar için sing-box TUN modunu kullan.</li>
     </ul>
 
-    <p>Bağlı cihazların kullandığı veri, paylaşan telefonun mobil tarifesinden düşer. Tarifenin paylaşım koşullarını ve kalan hakkını kontrol etmeyi unutma.</p>
+    <p>Bağlı cihazların kullandığı veri, paylaşan cihazın mobil tarifesinden düşer. Tarifenin paylaşım koşullarını ve kalan hakkını kontrol etmeyi unutma.</p>
 
     <!--help-end:-->
 
@@ -323,7 +323,7 @@ extraJsonLd: |2
 
     <div class="cta-box">
       <h3>Tether Link Utility</h3>
-      <p>Operatörün hotspot sınırlarını aş. Telefonunun mobil verisini yerel bir SOCKS5 proxy üzerinden diğer cihazlarınla paylaşan bir uygulama. Root yok. Ek hotspot ücreti yok. <span class="cta-ios">iPhone (iOS) için de indirebilirsiniz.</span><br><a href="https://apps.apple.com/app/id6821497184" class="appstore-badge" aria-label="App Store'dan indir"><img src="/assets/badges/app-store-tr.svg" alt="App Store'dan indir" height="40" width="120"></a></p>
+      <p>Operatörün hotspot sınırlarını aş. Telefonunun veya tabletinin mobil verisini yerel bir SOCKS5 proxy üzerinden diğer cihazlarınla paylaşan bir uygulama. Root yok. Ek hotspot ücreti yok. <span class="cta-ios">iPhone (iOS) için de indirebilirsiniz.</span><br><a href="https://apps.apple.com/app/id6821497184" class="appstore-badge" aria-label="App Store'dan indir"><img src="/assets/badges/app-store-tr.svg" alt="App Store'dan indir" height="40" width="120"></a></p>
       <a class="cta-button" href="/tr/">Nasıl çalıştığını gör</a>
     </div>
 

@@ -27,19 +27,19 @@
   ],
   "ldUrl": "https://tetherlinkutility.com/",
   "howTo": {
-    "name": "Tether Link Utility ile telefonun mobil verisi Wi-Fi üzerinden nasıl paylaşılır",
+    "name": "Tether Link Utility ile telefon veya tabletin mobil verisi Wi-Fi üzerinden nasıl paylaşılır",
     "steps": [
       {
         "name": "PAYLAŞIMI BAŞLAT'a dokun",
-        "text": "Wi-Fi hotspot otomatik olarak açılır ve uygulama telefonda yerel bir SOCKS5 proxy başlatır. İlk seferde İzin ver'e, sonra telefonun Bağlantı isteği penceresinde Tamam'a dokun. iPhone'da önce Ayarlar'dan Kişisel Erişim Noktası'nı aç."
+        "text": "Wi-Fi hotspot otomatik olarak açılır ve uygulama cihazda yerel bir SOCKS5 proxy başlatır. İlk seferde İzin ver'e, sonra cihazın Bağlantı isteği penceresinde Tamam'a dokun. iPhone'da önce Ayarlar'dan Kişisel Erişim Noktası'nı aç."
       },
       {
         "name": "QR kodu göster'e dokun",
-        "text": "Paylaşan telefon tek bir QR kod gösterir. Wi-Fi listesinde aramak ve şifre yazmak yok. Diğer telefonda uygulama yok mu? Diğer telefonda uygulama yok mu? Gönder'e dokun."
+        "text": "Paylaşan cihaz tek bir QR kod gösterir. Wi-Fi listesinde aramak ve şifre yazmak yok. Diğer cihazda uygulama yok mu? Diğer telefonda uygulama yok mu? Gönder'e dokun."
       },
       {
-        "name": "Diğer telefonla tara",
-        "text": "Diğer telefonda Tether Link Utility'yi aç, Başka bir telefonun internetini kullan'a, sonra QR kodu tara'ya dokun. Bilgisayar veya proxy ayarı olan TV: paylaşan telefonda Bilgisayar / elle kurulum satırını aç, gösterilen Wi-Fi'ye bağlan (\"İnternet yok\" diyebilir; bu normal), sonra kurulum dosyasını (Windows) ya da betiği (Mac) kullan veya host ile portu yaz (Linux, Potatso'lu iPhone, proxy ayarı olan TV). Uygulamanın ekranı, cihaz bağlanana kadar kendiliğinden bekler. Proxy ayarı yapılabilen her cihazda kullanabilirsiniz."
+        "name": "Diğer cihazla tara",
+        "text": "Diğer telefon veya tablette Tether Link Utility'yi aç, Başka bir telefonun internetini kullan'a, sonra QR kodu tara'ya dokun. Bilgisayar veya proxy ayarı olan TV: paylaşan cihazda Bilgisayar / elle kurulum satırını aç, gösterilen Wi-Fi'ye bağlan (\"İnternet yok\" diyebilir; bu normal), sonra kurulum dosyasını (Windows) ya da betiği (Mac) kullan veya host ile portu yaz (Linux, Potatso'lu iPhone, proxy ayarı olan TV). Uygulamanın ekranı, cihaz bağlanana kadar kendiliğinden bekler. Proxy ayarı yapılabilen her cihazda kullanabilirsiniz."
       },
       {
         "name": "Gezinmeye başla",
@@ -48,7 +48,7 @@
     ]
   },
   "app": {
-    "description": "iPhone veya Android telefonundan operatörün hotspot sınırlarını aş. Telefonunun mobil verisini yerel bir SOCKS5 proxy ile Wi-Fi üzerinden diğer cihazlarınla paylaştırır. Root yok, hesap yok, uzak sunucu yok.",
+    "description": "iPhone veya Android telefon ya da tabletinden operatörün hotspot sınırlarını aş. Paylaşan cihazın mobil verisini yerel bir SOCKS5 proxy ile Wi-Fi üzerinden diğer cihazlarınla paylaştırır. Root yok, hesap yok, uzak sunucu yok.",
     "featureList": [
       "Mobil veriyi dizüstü bilgisayar, tablet ve telefonlarla Wi-Fi üzerinden paylaşma",
       "Ücretsiz katman root gerektirmeden bağlantıyı 1 cihazla paylaşır",
@@ -64,7 +64,7 @@
     "eyebrow": "Artık iPhone'da",
     "h1": "Operatörün hotspot sınırını ",
     "h1Accent": "iPhone'undan aş.",
-    "body": "Jailbreak yok. Ek hotspot ücreti yok. Tether Link Utility, iPhone'unda yerel bir SOCKS5 proxy çalıştırır ve bunu Kişisel Erişim Noktası üzerinden paylaşır; böylece dizüstü bilgisayarın, tabletin veya başka bir telefon iPhone'unun mobil verisini kullanır. Her şey iPhone'unda çalışır.",
+    "body": "Jailbreak yok. Ek hotspot ücreti yok. Tether Link Utility, iPhone'unda yerel bir SOCKS5 proxy çalıştırır ve bunu Kişisel Erişim Noktası üzerinden paylaşır; böylece dizüstü bilgisayarın, tabletin veya başka bir cihazın iPhone'unun mobil verisini kullanır. Her şey iPhone'unda çalışır.",
     "playLabel": "Google Play'den Hemen İndir",
     "playEyebrow": "GOOGLE PLAY'DE",
     "playWord": "Hemen İndir",
@@ -89,12 +89,12 @@
     "demoLink": "Tanıtım videosunu izle &#9656;",
     "before": {
       "title": "Başlamadan önce",
-      "lead": "En az iki cihaz gerekir: bir telefon mobil verisini paylaşır, diğer cihazların ona bağlanır.",
+      "lead": "En az iki cihaz gerekir: bir telefon veya tablet mobil verisini paylaşır, diğer cihazların ona bağlanır.",
       "roles": [
         {
           "tag": "Paylaşır",
           "kind": "share",
-          "title": "Bu telefon",
+          "title": "Paylaşan cihaz",
           "lines": [
             "Mobil veriyi aç. Uygulamayı <span class=\"app-ui\">Paylaşım modu</span>'nda aç, <span class=\"app-ui\">PAYLAŞIMI BAŞLAT</span>'a, sonra <span class=\"app-ui\">QR kodu göster</span>'e dokun.",
             "<b>iPhone'da:</b> önce Ayarlar'dan <span class=\"app-ui\">Kişisel Erişim Noktası</span>'nı aç (iOS uygulamaları bunu senin yerine yapamaz), sonra <span class=\"app-ui\">PAYLAŞIMI BAŞLAT</span>'a dokun. Hotspot Wi-Fi bilgilerini bir kez ekle; QR kodu diğer cihazların katılmasını sağlar."
@@ -105,9 +105,9 @@
           "kind": "connect",
           "title": "Diğer cihazların",
           "lines": [
-            "<b>Android telefon:</b> uygulama yok mu? Paylaşan telefon, internet olmasa bile nasıl kuracağını gösterir. Sonra <span class=\"app-ui\">Başka bir telefonun internetini kullan</span>'a ve <span class=\"app-ui\">QR kodu tara</span>'ya dokun.",
-            "<b>Windows bilgisayar, Mac veya Linux:</b> ücretsiz bilgisayar uygulamasını <a href=\"#desktop\">kurulum rehberinden</a> kur, ya da <a href=\"/downloads/\">indirmeler sayfasındaki</a> eski betik dosyalarını kullan. Sonra paylaşan telefonda <span class=\"app-ui\">Laptop / manual setup</span> altında görünen Wi-Fi'ye bağlan.",
-            "<b>iPhone:</b> App Store'dan Tether Link Utility'yi kur, <span class=\"app-ui\">Başka bir telefona bağlan</span>'a dokun ve paylaşan telefondaki QR kodu okut. Bunun yerine Potatso gibi bir SOCKS5 uygulamasıyla gösterilen Wi-Fi'ye bağlan ve iki değeri gir."
+            "<b>Android telefon veya tablet:</b> uygulama yok mu? Paylaşan cihaz, internet olmasa bile nasıl kuracağını gösterir. Sonra <span class=\"app-ui\">Başka bir telefonun internetini kullan</span>'a ve <span class=\"app-ui\">QR kodu tara</span>'ya dokun.",
+            "<b>Windows bilgisayar, Mac veya Linux:</b> ücretsiz bilgisayar uygulamasını <a href=\"#desktop\">kurulum rehberinden</a> kur, ya da <a href=\"/downloads/\">indirmeler sayfasındaki</a> eski betik dosyalarını kullan. Sonra paylaşan cihazda <span class=\"app-ui\">Laptop / manual setup</span> altında görünen Wi-Fi'ye bağlan.",
+            "<b>iPhone veya iPad:</b> App Store'dan Tether Link Utility'yi kur, <span class=\"app-ui\">Başka bir telefona bağlan</span>'a dokun ve paylaşan cihazdaki QR kodu okut. Bunun yerine Potatso gibi bir SOCKS5 uygulamasıyla gösterilen Wi-Fi'ye bağlan ve iki değeri gir."
           ]
         }
       ],
@@ -120,11 +120,11 @@
       },
       {
         "title": "QR kodu göster'e dokun",
-        "text": "Paylaşan telefonda tek bir kod çıkar. Wi-Fi listesi yok, şifre yok."
+        "text": "Paylaşan cihazda tek bir kod çıkar. Wi-Fi listesi yok, şifre yok."
       },
       {
-        "title": "Diğer telefonla tara",
-        "text": "Diğer telefon tarar ve bağlanır. Bilgisayar ya da proxy ayarı olan TV, Bilgisayar / elle kurulum satırını kullanır: Wi-Fi'ye bağlanıp host ile portu girer."
+        "title": "Diğer cihazla tara",
+        "text": "Diğer telefon veya tablet tarar ve bağlanır. Bilgisayar ya da proxy ayarı olan TV, Bilgisayar / elle kurulum satırını kullanır: Wi-Fi'ye bağlanıp host ile portu girer."
       },
       {
         "title": "Gezinmeye başla",
@@ -134,11 +134,11 @@
     "cards": [
       {
         "title": "Tamamen yerel",
-        "text": "Proxy telefonunda çalışır. Hesap yok, uzak sunucu yok: yönlendirilen trafiğin asla sunucularımıza gönderilmez ve proxy tarafından kaydedilmez. Ücretsiz sürüm reklam gösterir ve reklam sağlayıcımız cihaz tanımlayıcılarını toplayabilir. <a href=\"/privacy.html#tr\">Gizlilik Politikası</a>'na bak."
+        "text": "Proxy paylaşan cihazda çalışır. Hesap yok, uzak sunucu yok: yönlendirilen trafiğin asla sunucularımıza gönderilmez ve proxy tarafından kaydedilmez. Ücretsiz sürüm reklam gösterir ve reklam sağlayıcımız cihaz tanımlayıcılarını toplayabilir. <a href=\"/privacy.html#tr\">Gizlilik Politikası</a>'na bak."
       },
       {
         "title": "Android'den Android'e otomatik bağlantı",
-        "text": "Diğer Android telefonda QR kodu tara; çoğu cihazda Wi-Fi'ye katılır ve proxy otomatik bağlanır."
+        "text": "Diğer Android telefon veya tablette QR kodu tara; çoğu cihazda Wi-Fi'ye katılır ve proxy otomatik bağlanır."
       },
       {
         "title": "IP değişikliği uyarısı",
@@ -180,7 +180,7 @@
   "platforms": {
     "label": "Platformlar",
     "title": "Zaten kullandığın cihazlarla çalışır",
-    "text": "Windows bilgisayarlar, Mac'ler ve Linux: tek bir dosya <strong>sing-box</strong>'ı senin için kurup çalıştırır; bilgisayardaki tüm uygulamalar, DNS dahil, telefonun internetini kullanır. iPhone'da App Store'dan Tether Link Utility uygulaması kullanılır; Potatso gibi herhangi bir SOCKS5 uygulaması da çalışır.",
+    "text": "Windows bilgisayarlar, Mac'ler ve Linux: tek bir dosya <strong>sing-box</strong>'ı senin için kurup çalıştırır; bilgisayardaki tüm uygulamalar, DNS dahil, paylaşan cihazın internetini kullanır. iPhone'da App Store'dan Tether Link Utility uygulaması kullanılır; Potatso gibi herhangi bir SOCKS5 uygulaması da çalışır.",
     "guideLink": "Tam kurulum rehberi &rarr;",
     "items": [
       {
@@ -248,7 +248,7 @@
     "items": [
       {
         "q": "Tether Link Utility nasıl çalışır?",
-        "a": "Telefonunda, Android'in VpnService API'sini kullanarak yerel bir SOCKS5 proxy çalıştırır ve bunu telefonun Wi-Fi hotspot'u üzerinden paylaşır (USB kablo yok). Diğer cihazların trafiklerini bu proxy'ye gönderir, telefon da bunu mobil veri bağlantısı üzerinden iletir. Arada uzak bir sunucu yoktur. iPhone'da aynı proxy bir Network Extension paket tüneliyle çalışır ve Kişisel Erişim Noktası'nı önce Ayarlar'dan sen açarsın, çünkü iOS uygulamaları onu açamaz."
+        "a": "Paylaşan cihazda (telefon veya tablet), Android'in VpnService API'sini kullanarak yerel bir SOCKS5 proxy çalıştırır ve bunu cihazın Wi-Fi hotspot'u üzerinden paylaşır (USB kablo yok). Diğer cihazların trafiklerini bu proxy'ye gönderir, paylaşan cihaz da bunu mobil veri bağlantısı üzerinden iletir. Arada uzak bir sunucu yoktur. iPhone'da aynı proxy bir Network Extension paket tüneliyle çalışır ve Kişisel Erişim Noktası'nı önce Ayarlar'dan sen açarsın, çünkü iOS uygulamaları onu açamaz."
       },
       {
         "q": "Root yetkisi gerekiyor mu?",
@@ -256,23 +256,23 @@
       },
       {
         "q": "Uzak bir sunucu kullanıyor mu?",
-        "a": "Hayır. Proxy trafiği cihazlarından telefonuna, oradan mobil verine gider; sunucularımızdan geçirilmez, kaydedilmez veya saklanmaz. Ücretsiz sürüm Google AdMob reklamları gösterir ve uygulama Firebase Analytics ile Crashlytics kullanır; bunlar <a href=\"/privacy.html#tr\">gizlilik politikamızda</a> açıklandığı gibi cihaz tanımlayıcıları ile kullanım ve çökme verilerini toplar."
+        "a": "Hayır. Proxy trafiği bağlanan cihazlardan paylaşan cihaza, oradan mobil verine gider; sunucularımızdan geçirilmez, kaydedilmez veya saklanmaz. Ücretsiz sürüm Google AdMob reklamları gösterir ve uygulama Firebase Analytics ile Crashlytics kullanır; bunlar <a href=\"/privacy.html#tr\">gizlilik politikamızda</a> açıklandığı gibi cihaz tanımlayıcıları ile kullanım ve çökme verilerini toplar."
       },
       {
         "q": "Windows veya Mac dizüstü bilgisayar bağlayabilir miyim?",
-        "a": "Evet. Windows'ta <a href=\"/downloads/TLU-Windows-Setup.cmd\">kurulum dosyasını</a>, Mac'te <a href=\"/downloads/tlu-mac-tunnel.zip\">betiği</a>, Linux'ta <a href=\"/downloads/tlu-linux-tunnel.sh\">Linux betiğini</a> indir. Hepsi sing-box'ı senin için kurup çalıştırır; bilgisayardaki tüm uygulamalar, DNS dahil, telefonun internetini kullanır. Sonra uygulamada gösterilen IP'yi ve portu yaz. Daha az uygulamayı kapsayan yollar da var (Firefox, FoxyProxy, Mac'in proxy ayarı). <a href=\"/tr/blog/socks5-proxy-setup-windows-macos-ios.html#windows\">Yazılı adımlar</a>. <a class=\"video-hint\" href=\"/tr/blog/socks5-proxy-setup-windows-macos-ios.html#windows-video\">▶︎ Windows videosunu izle (1:21)</a> <a class=\"video-hint\" href=\"/tr/blog/socks5-proxy-setup-windows-macos-ios.html#mac-video\">▶︎ Mac videosunu izle (1:19)</a>"
+        "a": "Evet. Windows'ta <a href=\"/downloads/TLU-Windows-Setup.cmd\">kurulum dosyasını</a>, Mac'te <a href=\"/downloads/tlu-mac-tunnel.zip\">betiği</a>, Linux'ta <a href=\"/downloads/tlu-linux-tunnel.sh\">Linux betiğini</a> indir. Hepsi sing-box'ı senin için kurup çalıştırır; bilgisayardaki tüm uygulamalar, DNS dahil, paylaşan cihazın internetini kullanır. Sonra uygulamada gösterilen IP'yi ve portu yaz. Daha az uygulamayı kapsayan yollar da var (Firefox, FoxyProxy, Mac'in proxy ayarı). <a href=\"/tr/blog/socks5-proxy-setup-windows-macos-ios.html#windows\">Yazılı adımlar</a>. <a class=\"video-hint\" href=\"/tr/blog/socks5-proxy-setup-windows-macos-ios.html#windows-video\">▶︎ Windows videosunu izle (1:21)</a> <a class=\"video-hint\" href=\"/tr/blog/socks5-proxy-setup-windows-macos-ios.html#mac-video\">▶︎ Mac videosunu izle (1:19)</a>"
       },
       {
         "q": "SOCKS5 proxy ayarı tüm trafiğimi korur mu?",
-        "a": "Tam olarak değil. Bir tarayıcı ya da sistem SOCKS5 ayarı sadece bu ayarı kontrol eden uygulamaların trafiğini yönlendirir; DNS sorguları ve diğer arka plan trafiği düz hotspot bağlantısından gidebilir. Tam kapsama için <a href=\"/downloads/TLU-Windows-Setup.cmd\">Windows kurulum dosyasını</a> ya da <a href=\"/downloads/tlu-mac-tunnel.zip\">Mac betiğini</a> kullan: sing-box'ı TUN modunda çalıştırırlar ve bilgisayarın tüm trafiğini, DNS dahil, telefondan geçirirler. <a class=\"video-hint\" href=\"/tr/blog/socks5-proxy-setup-windows-macos-ios.html#windows-video\">▶︎ Windows videosunu izle (1:21)</a> <a class=\"video-hint\" href=\"/tr/blog/socks5-proxy-setup-windows-macos-ios.html#mac-video\">▶︎ Mac videosunu izle (1:19)</a>"
+        "a": "Tam olarak değil. Bir tarayıcı ya da sistem SOCKS5 ayarı sadece bu ayarı kontrol eden uygulamaların trafiğini yönlendirir; DNS sorguları ve diğer arka plan trafiği düz hotspot bağlantısından gidebilir. Tam kapsama için <a href=\"/downloads/TLU-Windows-Setup.cmd\">Windows kurulum dosyasını</a> ya da <a href=\"/downloads/tlu-mac-tunnel.zip\">Mac betiğini</a> kullan: sing-box'ı TUN modunda çalıştırırlar ve bilgisayarın tüm trafiğini, DNS dahil, paylaşan cihazdan geçirirler. <a class=\"video-hint\" href=\"/tr/blog/socks5-proxy-setup-windows-macos-ios.html#windows-video\">▶︎ Windows videosunu izle (1:21)</a> <a class=\"video-hint\" href=\"/tr/blog/socks5-proxy-setup-windows-macos-ios.html#mac-video\">▶︎ Mac videosunu izle (1:19)</a>"
       },
       {
         "q": "iPhone ile çalışıyor mu?",
-        "a": "Evet. Tether Link Utility iPhone için App Store'da. Kur, sonra iPhone'unun mobil verisini paylaş ya da uygulamadan başka bir telefonun internetini kullan. Potatso veya Shadowrocket gibi SOCKS5 uygulamaları da proxy'ye bağlanabilir, ancak yalnızca o uygulamanın kendi trafiği için."
+        "a": "Evet. Tether Link Utility iPhone için App Store'da. Kur, sonra iPhone'unun mobil verisini paylaş ya da uygulamadan başka bir cihazın internetini kullan. Potatso veya Shadowrocket gibi SOCKS5 uygulamaları da proxy'ye bağlanabilir, ancak yalnızca o uygulamanın kendi trafiği için."
       },
       {
         "q": "iPhone'umun verisini diğer cihazlarla nasıl paylaşırım?",
-        "a": "Ayarlar > Kişisel Erişim Noktası'ndan Kişisel Erişim Noktası'nı aç (iPhone uygulamaları onu açamaz), Tether Link Utility'yi aç, PAYLAŞIMI BAŞLAT'a, sonra QR kodu göster'e dokun. İsteğe bağlı: bir kez Hotspot Wi-Fi bilgilerini ekle'ye dokun; böylece QR kodu hotspot adını ve parolayı taşır, diğer cihazlar kodu okutarak katılır. iPhone bağlanan taraf da olabilir: Başka bir telefona bağlan'a dokun ve paylaşan telefondaki QR kodu okut. Bağlı cihazların kullandığı veri yine tarifenden düşer, bu yüzden operatörünün paylaşım koşullarına bak."
+        "a": "Ayarlar > Kişisel Erişim Noktası'ndan Kişisel Erişim Noktası'nı aç (iPhone uygulamaları onu açamaz), Tether Link Utility'yi aç, PAYLAŞIMI BAŞLAT'a, sonra QR kodu göster'e dokun. İsteğe bağlı: bir kez Hotspot Wi-Fi bilgilerini ekle'ye dokun; böylece QR kodu hotspot adını ve parolayı taşır, diğer cihazlar kodu okutarak katılır. iPhone bağlanan taraf da olabilir: Başka bir telefona bağlan'a dokun ve paylaşan cihazdaki QR kodu okut. Bağlı cihazların kullandığı veri yine tarifenden düşer, bu yüzden operatörünün paylaşım koşullarına bak."
       },
       {
         "q": "Aynı anda kaç cihaz bağlanabilir?",
@@ -280,7 +280,7 @@
       },
       {
         "q": "5G ve 4G/LTE ile çalışıyor mu?",
-        "a": "Evet, telefonunun o anda sahip olduğu aktif mobil veri bağlantısını, ağ jenerasyonundan bağımsız olarak paylaşır."
+        "a": "Evet, paylaşan cihazın o anda sahip olduğu aktif mobil veri bağlantısını, ağ jenerasyonundan bağımsız olarak paylaşır."
       },
       {
         "q": "Mobil veri paketimi kullanıyor mu?",
@@ -292,11 +292,11 @@
       },
       {
         "q": "Diğer cihazlar QR kodu tarayarak kendi hotspot'uma katılabilir mi?",
-        "a": "Evet. Telefonunun sistem hotspot'unu kendin açıyorsan (Android'de Mobil Hotspot, iPhone'da Kişisel Erişim Noktası), ağ adını ve şifresini uygulamadaki Hotspot Wi-Fi bilgilerini ekle ile bir kez kaydet. Bu bilgiler yalnızca cihazında saklanır, uygulama hotspot ayarlarını değiştirmez ve bilgiler QR koda eklenir; böylece diğer cihazlar kodu tarayarak ağa otomatik olarak katılır. iPhone'da şifre Ayarlar &gt; Kişisel Erişim Noktası bölümünde görünür. Android uygulaması hotspot'u otomatik olarak kendisi başlattığında bu adıma gerek yoktur."
+        "a": "Evet. Paylaşan cihazın sistem hotspot'unu kendin açıyorsan (Android'de Mobil Hotspot, iPhone'da Kişisel Erişim Noktası), ağ adını ve şifresini uygulamadaki Hotspot Wi-Fi bilgilerini ekle ile bir kez kaydet. Bu bilgiler yalnızca cihazında saklanır, uygulama hotspot ayarlarını değiştirmez ve bilgiler QR koda eklenir; böylece diğer cihazlar kodu tarayarak ağa otomatik olarak katılır. iPhone'da şifre Ayarlar &gt; Kişisel Erişim Noktası bölümünde görünür. Android uygulaması hotspot'u otomatik olarak kendisi başlattığında bu adıma gerek yoktur."
       },
       {
         "q": "Diğer cihazda Wi-Fi ağı görünmüyor. Ne yapmalıyım?",
-        "a": "Diğer cihaz bir Android telefon veya tabletse Wi-Fi listesine gerek yok: orada Tether Link Utility'yi aç, <strong>Başka bir telefonun internetini kullan</strong>'a, sonra <strong>QR kodu tara</strong>'ya dokun ve kamerayı paylaşan telefondaki koda tut. Wi-Fi'ye kendisi bağlanır. iPhone veya bilgisayarda paylaşan telefonun ekranını açık tut, cihaza yaklaştır ve Wi-Fi listesini yenile ya da uygulamada gösterilen ad ve şifreyle ağı elle ekle. Hâlâ görünmüyor mu? O cihaz bu tür Wi-Fi'yi göremiyor. Paylaşan telefonda <strong>DURDUR</strong>'a dokun, telefonun ayarlarından kendi hotspot'unu aç, sonra uygulamada <strong>Hotspot Wi-Fi bilgilerini ekle</strong>'ye dokun, o hotspot'un adını ve şifresini yaz ve paylaşımı yeniden başlat."
+        "a": "Diğer cihaz bir Android telefon veya tabletse Wi-Fi listesine gerek yok: orada Tether Link Utility'yi aç, <strong>Başka bir telefonun internetini kullan</strong>'a, sonra <strong>QR kodu tara</strong>'ya dokun ve kamerayı paylaşan cihazdaki koda tut. Wi-Fi'ye kendisi bağlanır. iPhone veya bilgisayarda paylaşan cihazın ekranını açık tut, diğer cihaza yaklaştır ve Wi-Fi listesini yenile ya da uygulamada gösterilen ad ve şifreyle ağı elle ekle. Hâlâ görünmüyor mu? O cihaz bu tür Wi-Fi'yi göremiyor. Paylaşan cihazda <strong>DURDUR</strong>'a dokun, cihazın ayarlarından kendi hotspot'unu aç, sonra uygulamada <strong>Hotspot Wi-Fi bilgilerini ekle</strong>'ye dokun, o hotspot'un adını ve şifresini yaz ve paylaşımı yeniden başlat."
       }
     ],
     "more": "13 sorunun tümü &rarr;",
@@ -305,5 +305,5 @@
   "closing": {
     "title": "iPhone ve Android'de ücretsiz kur"
   },
-  "ogImageAlt": "Tether Link Utility: Operatörün hotspot sınırlarını aş ve telefonunun mobil verisini paylaş"
+  "ogImageAlt": "Tether Link Utility: Operatörün hotspot sınırlarını aş ve telefonunun veya tabletinin mobil verisini paylaş"
 }

@@ -16,7 +16,7 @@ index:
     <h1>Android SOCKS5 Proxy Sunucusu Nedir, Nasıl Kullanılır?</h1>
     <div class="post-meta">25 Eylül 2026'da yayınlandı &middot; 28 Aralık 2026'da güncellendi</div>
 
-    <p>SOCKS5 proxy sunucusu genellikle bir bilgisayarda ya da veri merkezinde çalışır. Ancak bir Android telefonda da çalışabilir ve bu, telefonun mobil verisini aynı Wi-Fi ağındaki diğer cihazlarla paylaşmanın pratik bir yoludur. Bu rehberde SOCKS5'in ne olduğunu, neden bir telefonda çalıştırılabileceğini, Android'in yerel hotspot'uyla nasıl birlikte çalıştığını ve her cihaz türünün nasıl bağlanacağını anlatıyoruz. Hotspot kotasını aşmanın yolu: Tether Link Utility telefonunun mobil verisini yerel bir SOCKS5 proxy ile paylaşır. Root yok. Ek hotspot ücreti yok.</p>
+    <p>SOCKS5 proxy sunucusu genellikle bir bilgisayarda ya da veri merkezinde çalışır. Ancak bir Android telefon veya tablette de çalışabilir ve bu, o cihazın mobil verisini aynı Wi-Fi ağındaki diğer cihazlarla paylaşmanın pratik bir yoludur. Bu rehberde SOCKS5'in ne olduğunu, neden bir telefon veya tablette çalıştırılabileceğini, Android'in yerel hotspot'uyla nasıl birlikte çalıştığını ve her cihaz türünün nasıl bağlanacağını anlatıyoruz. Hotspot kotasını aşmanın yolu: Tether Link Utility telefonunun veya tabletinin mobil verisini yerel bir SOCKS5 proxy ile paylaşır. Root yok. Ek hotspot ücreti yok.</p>
 
     <h2>SOCKS5 nedir?</h2>
     <p>SOCKS5 genel amaçlı bir proxy protokolüdür. Bir istemci (tarayıcı, uygulama ya da sistem genelinde çalışan bir araç) proxy'ye bağlanır ve onun adına bir adrese bağlantı açmasını ister. Proxy bu bağlantıyı kurar ve veriyi iki yönde taşır. SOCKS5 her türlü TCP bağlantısıyla çalışır; ayrıca UDP ASSOCIATE adlı özellik sayesinde DNS ve QUIC gibi bazı yeni protokollerin kullandığı UDP'yi de destekler.</p>
@@ -24,22 +24,22 @@ index:
 
     <h2>Neden telefonda SOCKS5 proxy çalıştırılır?</h2>
     <ul>
-      <li><strong>Mobil veriyi diğer cihazlarla paylaşmak.</strong> Aynı Wi-Fi ağındaki dizüstü bilgisayar, tablet ya da ikinci bir telefon trafiğini proxy'ye gönderir; telefon da bunu mobil veri bağlantısı üzerinden iletir.</li>
+      <li><strong>Mobil veriyi diğer cihazlarla paylaşmak.</strong> Aynı Wi-Fi ağındaki dizüstü bilgisayar, tablet ya da ikinci bir telefon trafiğini proxy'ye gönderir; paylaşan cihaz da bunu mobil veri bağlantısı üzerinden iletir.</li>
       <li><strong>Birçok istemciyle uyumlu.</strong> Tarayıcılar, işletim sistemleri ve pek çok uygulama zaten SOCKS5'i destekler; masaüstünde çoğu zaman ek uygulama gerekmez.</li>
-      <li><strong>Her şey yerelde kalır.</strong> Proxy senin telefonunda çalışır. Trafik cihazından telefona, oradan mobil bağlantıyla internete gider; arada uzak bir sunucu yoktur.</li>
+      <li><strong>Her şey yerelde kalır.</strong> Proxy paylaşan cihazında çalışır. Trafik bağlanan cihazdan paylaşan cihaza, oradan mobil bağlantıyla internete gider; arada uzak bir sunucu yoktur.</li>
       <li><strong>Root gerekmez.</strong> Sıradan bir Android uygulaması SOCKS5 sunucusu çalıştırabilir.</li>
     </ul>
 
     <h2>LocalOnlyHotspot ile nasıl çalışır?</h2>
-    <p>Diğer cihazların telefona ulaşabileceği bir ağ gerekir. Tether Link Utility bunu Android'in <strong>LocalOnlyHotspot</strong> özelliğiyle (Android 8'den beri var) sağlar: sistem, adı ve şifresi otomatik üretilen bir Wi-Fi ağı oluşturur. LocalOnlyHotspot tek başına bağlı cihazlara telefona erişim verir ama internete erişim vermez. SOCKS5 proxy bu boşluğu doldurur: yerel Wi-Fi'deki cihazlar proxy'nin IP adresi ve portuna bağlanır, proxy de bağlantılarını telefonun mobil verisi üzerinden iletir.</p>
-    <p>Uygulamada <strong>PAYLAŞIMI BAŞLAT</strong>'a, sonra <strong>QR kodu göster</strong>'e dokun. Sayfada hem Wi-Fi bilgilerini hem de proxy adresini içeren tek bir QR kod çıkar; başka bir Android telefon onu tarar ve bağlanır. Bilgisayar ya da proxy ayarı olan TV için aynı ekrandaki <strong>Bilgisayar / elle kurulum</strong> satırı Wi-Fi adını, şifreyi ve iki değeri (IP adresi ve port) gösterir; <strong>Bilgisayar veya TV?</strong> listesinde Windows, Mac ve Linux için kurulum dosyası ya da betik bulunur. Ekran, cihaz bağlanana kadar kendiliğinden bekler.</p>
+    <p>Diğer cihazların paylaşan cihaza ulaşabileceği bir ağ gerekir. Tether Link Utility bunu Android'in <strong>LocalOnlyHotspot</strong> özelliğiyle (Android 8'den beri var) sağlar: sistem, adı ve şifresi otomatik üretilen bir Wi-Fi ağı oluşturur. LocalOnlyHotspot tek başına bağlı cihazlara paylaşan cihaza erişim verir ama internete erişim vermez. SOCKS5 proxy bu boşluğu doldurur: yerel Wi-Fi'deki cihazlar proxy'nin IP adresi ve portuna bağlanır, proxy de bağlantılarını paylaşan cihazın mobil verisi üzerinden iletir.</p>
+    <p>Uygulamada <strong>PAYLAŞIMI BAŞLAT</strong>'a, sonra <strong>QR kodu göster</strong>'e dokun. Sayfada hem Wi-Fi bilgilerini hem de proxy adresini içeren tek bir QR kod çıkar; başka bir Android telefon veya tablet onu tarar ve bağlanır. Bilgisayar ya da proxy ayarı olan TV için aynı ekrandaki <strong>Bilgisayar / elle kurulum</strong> satırı Wi-Fi adını, şifreyi ve iki değeri (IP adresi ve port) gösterir; <strong>Bilgisayar veya TV?</strong> listesinde Windows, Mac ve Linux için kurulum dosyası ya da betik bulunur. Ekran, cihaz bağlanana kadar kendiliğinden bekler.</p>
 
     <h2>İstemcileri bağlama</h2>
-    <p>Önce her istemci telefonun Wi-Fi ağına katılır. Ardından proxy'yi kullanması için ayarlanır:</p>
+    <p>Önce her bağlanan cihaz paylaşan cihazın Wi-Fi ağına katılır. Ardından proxy'yi kullanması için ayarlanır:</p>
     <ul>
-      <li><strong>Android:</strong> diğer telefona da Tether Link Utility'yi yükleyip QR kodu okut. Android 10 ve üstünde Wi-Fi ağına otomatik katılır, ardından Android'in VpnService özelliğiyle (uzak sunucu olmayan yerel bir VPN arayüzü) telefonun trafiğini proxy'ye yönlendirir. Ayrıntılar: <a href="/tr/blog/share-mobile-data-android-to-android-qr.html">QR Kod ile Android'den Android'e Mobil Veri Paylaşımı</a>.</li>
-      <li><strong>Windows:</strong> bilgisayarda internet hâlâ varken <a href="/downloads/TLU-Windows-Setup.cmd">kurulum dosyasını</a> indir, telefonun Wi-Fi'ına bağlan ve dosyaya çift tıkla. sing-box'ı senin için kurup çalıştırır; bilgisayardaki tüm uygulamalar, DNS dahil, telefonun internetini kullanır. Firefox ya da FoxyProxy de çalışır ama sadece o tarayıcı için. <a href="/tr/blog/socks5-proxy-setup-windows-macos-ios.html#windows">Windows adımları</a>.<!--video-hint:windows--></li>
-      <li><strong>macOS:</strong> Mac'te internet hâlâ varken <a href="/downloads/tlu-mac-tunnel.zip">betiğimizi</a> indir, telefonun Wi-Fi'ına bağlan ve Terminal'de çalıştır. sing-box'ı senin için kurup çalıştırır; tüm uygulamalar, DNS dahil, telefonun internetini kullanır. Sistem Ayarları'ndaki yerleşik proxy ayarı daha az uygulamayı kapsar. <a href="/tr/blog/socks5-proxy-setup-windows-macos-ios.html#macos">Mac adımları</a>.<!--video-hint:mac--></li>
+      <li><strong>Android:</strong> bağlanan telefon veya tablete de Tether Link Utility'yi yükleyip QR kodu okut. Android 10 ve üstünde Wi-Fi ağına otomatik katılır, ardından Android'in VpnService özelliğiyle (uzak sunucu olmayan yerel bir VPN arayüzü) bağlanan cihazın trafiğini proxy'ye yönlendirir. Ayrıntılar: <a href="/tr/blog/share-mobile-data-android-to-android-qr.html">QR Kod ile Android'den Android'e Mobil Veri Paylaşımı</a>.</li>
+      <li><strong>Windows:</strong> bilgisayarda internet hâlâ varken <a href="/downloads/TLU-Windows-Setup.cmd">kurulum dosyasını</a> indir, paylaşan cihazın Wi-Fi'ına bağlan ve dosyaya çift tıkla. sing-box'ı senin için kurup çalıştırır; bilgisayardaki tüm uygulamalar, DNS dahil, paylaşan cihazın internetini kullanır. Firefox ya da FoxyProxy de çalışır ama sadece o tarayıcı için. <a href="/tr/blog/socks5-proxy-setup-windows-macos-ios.html#windows">Windows adımları</a>.<!--video-hint:windows--></li>
+      <li><strong>macOS:</strong> Mac'te internet hâlâ varken <a href="/downloads/tlu-mac-tunnel.zip">betiğimizi</a> indir, paylaşan cihazın Wi-Fi'ına bağlan ve Terminal'de çalıştır. sing-box'ı senin için kurup çalıştırır; tüm uygulamalar, DNS dahil, paylaşan cihazın internetini kullanır. Sistem Ayarları'ndaki yerleşik proxy ayarı daha az uygulamayı kapsar. <a href="/tr/blog/socks5-proxy-setup-windows-macos-ios.html#macos">Mac adımları</a>.<!--video-hint:mac--></li>
       <li><strong>Linux:</strong> tüm uygulamalar için sing-box'ı TUN modunda çalıştır (bkz. <a href="/tr/blog/socks5-proxy-setup-windows-macos-ios.html#linux">Linux adımları</a>) ya da sadece o tarayıcı için SOCKS5 proxy'yi Firefox'ta ayarla.</li>
       <li><strong>iOS ve iPadOS:</strong> iOS'ta yerleşik bir SOCKS5 ayarı yoktur; Potatso (ücretsiz) veya Shadowrocket gibi SOCKS5 destekleyen bir uygulama kullan.</li>
     </ul>
@@ -47,17 +47,17 @@ index:
 
     <h2>Güvenlik notları</h2>
     <ul>
-      <li><strong>Yalnızca yerel ağ.</strong> Proxy, telefonun yerel hotspot ağında dinler. Ona yalnızca bu Wi-Fi ağına katılan cihazlar ulaşabilir; bu yüzden Wi-Fi şifresini (ve onu içeren QR kodu) yalnızca güvendiğin kişilerle paylaş.</li>
-      <li><strong>SOCKS5 şifreleme yapmaz.</strong> Protokol trafiği iletir ama şifrelemez. Telefonla cihazın arasındaki Wi-Fi bağlantısı hotspot'un WPA2 veya WPA3 güvenliğiyle korunur; telefondan sonrası ise kullandığın site ve uygulamaların sağladığı korumaya bağlıdır. HTTPS kullanan siteleri ve şifreli bağlantı kuran uygulamaları tercih et.</li>
+      <li><strong>Yalnızca yerel ağ.</strong> Proxy, paylaşan cihazın yerel hotspot ağında dinler. Ona yalnızca bu Wi-Fi ağına katılan cihazlar ulaşabilir; bu yüzden Wi-Fi şifresini (ve onu içeren QR kodu) yalnızca güvendiğin kişilerle paylaş.</li>
+      <li><strong>SOCKS5 şifreleme yapmaz.</strong> Protokol trafiği iletir ama şifrelemez. Paylaşan cihazla bağlanan cihaz arasındaki Wi-Fi bağlantısı hotspot'un WPA2 veya WPA3 güvenliğiyle korunur; paylaşan cihazdan sonrası ise kullandığın site ve uygulamaların sağladığı korumaya bağlıdır. HTTPS kullanan siteleri ve şifreli bağlantı kuran uygulamaları tercih et.</li>
       <li><strong>İşin bitince sunucuyu durdur.</strong> Durdurmak hotspot'u ve proxy'yi kapatır.</li>
     </ul>
 
     <h2>Sınırlar ve maliyet</h2>
-    <p>Tether Link Utility'nin ücretsiz sürümü aynı anda 1 bağlı cihaza izin verir ve reklam gösterir. Pro sürüm reklamsız olarak en fazla 5 cihaza izin verir. Bağlı cihazların kullandığı tüm veri telefonun mobil tarifesinden düşer ve operatörler kendi paylaşım kurallarını belirler; çok veri paylaşmadan önce tarifenin koşullarını kontrol et.</p>
+    <p>Tether Link Utility'nin ücretsiz sürümü aynı anda 1 bağlı cihaza izin verir ve reklam gösterir. Pro sürüm reklamsız olarak en fazla 5 cihaza izin verir. Bağlı cihazların kullandığı tüm veri paylaşan cihazın mobil tarifesinden düşer ve operatörler kendi paylaşım kurallarını belirler; çok veri paylaşmadan önce tarifenin koşullarını kontrol et.</p>
 
     <div class="cta-box">
       <h3>Tether Link Utility</h3>
-      <p>Operatörün hotspot sınırlarını aş. Telefonunun mobil verisini yerel bir SOCKS5 proxy üzerinden diğer cihazlarınla paylaşan bir uygulama. Root yok. Ek hotspot ücreti yok. <span class="cta-ios">iPhone (iOS) için de indirebilirsiniz.</span><br><a href="https://apps.apple.com/app/id6821497184" class="appstore-badge" aria-label="App Store'dan indir"><img src="/assets/badges/app-store-tr.svg" alt="App Store'dan indir" height="40" width="120"></a></p>
+      <p>Operatörün hotspot sınırlarını aş. Telefonunun veya tabletinin mobil verisini yerel bir SOCKS5 proxy üzerinden diğer cihazlarınla paylaşan bir uygulama. Root yok. Ek hotspot ücreti yok. <span class="cta-ios">iPhone (iOS) için de indirebilirsiniz.</span><br><a href="https://apps.apple.com/app/id6821497184" class="appstore-badge" aria-label="App Store'dan indir"><img src="/assets/badges/app-store-tr.svg" alt="App Store'dan indir" height="40" width="120"></a></p>
       <a class="cta-button" href="/tr/">Nasıl çalıştığını gör</a>
     </div>
 
