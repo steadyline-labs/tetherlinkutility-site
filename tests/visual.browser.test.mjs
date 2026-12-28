@@ -84,9 +84,12 @@ describe("visual snapshots in a browser", { skip }, () => {
     await page.goto(shot.path);
     await page.eval(`(async () => {
       const s = document.createElement('style'); s.textContent = ${JSON.stringify(FREEZE)}; document.head.appendChild(s);
-      for (const img of document.images) img.loading = 'eager';
+      for (const img of document.images) { img.loading = 'eager'; img.decoding = 'sync'; }
       await document.fonts.ready;
       await Promise.all([...document.images].map((img) => img.complete ? null : new Promise((r) => { img.onload = img.onerror = r; })));
+      // A loaded image can still be undecoded (decoding="async"): the screenshot then shows an
+      // empty box. Wait until every image is decoded and ready to paint.
+      await Promise.all([...document.images].map((img) => img.decode().catch(() => null)));
       ${shot.anchor ? `document.getElementById(${JSON.stringify(shot.anchor)}).scrollIntoView({ block: 'start' });` : "window.scrollTo(0, 0);"}
       document.activeElement && document.activeElement.blur && document.activeElement.blur();
       await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
