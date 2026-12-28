@@ -60,25 +60,28 @@
     "proDescription": "A partir de $3.99 por mês. O preço exato, na moeda local e com o plano anual, aparece no Google Play e na App Store e varia conforme o país e a plataforma."
   },
   "hero": {
-    "h1": "Contorne o limite da sua operadora em ",
-    "h1Accent": "todos os dispositivos.",
-    "body": "Sem root. Sem taxa de roteamento. O Tether Link Utility roda um proxy SOCKS5 local no seu iPhone ou celular Android e o compartilha pelo ponto de acesso Wi-Fi, para que seu computador, seu tablet ou outro celular possam usar seus dados móveis. Tudo funciona no seu dispositivo.",
+    "eyebrow": "Agora no iPhone",
+    "h1": "Contorne o limite de roteamento da sua operadora ",
+    "h1Accent": "pelo seu iPhone.",
+    "body": "Sem jailbreak. Sem taxa de roteamento. O Tether Link Utility roda um proxy SOCKS5 local no seu iPhone e o compartilha pelo Acesso Pessoal, para que seu computador, seu tablet ou outro celular usem os dados móveis do seu iPhone. Tudo funciona no seu iPhone.",
     "playLabel": "Disponível no Google Play",
     "playEyebrow": "DISPONÍVEL NO",
     "playWord": "Google Play",
     "iosLabel": "Baixar na App Store",
-    "trustNoRoot": "Sem root",
+    "trustNoRoot": "Sem jailbreak",
     "trust": [
-      "Instalação gratuita",
       "Sem conta",
       "Sem servidor remoto"
     ],
     "visual": {
-      "host": "Seu celular",
-      "devices": "Seus outros dispositivos"
+      "host": "Seu iPhone",
+      "online": "Online via iPhone",
+      "speed": "1,89 MB/s"
     },
-    "screenshot": "/app-screenshot-pt.png",
-    "screenshotAlt": "Tether Link Utility rodando em um celular: velocidade de download e upload em tempo real, estatísticas da sessão, 1 dispositivo conectado e host e porta SOCKS5"
+    "screenshot": "/iphone/hero-sharing-en.webp",
+    "screenshotAlt": "Tether Link Utility no iPhone: compartilhando, 1,89 MB/s de download, 144 KB/s de upload, 1 de 1 dispositivos conectados",
+    "androidLink": "Tem Android? Baixe no Google Play",
+    "screenshotBack": "/iphone/hero-qr-en.webp"
   },
   "how": {
     "title": "Conectado em quatro passos",

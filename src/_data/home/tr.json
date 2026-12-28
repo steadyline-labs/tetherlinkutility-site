@@ -61,25 +61,28 @@
     "proDescription": "Aylık 109,99 TL, yıllık 609,99 TL. Kesin fiyat Google Play ve App Store'da gösterilir, platforma göre değişebilir."
   },
   "hero": {
-    "h1": "Operatörün hotspot sınırlarını aş, ",
-    "h1Accent": "tüm cihazlarında.",
-    "body": "Root yok. Ek hotspot ücreti yok. Tether Link Utility, iPhone veya Android telefonunda yerel bir SOCKS5 proxy çalıştırır ve bunu Wi-Fi hotspot üzerinden paylaşır; böylece dizüstü bilgisayarın, tabletin veya başka bir telefon mobil verini kullanabilir. Her şey cihazında çalışır.",
+    "eyebrow": "Artık iPhone'da",
+    "h1": "Operatörün hotspot sınırını ",
+    "h1Accent": "iPhone'undan aş.",
+    "body": "Jailbreak yok. Ek hotspot ücreti yok. Tether Link Utility, iPhone'unda yerel bir SOCKS5 proxy çalıştırır ve bunu Kişisel Erişim Noktası üzerinden paylaşır; böylece dizüstü bilgisayarın, tabletin veya başka bir telefon iPhone'unun mobil verisini kullanır. Her şey iPhone'unda çalışır.",
     "playLabel": "Google Play'den Hemen İndir",
     "playEyebrow": "GOOGLE PLAY'DE",
     "playWord": "Hemen İndir",
     "iosLabel": "App Store'dan indir",
-    "trustNoRoot": "Root yok",
+    "trustNoRoot": "Jailbreak yok",
     "trust": [
-      "Kurulumu ücretsiz",
       "Hesap gerekmez",
       "Uzak sunucu yok"
     ],
     "visual": {
-      "host": "Telefonun",
-      "devices": "Diğer cihazların"
+      "host": "iPhone'un",
+      "online": "iPhone üzerinden çevrimiçi",
+      "speed": "1,51 MB/s"
     },
-    "screenshot": "/app-screenshot-tr.png",
-    "screenshotAlt": "Telefonda çalışan Tether Link Utility: anlık indirme ve yükleme hızı, oturum istatistikleri, 1 bağlı cihaz ve SOCKS5 host ile port bilgisi"
+    "screenshot": "/iphone/hero-sharing-tr.webp",
+    "screenshotAlt": "iPhone'da Tether Link Utility: paylaşım açık, 1,51 MB/s indirme, 132 KB/s yükleme, 1/1 cihaz bağlı",
+    "androidLink": "Android telefon mu? Google Play'den indir",
+    "screenshotBack": "/iphone/hero-qr-tr.webp"
   },
   "how": {
     "title": "Dört adımda bağlan",

@@ -59,25 +59,28 @@
     "proDescription": "From $3.99/month. Exact price, including local currency and yearly plan, is shown in Google Play and the App Store and varies by country and platform."
   },
   "hero": {
-    "h1": "Bypass carrier hotspot limits ",
-    "h1Accent": "on every device.",
-    "body": "No root. No tether fees. Tether Link Utility runs a local SOCKS5 proxy on your iPhone or Android phone and shares it over Wi-Fi hotspot, so your laptop, tablet or another phone can use your mobile data. Everything runs on your device.",
+    "eyebrow": "Now on iPhone",
+    "h1": "Bypass your carrier's hotspot limit ",
+    "h1Accent": "from your iPhone.",
+    "body": "No jailbreak. No tether fees. Tether Link Utility runs a local SOCKS5 proxy on your iPhone and shares it over Personal Hotspot, so your laptop, tablet or another phone uses your iPhone's mobile data. Everything runs on your iPhone.",
     "playLabel": "Get it on Google Play",
     "playEyebrow": "GET IT ON",
     "playWord": "Google Play",
     "iosLabel": "Download on the App Store",
-    "trustNoRoot": "No root",
+    "trustNoRoot": "No jailbreak",
     "trust": [
-      "Free to install",
       "No account",
       "No remote server"
     ],
     "visual": {
-      "host": "Your phone",
-      "devices": "Your other devices"
+      "host": "Your iPhone",
+      "online": "Online via iPhone",
+      "speed": "1.89 MB/s"
     },
-    "screenshot": "/app-screenshot.png",
-    "screenshotAlt": "Tether Link Utility running on a phone: live download and upload speed, session stats, 1 device connected and SOCKS5 host and port"
+    "screenshot": "/iphone/hero-sharing-en.webp",
+    "screenshotAlt": "Tether Link Utility on iPhone: sharing, 1.89 MB/s download, 144 KB/s upload, 1 of 1 devices connected",
+    "androidLink": "Android phone? Get it on Google Play",
+    "screenshotBack": "/iphone/hero-qr-en.webp"
   },
   "how": {
     "title": "Connected in four steps",

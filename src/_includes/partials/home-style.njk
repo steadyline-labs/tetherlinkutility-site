@@ -5,7 +5,7 @@
     /* ── Hero ────────────────────────────── */
     .hero {
       display: grid;
-      grid-template-columns: minmax(0, 1fr) 420px;
+      grid-template-columns: minmax(0, 1fr) 480px;
       gap: 40px;
       align-items: center;
       padding-top: clamp(56px, 8vw, 96px);
@@ -84,59 +84,33 @@
     .appstore-badge:hover { transform: translateY(-2px); }
     .appstore-badge img { display: block; height: 54px; width: auto; }
 
-    /* ── Hero visual: phone -> other devices ── */
+    /* ── Hero visual: real iPhone screenshots in iPhone frames ── */
+    .pill-iphone { gap: 7px; }
+    .pill-iphone-icon { flex-shrink: 0; }
+    .hero .appstore-badge img { height: 58px; }
+    .hero .hero-actions { display: flex; }
+    .hero-android { display: block; width: fit-content; margin-top: 14px; font-size: 15px; font-weight: 600; }
     .hero-visual { position: relative; display: flex; justify-content: center; }
-    .hero-visual::before {
+    .hv-iphones { position: relative; width: 480px; height: 600px; }
+    .hv-iphones::before {
       content: ""; position: absolute; left: 50%; top: 50%;
-      width: 500px; height: 500px; margin: -250px 0 0 -250px; border-radius: 50%;
-      background: radial-gradient(circle, rgba(232,98,42,0.16), rgba(232,98,42,0) 68%);
-      pointer-events: none;
+      width: 440px; height: 440px; margin: -220px 0 0 -220px; border-radius: 50%;
+      background: var(--peach); pointer-events: none;
     }
-    .hv-card {
-      --phone-w: 176px; --slot-h: 108px;
-      position: relative; width: 100%; max-width: 420px;
-      background: var(--surface); border: 1px solid var(--border); border-radius: 24px;
-      padding: 18px 22px 20px; box-shadow: var(--shadow-lg);
+    .hv-iphone { position: absolute; background: #1A1A2E; box-sizing: border-box; }
+    .hv-iphone-screen { overflow: hidden; height: 100%; background: #0F0F1A; }
+    .hv-iphone-screen img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; }
+    .hv-iphone-back { width: 230px; height: 452px; padding: 8px; border-radius: 40px; left: 40px; top: 70px; transform: rotate(-7deg); box-shadow: var(--shadow-sm); }
+    .hv-iphone-back .hv-iphone-screen { border-radius: 32px; }
+    .hv-iphone-front { width: 270px; height: 532px; padding: 10px; border-radius: 46px; left: 190px; top: 20px; box-shadow: var(--shadow-lg); }
+    .hv-iphone-front .hv-iphone-screen { border-radius: 36px; }
+    .hv-chip {
+      position: absolute; right: 0; bottom: 20px; display: inline-flex; align-items: center; gap: 8px;
+      background: var(--surface); border: 1px solid var(--border); border-radius: 14px; box-shadow: var(--shadow-sm);
+      padding: 9px 13px; font-size: 13px; font-weight: 600; color: var(--text); white-space: nowrap;
     }
-    .hv-top { display: flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 700; letter-spacing: 0.04em; color: var(--muted); }
-    .hv-live { width: 8px; height: 8px; border-radius: 50%; background: var(--success); box-shadow: 0 0 0 4px rgba(0,191,138,0.18); animation: hvPulse 2s ease-in-out infinite; }
-    .hv-port { margin-left: auto; color: var(--accent-text); background: var(--accent-soft); padding: 3px 9px; border-radius: 999px; }
-    .hv-stage {
-      display: grid; grid-template-columns: var(--phone-w) minmax(28px, 1fr) auto;
-      grid-template-rows: auto auto; align-items: stretch; margin-top: 16px;
-    }
-    .hv-phone {
-      grid-column: 1; grid-row: 1; align-self: center;
-      padding: 5px; border-radius: 26px; background: #1a1b22; line-height: 0;
-      box-shadow: 0 0 0 1px #2c2d38, 0 22px 40px -16px rgba(12,12,24,0.6);
-    }
-    .hv-screen { border-radius: 21px; overflow: hidden; }
-    .hv-screen img { display: block; width: 100%; height: auto; }
-    .hv-links { grid-column: 2; grid-row: 1; position: relative; }
-    .hv-links svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
-    .hv-links path { fill: none; vector-effect: non-scaling-stroke; stroke-linecap: round; }
-    .hv-links-base path { stroke: rgba(232,98,42,0.30); stroke-width: 4; }
-    .hv-links-flow path { stroke: var(--accent); stroke-width: 2.5; stroke-dasharray: 2 9; animation: hvFlow 0.9s linear infinite; }
-    .hv-devices { grid-column: 3; grid-row: 1; display: flex; flex-direction: column; justify-content: space-around; }
-    .hv-dev { height: var(--slot-h); display: flex; align-items: center; }
-    .hv-dev-art { position: relative; display: inline-flex; filter: drop-shadow(0 10px 14px rgba(60,35,15,0.18)); }
-    .hv-dev svg { display: block; height: auto; }
-    .hv-laptop { width: 124px; }
-    .hv-tablet { width: 74px; }
-    .hv-mobile { width: 46px; }
-    .hv-ok {
-      position: absolute; top: -6px; right: -8px; width: 22px; height: 22px; border-radius: 50%; border: 2px solid var(--surface);
-      background: var(--success) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 14'%3E%3Cpath d='M3.8 7.2l2.1 2.1 4.3-4.5' fill='none' stroke='%23fff' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat;
-    }
-    .hv-label { grid-row: 2; margin-top: 14px; font-size: 13px; font-weight: 600; color: var(--muted); line-height: 1.3; }
-    .hv-label-host { grid-column: 1; display: flex; align-items: center; justify-content: center; gap: 8px; color: var(--text); }
-    .hv-label-devices { grid-column: 2 / 4; text-align: right; }
-    .hv-bars { display: inline-flex; align-items: flex-end; gap: 3px; height: 14px; flex-shrink: 0; }
-    .hv-bars i { width: 4px; border-radius: 2px; background: var(--success); }
-    .hv-bars i:nth-child(1) { height: 30%; } .hv-bars i:nth-child(2) { height: 55%; }
-    .hv-bars i:nth-child(3) { height: 80%; } .hv-bars i:nth-child(4) { height: 100%; }
-    @keyframes hvPulse { 50% { box-shadow: 0 0 0 7px rgba(0,191,138,0.06); } }
-    @keyframes hvFlow { to { stroke-dashoffset: -11; } }
+    .hv-chip svg { color: var(--text); flex-shrink: 0; }
+    .hv-chip-speed { color: var(--success-text); font-weight: 700; }
 
     /* ── Sections ────────────────────────── */
     .section {
@@ -442,36 +416,29 @@
       .hero { grid-template-columns: 1fr; gap: 0; padding-top: 40px; }
       .hero-content { display: contents; }
       .hero-pills { order: 1; margin-bottom: 18px; }
-      .hero h1 { order: 2; margin-bottom: 20px; }
-      .hero-body { order: 3; margin-bottom: 24px; }
-      .hero-actions { order: 4; }
-      .hero-trust { order: 5; grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .hero-visual { order: 6; margin-top: 28px; }
+      .hero h1 { order: 2; margin-bottom: 20px; font-size: 38px; }
+      .hero-actions { order: 3; }
+      .hero .appstore-badge img { height: 54px; }
+      .hero-android { order: 4; }
+      .hero-visual { order: 5; margin-top: 24px; }
+      .hero-body { order: 6; margin-top: 24px; margin-bottom: 0; }
+      .hero-desktop { order: 7; }
+      .hero-trust { order: 8; grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .ios-soon-badge { display: none; }
-      .hero-visual::before { width: 340px; height: 340px; margin: -170px 0 0 -170px; }
-      .hv-card { --phone-w: 104px; --slot-h: 58px; max-width: 420px; padding: 12px 14px 14px; border-radius: 20px; }
-      .hv-stage { margin-top: 10px; }
-      .hv-phone {
-        height: 172px; overflow: hidden; padding: 3px 3px 0; border-radius: 16px 16px 0 0;
-        -webkit-mask-image: linear-gradient(#000 70%, transparent); mask-image: linear-gradient(#000 70%, transparent);
-      }
-      .hv-screen { border-radius: 13px 13px 0 0; }
-      .hv-laptop { width: 70px; }
-      .hv-tablet { width: 40px; }
-      .hv-mobile { width: 26px; }
-      .hv-ok { width: 16px; height: 16px; top: -5px; right: -6px; border-width: 1.5px; background-size: 12px; }
-      .hv-label { margin-top: 6px; font-size: 12px; white-space: nowrap; }
-      .hv-label-host { grid-column: 1 / 3; justify-content: flex-start; }
-      .hv-label-devices { grid-column: 3; }
-      .hv-stage { min-width: 0; }
-      .hv-label { min-width: 0; }
+      .hv-iphones { width: 350px; height: 470px; max-width: 100%; }
+      .hv-iphones::before { width: 330px; height: 330px; margin: -165px 0 0 -165px; }
+      .hv-iphone-back { width: 172px; height: 340px; padding: 6px; border-radius: 30px; left: 22px; top: 50px; }
+      .hv-iphone-back .hv-iphone-screen { border-radius: 24px; }
+      .hv-iphone-front { width: 210px; height: 414px; padding: 8px; border-radius: 36px; left: 120px; top: 10px; }
+      .hv-iphone-front .hv-iphone-screen { border-radius: 28px; }
+      .hv-chip { bottom: 6px; right: 0; font-size: 12px; padding: 7px 10px; gap: 6px; }
       .faq-wrap { grid-template-columns: 1fr; }
       .faq-wrap > *, .faq-wrap > h2 { grid-column: 1; grid-row: auto; position: static; }
     }
     @media (max-width: 360px) {
-      .hv-card { --phone-w: 90px; padding-left: 10px; padding-right: 10px; }
-      .hv-label { white-space: normal; }
-      .hero-visual::before { width: 280px; height: 280px; margin: -140px 0 0 -140px; }
+      .hv-iphones { width: 300px; height: 430px; }
+      .hv-iphone-back { left: 4px; }
+      .hv-iphone-front { left: 90px; }
     }
     @media (max-width: 640px) {
       .steps { grid-template-columns: 1fr; }

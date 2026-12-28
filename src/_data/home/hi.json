@@ -59,25 +59,28 @@
     "proDescription": "$3.99/माह से शुरू। लोकल करेंसी और सालाना प्लान सहित सटीक कीमत Google Play और App Store में दिखती है और देश व प्लेटफ़ॉर्म के हिसाब से अलग होती है।"
   },
   "hero": {
+    "eyebrow": "अब iPhone पर",
     "h1": "कैरियर की हॉटस्पॉट लिमिट बायपास करें, ",
-    "h1Accent": "हर डिवाइस पर।",
-    "body": "न root, न टेदरिंग शुल्क। Tether Link Utility आपके iPhone या Android फ़ोन पर एक लोकल SOCKS5 प्रॉक्सी चलाता है और उसे Wi-Fi हॉटस्पॉट पर शेयर करता है, ताकि आपका लैपटॉप, टैबलेट या दूसरा फ़ोन आपका मोबाइल डेटा इस्तेमाल कर सके। सब कुछ आपके डिवाइस पर चलता है।",
+    "h1Accent": "अपने iPhone से।",
+    "body": "न जेलब्रेक, न टेदरिंग शुल्क। Tether Link Utility आपके iPhone पर एक लोकल SOCKS5 प्रॉक्सी चलाता है और उसे पर्सनल हॉटस्पॉट पर शेयर करता है, ताकि आपका लैपटॉप, टैबलेट या दूसरा फ़ोन आपके iPhone का मोबाइल डेटा इस्तेमाल कर सके। सब कुछ आपके iPhone पर चलता है।",
     "playLabel": "Google Play पर पाएं",
     "playEyebrow": "यहां पाएं",
     "playWord": "Google Play",
     "iosLabel": "App Store से डाउनलोड करें",
-    "trustNoRoot": "रूट की ज़रूरत नहीं",
+    "trustNoRoot": "जेलब्रेक की ज़रूरत नहीं",
     "trust": [
-      "इंस्टॉल करना मुफ़्त",
       "कोई अकाउंट नहीं",
       "कोई रिमोट सर्वर नहीं"
     ],
     "visual": {
-      "host": "आपका फ़ोन",
-      "devices": "आपके दूसरे डिवाइस"
+      "host": "आपका iPhone",
+      "online": "iPhone के ज़रिए ऑनलाइन",
+      "speed": "1.89 MB/s"
     },
-    "screenshot": "/app-screenshot-hi.png",
-    "screenshotAlt": "फ़ोन पर चल रहा Tether Link Utility: लाइव डाउनलोड और अपलोड स्पीड, सेशन आंकड़े, 1 डिवाइस कनेक्टेड और SOCKS5 होस्ट व पोर्ट"
+    "screenshot": "/iphone/hero-sharing-en.webp",
+    "screenshotAlt": "iPhone पर Tether Link Utility: शेयरिंग चालू, 1.89 MB/s डाउनलोड, 144 KB/s अपलोड, 1 में से 1 डिवाइस कनेक्टेड",
+    "androidLink": "Android फ़ोन है? Google Play से पाएं",
+    "screenshotBack": "/iphone/hero-qr-en.webp"
   },
   "how": {
     "title": "चार स्टेप में कनेक्ट करें",
