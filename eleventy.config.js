@@ -222,6 +222,12 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("enhancePost", (content, o) => {
     // Code blocks scroll sideways on small screens: make them keyboard-focusable so they can be scrolled.
     let html = content.replace(/<pre(?=[\s>])(?![^>]*\btabindex=)/g, '<pre tabindex="0"');
+    // "Now on iPhone too" section (partials/iphone-section.njk): before the CTA box, or the related
+    // links, or the end of the article. Placed first, so the table of contents and the FAQ pick it up.
+    if (o.iphone) {
+      const anchor = [/(\s*)<div class="cta-box">/, /(\s*)<div class="related">/, /(\s*)<\/article>/].find((re) => re.test(html));
+      if (anchor) html = html.replace(anchor, (m) => `\n${o.iphone}${m}`);
+    }
     // How-to videos: <!--video:<device>--> becomes a click-to-load player (local poster, the
     // youtube-nocookie iframe only after a click), <!--video-hint:<device>--> a short link to it
     // in the setup guide. Labels come from i18n[lang].video.

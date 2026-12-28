@@ -5,8 +5,9 @@
 {%- set ogImageUrl = site.url + (lang | ogImage(slug)) -%}
 {%- set quickHtml = "" -%}{%- if quick -%}{%- set quickHtml -%}{% include "partials/quick-answer.njk" %}{%- endset -%}{%- endif -%}
 {%- set faqHtml = "" -%}{%- if faq -%}{%- set faqHtml -%}{% include "partials/faq.njk" %}{%- endset -%}{%- endif -%}
+{%- set iphoneHtml = "" -%}{%- if iphone -%}{%- set iphoneHtml -%}{% include "partials/iphone-section.njk" %}{%- endset -%}{%- endif -%}
 {%- set crumbHtml = "" -%}{%- if region and carrier -%}{%- set crumbHtml -%}{% include "partials/breadcrumb.njk" %}{%- endset -%}{%- endif -%}
-{%- set postHtml = content | enhancePost({ quick: quickHtml, faq: faqHtml, breadcrumb: crumbHtml, region: region, slug: slug, posts: collections["posts_" + lang], labels: t.post, help: t.help, video: t.video, lang: lang, prefix: t.prefix }) -%}
+{%- set postHtml = content | enhancePost({ iphone: iphoneHtml, quick: quickHtml, faq: faqHtml, breadcrumb: crumbHtml, region: region, slug: slug, posts: collections["posts_" + lang], labels: t.post, help: t.help, video: t.video, lang: lang, prefix: t.prefix }) -%}
 {%- set hasVideo = "video-facade" in postHtml -%}
 <!DOCTYPE html>
 <html lang="{{ t.hreflang or lang }}">

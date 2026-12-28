@@ -1,0 +1,27 @@
+{#- "Now on iPhone too" section of a how-to post. Texts: src/_data/iphoneGuide.json.
+    A post opts in with `iphone: share | computer | use` in its front matter. -#}
+{%- set g = iphoneGuide[lang] -%}
+{%- set v = iphone if g.heading[iphone] else "share" -%}
+    <section class="iphone-guide" id="iphone">
+      <span class="iphone-guide-eyebrow">{{ g.eyebrow }}</span>
+      <h2>{{ g.heading[v] }}</h2>
+      <p>{{ g.intro[v] | safe }}</p>
+{%- if v == "use" %}
+      <h3>{{ g.useTitle }}</h3>
+      <ol>
+{%- for s in g.use %}
+        <li>{{ s | safe }}</li>
+{%- endfor %}
+      </ol>
+{%- endif %}
+      <h3>{{ g.shareTitle }}</h3>
+      <ol>
+{%- for s in g.share %}
+        <li>{{ s | safe }}</li>
+{%- endfor %}
+        <li>{{ g.shareLast[v] | safe }}</li>
+      </ol>
+      <p>{{ g.plans | safe }}</p>
+      <p class="iphone-guide-note">{{ g.note }}</p>
+      <a href="{{ site.appStoreUrl }}" class="appstore-badge" aria-label="{{ g.badgeAlt }}"><img src="/assets/badges/app-store-{{ lang }}.svg" alt="{{ g.badgeAlt }}" height="40" width="120" loading="lazy"></a>
+    </section>
