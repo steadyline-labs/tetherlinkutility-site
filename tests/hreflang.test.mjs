@@ -181,3 +181,16 @@ test("sitemap alternates for every language version list the same set (reciproca
   }
   assert.deepEqual(bad, []);
 });
+
+test("on a blog post, the language menu opens the same post in every language that has it (translated slugs included)", () => {
+  const bad = [];
+  for (const { p, html } of pages) {
+    if (!/\/blog\/[^/]+\.html$/.test(p) || noindex(html)) continue;
+    const menu = (html.match(/<div class="lang-dropdown-menu"[\s\S]*?<\/div>/) || [""])[0];
+    const menuHrefs = new Set([...menu.matchAll(/href="([^"]+)"/g)].map((m) => m[1]));
+    for (const [code, href] of Object.entries(hreflangs(html))) {
+      if (code !== "x-default" && !menuHrefs.has(href)) bad.push(`${p}: menu lacks ${code} ${href}`);
+    }
+  }
+  assert.deepEqual(bad, []);
+});

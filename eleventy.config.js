@@ -94,6 +94,10 @@ export default function (eleventyConfig) {
     postAlternates((l) => collections[`posts_${l}`] || [], slug, translationKey)
   );
 
+  // The file name of a post's version in one language, from postAlternates (empty if none).
+  // Lets the language menu follow translated slugs tied by translationKey.
+  eleventyConfig.addFilter("altSlug", (alts, lang) => (alts || []).find((a) => a.lang === lang)?.slug || "");
+
   // Turns the few HTML entities used in titles back into plain text (for llms.txt).
   eleventyConfig.addFilter("plainText", (s) =>
     String(s).replace(/&amp;/g, "&").replace(/&#x27;|&#39;/g, "'").replace(/&quot;/g, '"')
