@@ -8,15 +8,15 @@ bypassGuide: true
 quick:
   checked: "Dic 2026"
   rows:
-    - { k: "Qué necesitas", v: "Un teléfono Android con datos móviles, una PC con Windows con Wi-Fi y puerto Ethernet, y un cable Ethernet." }
-    - { k: "Cómo", v: "Del teléfono a la PC por Wi-Fi, de la PC a la consola por cable." }
-    - { k: "Apps", v: "Tether Link Utility en el teléfono y en Windows." }
+    - { k: "Qué necesitas", v: "Un teléfono o tablet Android con datos móviles, una PC con Windows con Wi-Fi y puerto Ethernet, y un cable Ethernet." }
+    - { k: "Cómo", v: "Del dispositivo que comparte a la PC por Wi-Fi, de la PC a la consola por cable." }
+    - { k: "Apps", v: "Tether Link Utility en el dispositivo que comparte y en Windows." }
     - { k: "Datos", v: "Salen de tu plan móvil. La velocidad depende de la señal y del operador." }
 faq:
-  - { q: "¿Se pueden usar datos móviles en PS5 o Xbox?", a: "Sí. Una PC con Windows hace de puente: usa los datos del teléfono con Tether Link Utility y los comparte con la consola por cable Ethernet mediante la Conexión compartida a Internet de Windows." }
+  - { q: "¿Se pueden usar datos móviles en PS5 o Xbox?", a: "Sí. Una PC con Windows hace de puente: usa los datos del teléfono o tablet que comparte con Tether Link Utility y los comparte con la consola por cable Ethernet mediante la Conexión compartida a Internet de Windows." }
   - { q: "¿Por qué se usa una PC para la consola?", a: "Las consolas no tienen ajuste de proxy, así que de eso se encarga la PC. Funciona en cualquier dispositivo donde puedas configurar un proxy; para los que no tienen ese ajuste, una PC puede ser el puente." }
   - { q: "¿Qué datos de IP pongo en la consola?", a: "IP 192.168.137.50, máscara de subred 255.255.255.0, puerta de enlace 192.168.137.1 y DNS 192.168.137.1." }
-  - { q: "¿Sirve también para un smart TV?", a: "Sí, con un televisor que tenga puerto Ethernet y red manual: conéctalo a la PC con un cable e ingresa los mismos valores. Un televisor con ajuste de proxy puede conectarse directo al teléfono." }
+  - { q: "¿Sirve también para un smart TV?", a: "Sí, con un televisor que tenga puerto Ethernet y red manual: conéctalo a la PC con un cable e ingresa los mismos valores. Un televisor con ajuste de proxy puede conectarse directo al dispositivo que comparte." }
 sitemap:
   lastmod: "2026-12-28"
   changefreq: "monthly"
@@ -36,13 +36,13 @@ extraJsonLd: |2
       "step": [
         {
           "@type": "HowToStep",
-          "name": "Empieza a compartir en el teléfono",
-          "text": "Enciende el hotspot del teléfono, abre Tether Link Utility y toca START SHARING. Laptop / manual setup muestra la IP y el puerto; ten esa pantalla a mano."
+          "name": "Empieza a compartir en el teléfono o tablet",
+          "text": "Enciende el hotspot del dispositivo que comparte, abre Tether Link Utility y toca START SHARING. Laptop / manual setup muestra la IP y el puerto; ten esa pantalla a mano."
         },
         {
           "@type": "HowToStep",
           "name": "Conecta la PC con Windows",
-          "text": "En la PC, únete al hotspot del teléfono por Wi-Fi. Abre Tether Link Utility para Windows, escribe la IP y el puerto que muestra el teléfono y haz clic en Open tunnel en modo Whole computer. Cuando diga Tunnel open, la PC ya navega por tu teléfono.",
+          "text": "En la PC, únete al hotspot del dispositivo que comparte por Wi-Fi. Abre Tether Link Utility para Windows, escribe la IP y el puerto que muestra ese dispositivo y haz clic en Open tunnel en modo Whole computer. Cuando diga Tunnel open, la PC ya navega por el dispositivo que comparte.",
           "image": "https://tetherlinkutility.com/assets/blog/tether-link-utility-windows-tunnel-open.webp"
         },
         {
@@ -74,25 +74,25 @@ extraJsonLd: |2
     <h1>Datos móviles en PS5 y Xbox sin límites de hotspot (2026)</h1>
     <div class="post-meta">Publicado el 28 de diciembre de 2026 &middot; Actualizado el 28 de diciembre de 2026</div>
 
-    <p><strong>Respuesta corta:</strong> puedes usar datos móviles en PS5 y Xbox sin los límites de hotspot de tu operador si una PC con Windows hace de puente. Así compartes el internet del celular con tu Xbox o PlayStation: el teléfono comparte con Tether Link Utility, la PC se conecta con la app para Windows y la Conexión compartida a Internet de Windows la pasa a la consola por cable Ethernet.</p>
+    <p><strong>Respuesta corta:</strong> puedes usar datos móviles en PS5 y Xbox sin los límites de hotspot de tu operador si una PC con Windows hace de puente. Así compartes el internet del celular con tu Xbox o PlayStation: el teléfono o tablet comparte con Tether Link Utility, la PC se conecta con la app para Windows y la Conexión compartida a Internet de Windows la pasa a la consola por cable Ethernet.</p>
     <p>Funciona en cualquier dispositivo donde puedas configurar un proxy; para los que no tienen ese ajuste, una PC puede ser el puente. Ahí entran Xbox, PlayStation y muchos smart TV.</p>
 
     <h2>Antes de empezar</h2>
     <ul>
-      <li>Un teléfono Android con datos móviles y <a href="/es/">Tether Link Utility</a>.</li>
+      <li>Un teléfono o tablet Android con datos móviles y <a href="/es/">Tether Link Utility</a>.</li>
       <li>Una PC con Windows, con Wi-Fi y un puerto Ethernet libre.</li>
       <li><a href="/es/download/">Tether Link Utility para Windows</a>. Descárgalo mientras la PC aún tenga internet.</li>
       <li>Un cable Ethernet y tu consola o televisor.</li>
     </ul>
 
-    <h2>Empieza a compartir en el teléfono</h2>
-    <p>Enciende el hotspot del teléfono, abre Tether Link Utility y toca <strong>START SHARING</strong>. <strong>Laptop / manual setup</strong> muestra la IP y el puerto; ten esa pantalla a mano.</p>
+    <h2>Empieza a compartir en el teléfono o tablet</h2>
+    <p>Enciende el hotspot del dispositivo que comparte, abre Tether Link Utility y toca <strong>START SHARING</strong>. <strong>Laptop / manual setup</strong> muestra la IP y el puerto; ten esa pantalla a mano.</p>
 
     <h2>Conecta la PC con Windows</h2>
-    <p>En la PC, únete al hotspot del teléfono por Wi-Fi. Abre Tether Link Utility para Windows, escribe la IP y el puerto que muestra el teléfono y haz clic en <strong>Open tunnel</strong> en modo <strong>Whole computer</strong>. Cuando diga <strong>Tunnel open</strong>, la PC ya navega por tu teléfono.</p>
+    <p>En la PC, únete al hotspot del dispositivo que comparte por Wi-Fi. Abre Tether Link Utility para Windows, escribe la IP y el puerto que muestra ese dispositivo y haz clic en <strong>Open tunnel</strong> en modo <strong>Whole computer</strong>. Cuando diga <strong>Tunnel open</strong>, la PC ya navega por el dispositivo que comparte.</p>
     <figure class="diagram">
       <img src="/assets/blog/tether-link-utility-windows-tunnel-open.webp" alt="Tether Link Utility para Windows con el túnel abierto y los contadores de datos descargados y subidos" width="864" height="711" loading="lazy" decoding="async" />
-      <figcaption>Túnel abierto: la PC navega por el teléfono (pantalla en inglés).</figcaption>
+      <figcaption>Túnel abierto: la PC navega por el dispositivo que comparte (pantalla en inglés).</figcaption>
     </figure>
 
     <h2>Activa la conexión compartida a Internet</h2>
@@ -122,14 +122,14 @@ extraJsonLd: |2
 
     <h2>Revisiones rápidas</h2>
     <ul>
-      <li>Comprueba que el teléfono siga compartiendo y que la PC siga mostrando Tunnel open.</li>
+      <li>Comprueba que el dispositivo que comparte siga compartiendo y que la PC siga mostrando Tunnel open.</li>
       <li>Si cerraste y volviste a abrir el túnel, en Uso compartido desmarca la casilla, acepta y márcala de nuevo.</li>
       <li>Evita que la PC entre en suspensión mientras la consola está conectada.</li>
     </ul>
 
     <div class="cta-box">
       <h3>Tether Link Utility</h3>
-      <p>Sin los límites de hotspot de tu operador. Comparte los datos de tu celular con tu PC y deja que la PC los pase a tu consola.</p>
+      <p>Sin los límites de hotspot de tu operador. Comparte los datos de tu celular o tablet con tu PC y deja que la PC los pase a tu consola.</p>
       <a class="cta-button" href="/es/download/">Descargar la app para Windows</a>
     </div>
     <div class="related">

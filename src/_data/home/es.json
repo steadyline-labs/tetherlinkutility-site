@@ -26,19 +26,19 @@
     }
   ],
   "howTo": {
-    "name": "Cómo compartir los datos móviles de tu teléfono por Wi-Fi con Tether Link Utility",
+    "name": "Cómo compartir los datos móviles de tu teléfono o tablet por Wi-Fi con Tether Link Utility",
     "steps": [
       {
         "name": "Toca START SHARING",
-        "text": "El punto de acceso Wi-Fi se activa automáticamente y la app inicia un proxy SOCKS5 local en el teléfono. La primera vez, toca Allow y luego Aceptar en la ventana Solicitud de conexión del teléfono. En iPhone, activa antes Compartir Internet en Ajustes."
+        "text": "El punto de acceso Wi-Fi se activa automáticamente y la app inicia un proxy SOCKS5 local en este dispositivo. La primera vez, toca Allow y luego Aceptar en la ventana Solicitud de conexión del sistema. En iPhone, activa antes Compartir Internet en Ajustes."
       },
       {
         "name": "Toca Show QR code",
-        "text": "El teléfono que comparte muestra un solo código QR. Sin buscar redes Wi-Fi y sin escribir contraseñas. ¿El otro teléfono todavía no tiene la app? Toca No app on the other phone? Send it."
+        "text": "El dispositivo que comparte muestra un solo código QR. Sin buscar redes Wi-Fi y sin escribir contraseñas. ¿El otro dispositivo todavía no tiene la app? Toca No app on the other phone? Send it."
       },
       {
-        "name": "Escanéalo con el otro teléfono",
-        "text": "En el otro teléfono, abre Tether Link Utility, toca Use another phone's internet y luego Scan QR code. Computadora, o TV con ajustes de proxy: en el teléfono que comparte abre Laptop / manual setup, únete al Wi-Fi que aparece (puede decir \"Sin internet\"; es normal) y usa el archivo de instalación (Windows) o el script (Mac), o escribe el host y el puerto (Linux, iPhone con Potatso, TV con ajustes de proxy). La pantalla de la app espera sola hasta que el dispositivo se conecta. Funciona en cualquier dispositivo donde puedas configurar un proxy."
+        "name": "Escanéalo con el otro dispositivo",
+        "text": "En el otro teléfono o tablet, abre Tether Link Utility, toca Use another phone's internet y luego Scan QR code. Computadora, o TV con ajustes de proxy: en el dispositivo que comparte abre Laptop / manual setup, únete al Wi-Fi que aparece (puede decir \"Sin internet\"; es normal) y usa el archivo de instalación (Windows) o el script (Mac), o escribe el host y el puerto (Linux, iPhone con Potatso, TV con ajustes de proxy). La pantalla de la app espera sola hasta que el dispositivo se conecta. Funciona en cualquier dispositivo donde puedas configurar un proxy."
       },
       {
         "name": "Empieza a navegar",
@@ -47,7 +47,7 @@
     ]
   },
   "app": {
-    "description": "Supera los límites de punto de acceso de tu operador desde tu iPhone o teléfono Android. Comparte los datos móviles de tu teléfono con tus otros dispositivos por Wi-Fi mediante un proxy SOCKS5 local. Sin root, sin cuenta, sin servidor remoto.",
+    "description": "Supera los límites de punto de acceso de tu operador desde tu iPhone, o tu teléfono o tablet Android. Comparte los datos móviles de tu teléfono o tablet con tus otros dispositivos por Wi-Fi mediante un proxy SOCKS5 local. Sin root, sin cuenta, sin servidor remoto.",
     "featureList": [
       "Comparte datos móviles con computadoras, tablets y teléfonos por Wi-Fi",
       "La versión gratuita comparte tu conexión con 1 dispositivo a la vez, sin necesidad de root",
@@ -88,12 +88,12 @@
     "demoLink": "Ver la demo &#9656;",
     "before": {
       "title": "Antes de empezar",
-      "lead": "Necesitas al menos dos dispositivos: un teléfono comparte sus datos móviles y tus otros dispositivos se conectan a él.",
+      "lead": "Necesitas al menos dos dispositivos: uno con datos móviles (teléfono o tablet) los comparte y tus otros dispositivos se conectan a él.",
       "roles": [
         {
           "tag": "Comparte",
           "kind": "share",
-          "title": "Este teléfono",
+          "title": "Este dispositivo",
           "lines": [
             "Activa los datos móviles. Abre la app en <span class=\"app-ui\">Share mode</span>, toca <span class=\"app-ui\">START SHARING</span> y luego <span class=\"app-ui\">Show QR code</span>.",
             "<b>En iPhone:</b> primero activa <span class=\"app-ui\">Compartir Internet</span> en Ajustes (las apps de iOS no pueden hacerlo por ti) y luego toca <span class=\"app-ui\">START SHARING</span>. Añade una vez los datos Wi-Fi de tu hotspot para que el código QR permita a otros dispositivos unirse."
@@ -104,9 +104,9 @@
           "kind": "connect",
           "title": "Tus otros dispositivos",
           "lines": [
-            "<b>Teléfono Android:</b> ¿todavía no tiene la app? El teléfono que comparte te muestra cómo instalarla, incluso sin internet. Luego toca <span class=\"app-ui\">Use another phone's internet</span> y <span class=\"app-ui\">Scan QR code</span>.",
-            "<b>PC con Windows, Mac o Linux:</b> instala la app de escritorio gratuita con la <a href=\"#desktop\">guía de instalación</a> o usa los archivos de script anteriores en la <a href=\"/downloads/\">página de descargas</a>. Luego conéctate a la Wi-Fi que aparece en <span class=\"app-ui\">Laptop / manual setup</span> del teléfono que comparte.",
-            "<b>iPhone:</b> instala Tether Link Utility desde el App Store, toca <span class=\"app-ui\">Connect to another phone</span> y escanea el código QR del teléfono que comparte. Con una app SOCKS5 como Potatso, en cambio, únete al Wi-Fi que aparece y escribe los dos valores."
+            "<b>Teléfono o tablet Android:</b> ¿todavía no tiene la app? El dispositivo que comparte te muestra cómo instalarla, incluso sin internet. Luego toca <span class=\"app-ui\">Use another phone's internet</span> y <span class=\"app-ui\">Scan QR code</span>.",
+            "<b>PC con Windows, Mac o Linux:</b> instala la app de escritorio gratuita con la <a href=\"#desktop\">guía de instalación</a> o usa los archivos de script anteriores en la <a href=\"/downloads/\">página de descargas</a>. Luego conéctate a la Wi-Fi que aparece en <span class=\"app-ui\">Laptop / manual setup</span> del dispositivo que comparte.",
+            "<b>iPhone o iPad:</b> instala Tether Link Utility desde el App Store, toca <span class=\"app-ui\">Connect to another phone</span> y escanea el código QR del dispositivo que comparte. Con una app SOCKS5 como Potatso, en cambio, únete al Wi-Fi que aparece y escribe los dos valores."
           ]
         }
       ],
@@ -119,11 +119,11 @@
       },
       {
         "title": "Toca Show QR code",
-        "text": "Un solo código en el teléfono que comparte. Sin lista de Wi-Fi ni contraseña."
+        "text": "Un solo código en el dispositivo que comparte. Sin lista de Wi-Fi ni contraseña."
       },
       {
-        "title": "Escanéalo con el otro teléfono",
-        "text": "El otro teléfono escanea y se conecta. Una computadora, o una TV con ajustes de proxy, usa Laptop / manual setup: se une al Wi-Fi y escribe el host y el puerto."
+        "title": "Escanéalo con el otro dispositivo",
+        "text": "El otro dispositivo escanea y se conecta. Una computadora, o una TV con ajustes de proxy, usa Laptop / manual setup: se une al Wi-Fi y escribe el host y el puerto."
       },
       {
         "title": "Empieza a navegar",
@@ -133,11 +133,11 @@
     "cards": [
       {
         "title": "Totalmente local",
-        "text": "El proxy se ejecuta en tu teléfono. Sin cuenta y sin servidor remoto: el tráfico que enrutas nunca se envía a nuestros servidores ni el proxy lo registra. La versión gratuita muestra anuncios, y nuestro proveedor de anuncios puede recopilar identificadores del dispositivo. Consulta la <a href=\"/privacy.html#es\">Política de privacidad</a>."
+        "text": "El proxy se ejecuta en el dispositivo que comparte. Sin cuenta y sin servidor remoto: el tráfico que enrutas nunca se envía a nuestros servidores ni el proxy lo registra. La versión gratuita muestra anuncios, y nuestro proveedor de anuncios puede recopilar identificadores del dispositivo. Consulta la <a href=\"/privacy.html#es\">Política de privacidad</a>."
       },
       {
         "title": "Conexión automática entre Android",
-        "text": "Escanea el código QR con el otro teléfono Android; en la mayoría de los dispositivos, la red Wi-Fi y el proxy se conectan automáticamente."
+        "text": "Escanea el código QR con el otro teléfono o tablet Android; en la mayoría de los dispositivos, la red Wi-Fi y el proxy se conectan automáticamente."
       },
       {
         "title": "Avisos de cambio de IP",
@@ -179,7 +179,7 @@
   "platforms": {
     "label": "Plataformas",
     "title": "Funciona con lo que ya tienes",
-    "text": "PC con Windows, Mac y Linux: un solo archivo instala y ejecuta <strong>sing-box</strong> por ti, así todas las apps de la computadora usan el internet del teléfono, DNS incluido. En iPhone se usa la app Tether Link Utility del App Store, y también sirve cualquier app SOCKS5 como Potatso.",
+    "text": "PC con Windows, Mac y Linux: un solo archivo instala y ejecuta <strong>sing-box</strong> por ti, así todas las apps de la computadora usan el internet del dispositivo que comparte, DNS incluido. En iPhone se usa la app Tether Link Utility del App Store, y también sirve cualquier app SOCKS5 como Potatso.",
     "guideLink": "Guía de configuración completa &rarr;",
     "items": [
       {
@@ -248,7 +248,7 @@
     "items": [
       {
         "q": "¿Cómo funciona Tether Link Utility?",
-        "a": "Ejecuta un proxy SOCKS5 local en tu teléfono, con la API VpnService de Android, y lo comparte por el punto de acceso Wi-Fi del teléfono (sin cable USB). Tus otros dispositivos envían su tráfico a ese proxy y el teléfono lo reenvía por su conexión de datos móviles. No hay ningún servidor remoto de por medio. En iPhone el mismo proxy funciona mediante un túnel de paquetes Network Extension, y tú activas antes Compartir Internet en Ajustes, porque las apps de iOS no pueden activarlo."
+        "a": "Ejecuta un proxy SOCKS5 local en el dispositivo que comparte (en Android, con la API VpnService) y lo comparte por el punto de acceso Wi-Fi de ese dispositivo (sin cable USB). Tus otros dispositivos envían su tráfico a ese proxy y el dispositivo que comparte lo reenvía por su conexión de datos móviles. No hay ningún servidor remoto de por medio. En iPhone el mismo proxy funciona mediante un túnel de paquetes Network Extension, y tú activas antes Compartir Internet en Ajustes, porque las apps de iOS no pueden activarlo."
       },
       {
         "q": "¿Necesito acceso root?",
@@ -256,23 +256,23 @@
       },
       {
         "q": "¿Usa un servidor remoto?",
-        "a": "No. El tráfico del proxy va de tus dispositivos a tu teléfono y sale por tus datos móviles; no pasa por ningún servidor nuestro, ni se registra ni se almacena en él. La versión gratuita muestra anuncios de Google AdMob, y la app usa Firebase Analytics y Crashlytics, que recopilan identificadores del dispositivo y datos de uso y de fallos, como se explica en nuestra <a href=\"/privacy.html#es\">política de privacidad</a>."
+        "a": "No. El tráfico del proxy va de tus dispositivos al dispositivo que comparte y sale por tus datos móviles; no pasa por ningún servidor nuestro, ni se registra ni se almacena en él. La versión gratuita muestra anuncios de Google AdMob, y la app usa Firebase Analytics y Crashlytics, que recopilan identificadores del dispositivo y datos de uso y de fallos, como se explica en nuestra <a href=\"/privacy.html#es\">política de privacidad</a>."
       },
       {
         "q": "¿Puedo conectar una computadora con Windows o Mac?",
-        "a": "Sí. En Windows, descarga el <a href=\"/downloads/TLU-Windows-Setup.cmd\">archivo de instalación</a>; en una Mac, el <a href=\"/downloads/tlu-mac-tunnel.zip\">script</a>; en Linux, el <a href=\"/downloads/tlu-linux-tunnel.sh\">script para Linux</a>. Todos instalan y ejecutan sing-box por ti, así todas las apps de la computadora, DNS incluido, usan el internet del teléfono. Luego escribe la IP y el puerto que muestra la app. También hay opciones que cubren menos apps (Firefox, FoxyProxy, el ajuste de proxy de la Mac). <a href=\"/es/blog/socks5-proxy-setup-windows-macos-ios.html#windows\">Pasos por escrito</a>. <a class=\"video-hint\" href=\"/es/blog/socks5-proxy-setup-windows-macos-ios.html#windows-video\">▶︎ Ver el video para Windows (1:21, en inglés)</a> <a class=\"video-hint\" href=\"/es/blog/socks5-proxy-setup-windows-macos-ios.html#mac-video\">▶︎ Ver el video para Mac (1:19, en inglés)</a>"
+        "a": "Sí. En Windows, descarga el <a href=\"/downloads/TLU-Windows-Setup.cmd\">archivo de instalación</a>; en una Mac, el <a href=\"/downloads/tlu-mac-tunnel.zip\">script</a>; en Linux, el <a href=\"/downloads/tlu-linux-tunnel.sh\">script para Linux</a>. Todos instalan y ejecutan sing-box por ti, así todas las apps de la computadora, DNS incluido, usan el internet del dispositivo que comparte. Luego escribe la IP y el puerto que muestra la app. También hay opciones que cubren menos apps (Firefox, FoxyProxy, el ajuste de proxy de la Mac). <a href=\"/es/blog/socks5-proxy-setup-windows-macos-ios.html#windows\">Pasos por escrito</a>. <a class=\"video-hint\" href=\"/es/blog/socks5-proxy-setup-windows-macos-ios.html#windows-video\">▶︎ Ver el video para Windows (1:21, en inglés)</a> <a class=\"video-hint\" href=\"/es/blog/socks5-proxy-setup-windows-macos-ios.html#mac-video\">▶︎ Ver el video para Mac (1:19, en inglés)</a>"
       },
       {
         "q": "¿La configuración de proxy SOCKS5 protege todo mi tráfico?",
-        "a": "No del todo. La configuración SOCKS5 del navegador o del sistema solo redirige el tráfico de las apps que la respetan; las consultas DNS y otro tráfico en segundo plano pueden seguir saliendo por la conexión normal del punto de acceso. Para una cobertura completa, usa el <a href=\"/downloads/TLU-Windows-Setup.cmd\">archivo de instalación para Windows</a> o el <a href=\"/downloads/tlu-mac-tunnel.zip\">script para Mac</a>: ejecutan sing-box en modo TUN y envían todo el tráfico de la computadora, DNS incluido, por el teléfono. <a class=\"video-hint\" href=\"/es/blog/socks5-proxy-setup-windows-macos-ios.html#windows-video\">▶︎ Ver el video para Windows (1:21, en inglés)</a> <a class=\"video-hint\" href=\"/es/blog/socks5-proxy-setup-windows-macos-ios.html#mac-video\">▶︎ Ver el video para Mac (1:19, en inglés)</a>"
+        "a": "No del todo. La configuración SOCKS5 del navegador o del sistema solo redirige el tráfico de las apps que la respetan; las consultas DNS y otro tráfico en segundo plano pueden seguir saliendo por la conexión normal del punto de acceso. Para una cobertura completa, usa el <a href=\"/downloads/TLU-Windows-Setup.cmd\">archivo de instalación para Windows</a> o el <a href=\"/downloads/tlu-mac-tunnel.zip\">script para Mac</a>: ejecutan sing-box en modo TUN y envían todo el tráfico de la computadora, DNS incluido, por el dispositivo que comparte. <a class=\"video-hint\" href=\"/es/blog/socks5-proxy-setup-windows-macos-ios.html#windows-video\">▶︎ Ver el video para Windows (1:21, en inglés)</a> <a class=\"video-hint\" href=\"/es/blog/socks5-proxy-setup-windows-macos-ios.html#mac-video\">▶︎ Ver el video para Mac (1:19, en inglés)</a>"
       },
       {
         "q": "¿Funciona con iPhone?",
-        "a": "Sí. Tether Link Utility está en el App Store para iPhone. Instálala y comparte los datos móviles de tu iPhone o usa el internet de otro teléfono desde la app. Cualquier app SOCKS5, como Potatso o Shadowrocket, también se conecta al proxy, pero solo para el tráfico de esa app."
+        "a": "Sí. Tether Link Utility está en el App Store para iPhone. Instálala y comparte los datos móviles de tu iPhone o usa el internet de otro dispositivo desde la app. Cualquier app SOCKS5, como Potatso o Shadowrocket, también se conecta al proxy, pero solo para el tráfico de esa app."
       },
       {
         "q": "¿Cómo comparto los datos de mi iPhone con otros dispositivos?",
-        "a": "Activa Compartir Internet en Ajustes > Compartir Internet (las apps del iPhone no pueden activarlo), abre Tether Link Utility, toca START SHARING y luego Show QR code. Opcional: toca Add hotspot Wi-Fi details una vez, para que el código QR lleve el nombre y la contraseña de tu hotspot y los otros dispositivos se unan al escanearlo. El iPhone también puede ser el que se conecta: toca Connect to another phone y escanea el código QR que muestra el teléfono que comparte. Los datos de los dispositivos conectados siguen contando en tu plan, así que revisa las condiciones de tu operador."
+        "a": "Activa Compartir Internet en Ajustes > Compartir Internet (las apps del iPhone no pueden activarlo), abre Tether Link Utility, toca START SHARING y luego Show QR code. Opcional: toca Add hotspot Wi-Fi details una vez, para que el código QR lleve el nombre y la contraseña de tu hotspot y los otros dispositivos se unan al escanearlo. El iPhone también puede ser el que se conecta: toca Connect to another phone y escanea el código QR que muestra el dispositivo que comparte. Los datos de los dispositivos conectados siguen contando en tu plan, así que revisa las condiciones de tu operador."
       },
       {
         "q": "¿Cuántos dispositivos pueden conectarse a la vez?",
@@ -280,7 +280,7 @@
       },
       {
         "q": "¿Funciona con 5G y 4G/LTE?",
-        "a": "Sí, comparte la conexión de datos móviles que tenga activa tu teléfono en ese momento, sea cual sea la generación de red."
+        "a": "Sí, comparte la conexión de datos móviles que tenga activa el dispositivo que comparte en ese momento, sea cual sea la generación de red."
       },
       {
         "q": "¿Usa los datos de mi plan móvil?",
@@ -292,11 +292,11 @@
       },
       {
         "q": "¿Otros dispositivos pueden unirse a mi propio punto de acceso escaneando el código QR?",
-        "a": "Sí. Si activas tú mismo el punto de acceso del sistema de tu teléfono (Hotspot móvil en Android, Compartir Internet en iPhone), guarda su nombre de red y contraseña una vez con Add hotspot Wi-Fi details dentro de la app. Se guardan solo en tu dispositivo, la app no cambia la configuración de tu punto de acceso y los datos se añaden al código QR para que otros dispositivos se unan a la red automáticamente al escanearlo. En iPhone, la contraseña aparece en Ajustes &gt; Compartir Internet. Cuando la app de Android inicia su propio punto de acceso automáticamente, este paso no es necesario."
+        "a": "Sí. Si activas tú mismo el punto de acceso del sistema de tu dispositivo (Hotspot móvil en Android, Compartir Internet en iPhone), guarda su nombre de red y contraseña una vez con Add hotspot Wi-Fi details dentro de la app. Se guardan solo en tu dispositivo, la app no cambia la configuración de tu punto de acceso y los datos se añaden al código QR para que otros dispositivos se unan a la red automáticamente al escanearlo. En iPhone, la contraseña aparece en Ajustes &gt; Compartir Internet. Cuando la app de Android inicia su propio punto de acceso automáticamente, este paso no es necesario."
       },
       {
         "q": "El otro dispositivo no ve la red Wi-Fi. ¿Qué hago?",
-        "a": "En otro celular o tablet Android no hace falta la lista de Wi-Fi: abre Tether Link Utility allí, toca <strong>Use another phone's internet</strong>, luego <strong>Scan QR code</strong>, y apunta la cámara al código del celular que comparte. Se une al Wi-Fi solo. En un iPhone o una computadora, mantén encendida la pantalla del celular que comparte y acércalo, luego actualiza la lista de Wi-Fi, o agrega la red a mano con el nombre y la contraseña que muestra la app. ¿Sigue sin aparecer? Ese dispositivo no puede ver este tipo de Wi-Fi. En el celular que comparte, toca <strong>STOP</strong>, enciende el hotspot propio del celular en sus ajustes, luego toca <strong>Add hotspot Wi-Fi details</strong> en la app, escribe el nombre y la contraseña de ese hotspot y vuelve a compartir."
+        "a": "En otro celular o tablet Android no hace falta la lista de Wi-Fi: abre Tether Link Utility allí, toca <strong>Use another phone's internet</strong>, luego <strong>Scan QR code</strong>, y apunta la cámara al código del dispositivo que comparte. Se une al Wi-Fi solo. En un iPhone o una computadora, mantén encendida la pantalla del dispositivo que comparte y acércalo, luego actualiza la lista de Wi-Fi, o agrega la red a mano con el nombre y la contraseña que muestra la app. ¿Sigue sin aparecer? Ese dispositivo no puede ver este tipo de Wi-Fi. En el dispositivo que comparte, toca <strong>STOP</strong>, enciende su hotspot propio en los ajustes, luego toca <strong>Add hotspot Wi-Fi details</strong> en la app, escribe el nombre y la contraseña de ese hotspot y vuelve a compartir."
       }
     ],
     "more": "Las 13 preguntas &rarr;",
@@ -305,5 +305,5 @@
   "closing": {
     "title": "Instálala gratis en iPhone y Android"
   },
-  "ogImageAlt": "Tether Link Utility: supera los límites de punto de acceso de tu operador y comparte los datos de tu celular"
+  "ogImageAlt": "Tether Link Utility: supera los límites de punto de acceso de tu operador y comparte los datos de tu celular o tablet"
 }

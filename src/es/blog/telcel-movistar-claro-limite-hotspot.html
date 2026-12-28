@@ -14,7 +14,7 @@ quick:
     - { k: "Claro Colombia", v: "Planes pospago con una cantidad aparte de <b>datos para compartir</b> y un máximo de 10 conexiones en la zona Wi-Fi." }
     - { k: "La vía sin pagar más", v: "Proxy SOCKS5 local en lugar del hotspot integrado: Tether Link Utility, sin root." }
 faq:
-  - { q: "¿Puedo superar el límite del hotspot de Telcel?", a: "Puedes compartir los datos de tu celular con un proxy SOCKS5 local con Tether Link Utility en lugar del hotspot integrado. No necesita root. Los datos siguen saliendo de tu plan Telcel y sus condiciones siguen aplicando." }
+  - { q: "¿Puedo superar el límite del hotspot de Telcel?", a: "Puedes compartir los datos de tu celular o tablet con un proxy SOCKS5 local con Tether Link Utility en lugar del hotspot integrado. No necesita root. Los datos siguen saliendo de tu plan Telcel y sus condiciones siguen aplicando." }
   - { q: "¿Movistar México permite compartir datos?", a: "Según los términos que revisamos, en Datos Ilimitados la opción de compartir está desactivada desde la red, y para compartir se contrata el Módulo HotSpot. Revisa las condiciones de tu plan en la app Movistar Mx." }
   - { q: "¿Claro Colombia cuenta aparte los datos para compartir?", a: "En los planes pospago de octubre de 2026 sí hay una cantidad aparte de datos para compartir, que depende del plan. Revisa el detalle en la app Mi Claro." }
   - { q: "¿Necesito root o un plan especial?", a: "No. Tether Link Utility no necesita root y no tienes que cambiar de plan para configurarlo." }
@@ -32,7 +32,7 @@ llms:
     <h1>Telcel, Movistar y Claro: cómo superar el límite del hotspot (2026)</h1>
     <div class="post-meta">Publicado el 6 de noviembre de 2026 &middot; Actualizado el 28 de diciembre de 2026</div>
 
-    <p><strong>Respuesta corta:</strong> Cada operador cuenta distinto lo que compartes: en Telcel no encontramos una cuota aparte para compartir (sale de tus datos), en Movistar México el plan de Datos Ilimitados trae la opción de compartir desactivada desde la red y se contrata un Módulo HotSpot, y en Claro Colombia los planes pospago traen una cantidad aparte de datos para compartir. Para superar el límite, comparte los datos de tu celular con un proxy SOCKS5 local con Tether Link Utility: sin root, cualquier dispositivo, gratis para empezar. El uso sigue contando en tu plan.</p>
+    <p><strong>Respuesta corta:</strong> Cada operador cuenta distinto lo que compartes: en Telcel no encontramos una cuota aparte para compartir (sale de tus datos), en Movistar México el plan de Datos Ilimitados trae la opción de compartir desactivada desde la red y se contrata un Módulo HotSpot, y en Claro Colombia los planes pospago traen una cantidad aparte de datos para compartir. Para superar el límite, comparte los datos de tu celular o tablet con un proxy SOCKS5 local con Tether Link Utility: sin root, cualquier dispositivo, gratis para empezar. El uso sigue contando en tu plan.</p>
 
     <h2>Cómo cuenta cada operador lo que compartes</h2>
     <ul>
@@ -42,18 +42,18 @@ llms:
     </ul>
 
     <h2>Cómo Tether Link Utility supera el límite del hotspot</h2>
-    <p>Tether Link Utility ejecuta un proxy SOCKS5 local en tu celular y crea una red Wi-Fi para tus otros dispositivos. Una computadora, tablet u otro celular se conecta a esa red y envía su tráfico por el proxy, que usa la propia conexión de datos móviles de tu celular. Funciona con cualquier dispositivo que pueda usar un proxy SOCKS5, no necesita root y empezar es gratis.</p>
+    <p>Tether Link Utility ejecuta un proxy SOCKS5 local en tu celular o tablet y crea una red Wi-Fi para tus otros dispositivos. Una computadora, tablet u otro celular se conecta a esa red y envía su tráfico por el proxy, que usa la propia conexión de datos móviles del dispositivo que comparte. Funciona con cualquier dispositivo que pueda usar un proxy SOCKS5, no necesita root y empezar es gratis.</p>
 
-    <p>Funciona igual con cualquiera de los tres operadores porque usa la conexión de datos móviles de tu celular. Las condiciones de cada operador para compartir datos siguen aplicando, en especial las de Movistar México que se describen arriba.</p>
+    <p>Funciona igual con cualquiera de los tres operadores porque usa la conexión de datos móviles del dispositivo que comparte. Las condiciones de cada operador para compartir datos siguen aplicando, en especial las de Movistar México que se describen arriba.</p>
 
     <div class="callout">
-      <p><strong>Qué hace y qué no hace.</strong> No crea datos extra. Todo lo que usa el otro dispositivo sigue saliendo de tu plan móvil y las condiciones de tu operador para compartir datos siguen aplicando, así que revisa las de tu plan. Lo que cambia es cómo se comparten los datos: mediante un proxy local en tu celular en lugar de la función de hotspot integrada.</p>
+      <p><strong>Qué hace y qué no hace.</strong> No crea datos extra. Todo lo que usa el otro dispositivo sigue saliendo de tu plan móvil y las condiciones de tu operador para compartir datos siguen aplicando, así que revisa las de tu plan. Lo que cambia es cómo se comparten los datos: mediante un proxy local en el dispositivo que comparte en lugar de la función de hotspot integrada.</p>
     </div>
 
     <h2>Configúralo en 3 pasos</h2>
     <ol class="steps">
-      <li><strong>Instala la app y empieza a compartir</strong> Instala Tether Link Utility en el celular que tiene los datos móviles, ábrela y toca <strong>START SHARING</strong>.</li>
-      <li><strong>Conéctate al Wi-Fi del celular</strong> En la computadora, la tablet o el otro celular, instala primero lo que necesita (la guía de abajo lo explica) y luego conéctate a la red Wi-Fi que muestra la app, con la contraseña que aparece. Puede decir 'No internet'. Es normal.</li>
+      <li><strong>Instala la app y empieza a compartir</strong> Instala Tether Link Utility en el celular o tablet que tiene los datos móviles, ábrela y toca <strong>START SHARING</strong>.</li>
+      <li><strong>Conéctate al Wi-Fi del dispositivo que comparte</strong> En la computadora, la tablet o el otro celular, instala primero lo que necesita (la guía de abajo lo explica) y luego conéctate a la red Wi-Fi que muestra la app, con la contraseña que aparece. Puede decir 'No internet'. Es normal.</li>
       <li><strong>Escribe el host y el puerto SOCKS</strong> Escribe los dos valores que muestra la app. La guía paso a paso para Windows, Mac y iPhone está aquí: <a href="/es/blog/socks5-proxy-setup-windows-macos-ios.html">Configurar proxy SOCKS5 en Windows, macOS y iOS</a>.</li>
     </ol>
 
@@ -71,7 +71,7 @@ llms:
 
     <div class="cta-box">
       <h3>Tether Link Utility</h3>
-      <p>Supera los límites de punto de acceso de tu operador. Una app que comparte los datos móviles de tu celular con tus otros dispositivos a través de un proxy SOCKS5 local. Sin root. Sin cargos por compartir internet. <span class="cta-ios">También disponible para iPhone (iOS).</span><br><a href="https://apps.apple.com/app/id6821497184" class="appstore-badge" aria-label="Descargar en el App Store"><img src="/assets/badges/app-store-es.svg" alt="Descargar en el App Store" height="40" width="120"></a></p>
+      <p>Supera los límites de punto de acceso de tu operador. Una app que comparte los datos móviles de tu celular o tablet con tus otros dispositivos a través de un proxy SOCKS5 local. Sin root. Sin cargos por compartir internet. <span class="cta-ios">También disponible para iPhone (iOS).</span><br><a href="https://apps.apple.com/app/id6821497184" class="appstore-badge" aria-label="Descargar en el App Store"><img src="/assets/badges/app-store-es.svg" alt="Descargar en el App Store" height="40" width="120"></a></p>
       <a class="cta-button" href="/es/">Mira cómo funciona</a>
     </div>
 

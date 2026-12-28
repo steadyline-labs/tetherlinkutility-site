@@ -11,13 +11,13 @@ sitemap:
   priority: "0.7"
 index:
   order: 2
-  excerpt: "Cómo funciona un proxy SOCKS5 que corre en un celular Android, qué papel tiene el hotspot local del sistema y cómo conectar Windows, macOS, iOS y Android."
+  excerpt: "Cómo funciona un proxy SOCKS5 que corre en un celular o tablet Android, qué papel tiene el hotspot local del sistema y cómo conectar Windows, macOS, iOS y Android."
 ---
     <div class="page-eyebrow">Blog</div>
     <h1>Servidor proxy SOCKS5 en Android: qué es y cómo usarlo</h1>
     <div class="post-meta">Publicado el 27 de septiembre de 2026 &middot; Actualizado el 28 de diciembre de 2026</div>
 
-    <p>Un servidor proxy SOCKS5 normalmente corre en una computadora o en un centro de datos. También puede correr en un celular Android, y resulta ser una forma práctica de compartir los datos móviles del celular con otros dispositivos en la misma red Wi-Fi. Esta guía explica qué es SOCKS5, por qué tiene sentido usarlo en un celular, cómo funciona junto con el hotspot local de Android y cómo conectar cada tipo de dispositivo. Para esquivar el tope de tu punto de acceso, Tether Link Utility comparte los datos móviles de tu celular por un proxy SOCKS5 local. Sin root. Sin cargos por compartir internet.</p>
+    <p>Un servidor proxy SOCKS5 normalmente corre en una computadora o en un centro de datos. También puede correr en un celular o tablet Android, y resulta ser una forma práctica de compartir sus datos móviles con otros dispositivos en la misma red Wi-Fi. Esta guía explica qué es SOCKS5, por qué tiene sentido usarlo en un dispositivo móvil, cómo funciona junto con el hotspot local de Android y cómo conectar cada tipo de dispositivo. Para esquivar el tope de tu punto de acceso, Tether Link Utility comparte los datos móviles de tu celular o tablet por un proxy SOCKS5 local. Sin root. Sin cargos por compartir internet.</p>
 
     <h2>¿Qué es SOCKS5?</h2>
     <p>SOCKS5 es un protocolo de proxy de uso general. Un cliente (un navegador, una app o una herramienta del sistema) se conecta al proxy y le pide que abra una conexión hacia alguna dirección en su nombre. El proxy abre esa conexión y pasa los datos de un lado a otro. SOCKS5 sirve para cualquier conexión TCP y también admite UDP mediante una función llamada UDP ASSOCIATE, que usan el DNS y algunos protocolos más nuevos como QUIC.</p>
@@ -25,22 +25,22 @@ index:
 
     <h2>¿Por qué usar un proxy SOCKS5 en el celular?</h2>
     <ul>
-      <li><strong>Compartir datos móviles con otros dispositivos.</strong> Una computadora, una tablet u otro celular en la misma red Wi-Fi puede enviar su tráfico al proxy, y el celular lo reenvía por su conexión de datos móviles.</li>
+      <li><strong>Compartir datos móviles con otros dispositivos.</strong> Una computadora, una tablet u otro celular en la misma red Wi-Fi puede enviar su tráfico al proxy, y el dispositivo que comparte lo reenvía por su conexión de datos móviles.</li>
       <li><strong>Funciona con muchos clientes.</strong> Los navegadores, los sistemas operativos y muchas apps ya admiten SOCKS5, así que en las computadoras muchas veces no hace falta instalar nada.</li>
-      <li><strong>Todo se queda en local.</strong> El proxy corre en tu celular. El tráfico va de tu dispositivo al celular y sale por su conexión móvil, sin un servidor remoto de por medio.</li>
+      <li><strong>Todo se queda en local.</strong> El proxy corre en el dispositivo que comparte. El tráfico va del dispositivo que se conecta al que comparte y sale por su conexión móvil, sin un servidor remoto de por medio.</li>
       <li><strong>No necesita root.</strong> Una app normal de Android puede ejecutar un servidor SOCKS5.</li>
     </ul>
 
     <h2>Cómo funciona con LocalOnlyHotspot</h2>
-    <p>Los otros dispositivos necesitan una ruta de red hacia el celular. Tether Link Utility la obtiene con la función <strong>LocalOnlyHotspot</strong> de Android (disponible desde Android 8): el sistema crea una red Wi-Fi con un nombre y una contraseña generados automáticamente. Por sí solo, un LocalOnlyHotspot da acceso al celular pero no a internet. El proxy SOCKS5 completa esa parte: los dispositivos en el Wi-Fi local se conectan a la IP y el puerto del proxy, y el proxy reenvía sus conexiones por los datos móviles del celular.</p>
-    <p>En la app, toca <strong>START SHARING</strong> y luego <strong>Show QR code</strong>. La hoja muestra un solo código QR con los datos del Wi-Fi y la dirección del proxy; otro celular Android lo escanea y se conecta. Para una computadora, o una TV con ajustes de proxy, la fila <strong>Laptop / manual setup</strong> de la misma pantalla muestra el nombre y la contraseña del Wi-Fi y los dos valores (dirección IP y puerto), y la lista <strong>Laptop or TV?</strong> trae el archivo de instalación o el script para Windows, Mac y Linux. La pantalla espera sola hasta que el dispositivo se conecta.</p>
+    <p>Los otros dispositivos necesitan una ruta de red hacia el dispositivo que comparte. Tether Link Utility la obtiene con la función <strong>LocalOnlyHotspot</strong> de Android (disponible desde Android 8): el sistema crea una red Wi-Fi con un nombre y una contraseña generados automáticamente. Por sí solo, un LocalOnlyHotspot da acceso a ese dispositivo pero no a internet. El proxy SOCKS5 completa esa parte: los dispositivos en el Wi-Fi local se conectan a la IP y el puerto del proxy, y el proxy reenvía sus conexiones por los datos móviles del dispositivo que comparte.</p>
+    <p>En la app, toca <strong>START SHARING</strong> y luego <strong>Show QR code</strong>. La hoja muestra un solo código QR con los datos del Wi-Fi y la dirección del proxy; otro celular o tablet Android lo escanea y se conecta. Para una computadora, o una TV con ajustes de proxy, la fila <strong>Laptop / manual setup</strong> de la misma pantalla muestra el nombre y la contraseña del Wi-Fi y los dos valores (dirección IP y puerto), y la lista <strong>Laptop or TV?</strong> trae el archivo de instalación o el script para Windows, Mac y Linux. La pantalla espera sola hasta que el dispositivo se conecta.</p>
 
     <h2>Cómo conectar los clientes</h2>
-    <p>Primero, cada cliente se une a la red Wi-Fi del celular. Después hay que indicarle que use el proxy:</p>
+    <p>Primero, cada cliente se une a la red Wi-Fi del dispositivo que comparte. Después hay que indicarle que use el proxy:</p>
     <ul>
-      <li><strong>Android:</strong> instala Tether Link Utility también en el otro celular y escanea el código QR. En Android 10 y posteriores se une al Wi-Fi automáticamente y luego envía el tráfico del celular por el proxy con VpnService de Android (una interfaz VPN local, sin servidor remoto). Mira <a href="/es/blog/share-mobile-data-android-to-android-qr.html">Compartir datos de Android a Android con código QR</a>.</li>
-      <li><strong>Windows:</strong> descarga el <a href="/downloads/TLU-Windows-Setup.cmd">archivo de instalación</a> mientras la PC todavía tiene internet, únete al Wi-Fi del celular y haz doble clic en él. Instala y ejecuta sing-box por ti, así todas las apps de la PC, DNS incluido, usan el internet del teléfono. Firefox o FoxyProxy también funcionan, solo para ese navegador. <a href="/es/blog/socks5-proxy-setup-windows-macos-ios.html#windows">Pasos para Windows</a>.<!--video-hint:windows--></li>
-      <li><strong>macOS:</strong> descarga <a href="/downloads/tlu-mac-tunnel.zip">nuestro script</a> mientras la Mac todavía tiene internet, únete al Wi-Fi del celular y ejecútalo en Terminal. Instala y ejecuta sing-box por ti, así todas las apps, DNS incluido, usan el internet del teléfono. El ajuste de proxy integrado en Ajustes del Sistema cubre menos apps. <a href="/es/blog/socks5-proxy-setup-windows-macos-ios.html#macos">Pasos para Mac</a>.<!--video-hint:mac--></li>
+      <li><strong>Android:</strong> instala Tether Link Utility también en el otro celular o tablet y escanea el código QR. En Android 10 y posteriores se une al Wi-Fi automáticamente y luego envía su tráfico por el proxy con VpnService de Android (una interfaz VPN local, sin servidor remoto). Mira <a href="/es/blog/share-mobile-data-android-to-android-qr.html">Compartir datos de Android a Android con código QR</a>.</li>
+      <li><strong>Windows:</strong> descarga el <a href="/downloads/TLU-Windows-Setup.cmd">archivo de instalación</a> mientras la PC todavía tiene internet, únete al Wi-Fi del dispositivo que comparte y haz doble clic en él. Instala y ejecuta sing-box por ti, así todas las apps de la PC, DNS incluido, usan el internet del dispositivo que comparte. Firefox o FoxyProxy también funcionan, solo para ese navegador. <a href="/es/blog/socks5-proxy-setup-windows-macos-ios.html#windows">Pasos para Windows</a>.<!--video-hint:windows--></li>
+      <li><strong>macOS:</strong> descarga <a href="/downloads/tlu-mac-tunnel.zip">nuestro script</a> mientras la Mac todavía tiene internet, únete al Wi-Fi del dispositivo que comparte y ejecútalo en Terminal. Instala y ejecuta sing-box por ti, así todas las apps, DNS incluido, usan el internet del dispositivo que comparte. El ajuste de proxy integrado en Ajustes del Sistema cubre menos apps. <a href="/es/blog/socks5-proxy-setup-windows-macos-ios.html#macos">Pasos para Mac</a>.<!--video-hint:mac--></li>
       <li><strong>Linux:</strong> ejecuta sing-box en modo TUN para todas las apps (ver los <a href="/es/blog/socks5-proxy-setup-windows-macos-ios.html#linux">pasos para Linux</a>), o configura el proxy SOCKS5 en Firefox solo para ese navegador.</li>
       <li><strong>iOS y iPadOS:</strong> iOS no tiene un ajuste SOCKS5 integrado, así que usa una app que admita proxies SOCKS5, como Potatso (gratis) o Shadowrocket.</li>
     </ul>
@@ -48,17 +48,17 @@ index:
 
     <h2>Notas de seguridad</h2>
     <ul>
-      <li><strong>Solo red local.</strong> El proxy escucha en la red del hotspot local del celular. Solo los dispositivos que se unieron a ese Wi-Fi pueden llegar a él, así que comparte la contraseña del Wi-Fi (y el código QR, que la incluye) solo con personas de confianza.</li>
-      <li><strong>SOCKS5 no cifra.</strong> El protocolo reenvía el tráfico pero no lo cifra. El enlace Wi-Fi entre tu dispositivo y el celular está protegido por la seguridad WPA2 o WPA3 del hotspot, y más allá del celular tu tráfico está tan protegido como lo hagan los sitios y apps que usas. Prefiere sitios HTTPS y apps con conexiones cifradas.</li>
+      <li><strong>Solo red local.</strong> El proxy escucha en la red del hotspot local del dispositivo que comparte. Solo los dispositivos que se unieron a ese Wi-Fi pueden llegar a él, así que comparte la contraseña del Wi-Fi (y el código QR, que la incluye) solo con personas de confianza.</li>
+      <li><strong>SOCKS5 no cifra.</strong> El protocolo reenvía el tráfico pero no lo cifra. El enlace Wi-Fi entre los dos dispositivos está protegido por la seguridad WPA2 o WPA3 del hotspot, y más allá del dispositivo que comparte tu tráfico está tan protegido como lo hagan los sitios y apps que usas. Prefiere sitios HTTPS y apps con conexiones cifradas.</li>
       <li><strong>Detén el servidor cuando termines.</strong> Al detenerlo se cierran el hotspot y el proxy.</li>
     </ul>
 
     <h2>Límites y costos</h2>
-    <p>La versión gratuita de Tether Link Utility permite 1 dispositivo conectado a la vez y muestra anuncios. Pro permite hasta 5 dispositivos, sin anuncios. Todos los datos que usan los dispositivos conectados salen del plan móvil del celular y cuentan para él, y cada operador define sus propias reglas para compartir internet, así que revisa las condiciones de tu plan antes de compartir muchos datos.</p>
+    <p>La versión gratuita de Tether Link Utility permite 1 dispositivo conectado a la vez y muestra anuncios. Pro permite hasta 5 dispositivos, sin anuncios. Todos los datos que usan los dispositivos conectados salen del plan móvil del dispositivo que comparte y cuentan para él, y cada operador define sus propias reglas para compartir internet, así que revisa las condiciones de tu plan antes de compartir muchos datos.</p>
 
     <div class="cta-box">
       <h3>Tether Link Utility</h3>
-      <p>Supera los límites de punto de acceso de tu operador. Una app que comparte los datos móviles de tu celular con tus otros dispositivos a través de un proxy SOCKS5 local. Sin root. Sin cargos por compartir internet. <span class="cta-ios">También disponible para iPhone (iOS).</span><br><a href="https://apps.apple.com/app/id6821497184" class="appstore-badge" aria-label="Descargar en el App Store"><img src="/assets/badges/app-store-es.svg" alt="Descargar en el App Store" height="40" width="120"></a></p>
+      <p>Supera los límites de punto de acceso de tu operador. Una app que comparte los datos móviles de tu celular o tablet con tus otros dispositivos a través de un proxy SOCKS5 local. Sin root. Sin cargos por compartir internet. <span class="cta-ios">También disponible para iPhone (iOS).</span><br><a href="https://apps.apple.com/app/id6821497184" class="appstore-badge" aria-label="Descargar en el App Store"><img src="/assets/badges/app-store-es.svg" alt="Descargar en el App Store" height="40" width="120"></a></p>
       <a class="cta-button" href="/es/">Mira cómo funciona</a>
     </div>
 
