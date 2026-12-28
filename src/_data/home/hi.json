@@ -75,10 +75,10 @@
     "visual": {
       "host": "आपका iPhone",
       "online": "iPhone के ज़रिए ऑनलाइन",
-      "speed": "1.89 MB/s"
+      "devices": "1 डिवाइस"
     },
     "screenshot": "/iphone/hero-sharing-en.webp",
-    "screenshotAlt": "iPhone पर Tether Link Utility: शेयरिंग चालू, 1.89 MB/s डाउनलोड, 144 KB/s अपलोड, 1 में से 1 डिवाइस कनेक्टेड",
+    "screenshotAlt": "iPhone पर Tether Link Utility: शेयरिंग चालू, 1 में से 1 डिवाइस कनेक्टेड",
     "androidLink": "Android फ़ोन है? Google Play से पाएं",
     "screenshotBack": "/iphone/hero-qr-en.webp"
   },

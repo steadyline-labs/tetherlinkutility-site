@@ -20,6 +20,11 @@ for (const lang of LANGS) {
     assert.ok(links(html).some((a) => a.href === `${site.playUrl}&referrer=${encodeURIComponent(`utm_source=tetherlinkutility.com&utm_medium=home&utm_campaign=home&utm_content=${lang}`)}`), "Play link with referrer");
   });
 
+  test(`home ${prefix(lang)}: hero shows no speed figure`, () => {
+    const hero = read(prefix(lang)).match(/<section class="hero[\s\S]*?<\/section>/)[0];
+    assert.doesNotMatch(hero, /\d\s*(&nbsp;)?([KMG]bps|[KMG]B\/s|mbit)/i);
+  });
+
   test(`home ${prefix(lang)}: footer and FAQ link to ${prefix(lang)}help.html`, () => {
     const help = links(read(prefix(lang))).filter((a) => a.href === `${prefix(lang)}help.html`);
     assert.ok(help.some((a) => a.text === i18n[lang].help.link), "footer link text");

@@ -77,10 +77,10 @@
     "visual": {
       "host": "iPhone'un",
       "online": "iPhone üzerinden çevrimiçi",
-      "speed": "1,51 MB/s"
+      "devices": "1 cihaz"
     },
     "screenshot": "/iphone/hero-sharing-tr.webp",
-    "screenshotAlt": "iPhone'da Tether Link Utility: paylaşım açık, 1,51 MB/s indirme, 132 KB/s yükleme, 1/1 cihaz bağlı",
+    "screenshotAlt": "iPhone'da Tether Link Utility: paylaşım açık, 1/1 cihaz bağlı",
     "androidLink": "Android telefon mu? Google Play'den indir",
     "screenshotBack": "/iphone/hero-qr-tr.webp"
   },

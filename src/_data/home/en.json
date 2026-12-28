@@ -75,10 +75,10 @@
     "visual": {
       "host": "Your iPhone",
       "online": "Online via iPhone",
-      "speed": "1.89 MB/s"
+      "devices": "1 device"
     },
     "screenshot": "/iphone/hero-sharing-en.webp",
-    "screenshotAlt": "Tether Link Utility on iPhone: sharing, 1.89 MB/s download, 144 KB/s upload, 1 of 1 devices connected",
+    "screenshotAlt": "Tether Link Utility on iPhone: sharing, 1 of 1 devices connected",
     "androidLink": "Android phone? Get it on Google Play",
     "screenshotBack": "/iphone/hero-qr-en.webp"
   },
