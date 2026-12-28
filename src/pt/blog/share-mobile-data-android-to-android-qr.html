@@ -11,47 +11,47 @@ sitemap:
   priority: "0.7"
 index:
   order: 1
-  excerpt: "Como um segundo celular Android usa os dados móveis do primeiro escaneando um QR Code: o que você precisa, os passos em cada aparelho e o que conferir se não conectar."
+  excerpt: "Como um segundo celular ou tablet Android usa os dados móveis do primeiro escaneando um QR Code: o que você precisa, os passos em cada aparelho e o que conferir se não conectar."
 ---
     <div class="page-eyebrow">Blog</div>
     <h1>Compartilhar internet de Android para Android com QR Code</h1>
     <div class="post-meta">Publicado em 27 de setembro de 2026 &middot; Atualizado em 28 de dezembro de 2026</div>
 
-    <p>Se você tem dois celulares Android e só um deles tem dados móveis, dá para compartilhar essa conexão escaneando um QR Code. Este guia explica como isso funciona com o Tether Link Utility: o que você precisa, o que o QR Code realmente contém, os passos em cada celular e o que conferir se algo não conectar. Quer contornar os limites de roteamento da sua operadora? O Tether Link Utility compartilha os dados do seu celular com outros dispositivos, sem root e sem taxa extra de roteamento.</p>
+    <p>Se você tem dois celulares Android e só um deles tem dados móveis, dá para compartilhar essa conexão escaneando um QR Code. Este guia explica como isso funciona com o Tether Link Utility: o que você precisa, o que o QR Code realmente contém, os passos em cada dispositivo e o que conferir se algo não conectar. Quer contornar os limites de roteamento da sua operadora? O Tether Link Utility compartilha os dados do seu celular ou tablet com outros dispositivos, sem root e sem taxa extra de roteamento.</p>
 
     <h2>O que você precisa</h2>
     <ul>
-      <li><strong>Um celular servidor</strong>: o Android com dados móveis, com Android 8 ou mais recente e o Tether Link Utility instalado.</li>
-      <li><strong>Um celular cliente</strong>: o Android que vai usar esses dados, também com o Tether Link Utility instalado. Para entrar no Wi-Fi automaticamente, o cliente precisa de Android 10 ou mais recente.</li>
-      <li>Dados móveis ligados no celular servidor. Os dados usados pelo cliente contam no plano do celular servidor, então confira as regras de roteamento da sua operadora.</li>
+      <li><strong>O dispositivo que compartilha</strong>: um celular ou tablet Android com dados móveis, com Android 8 ou mais recente e o Tether Link Utility instalado.</li>
+      <li><strong>O dispositivo que se conecta</strong>: o celular ou tablet Android que vai usar esses dados, também com o Tether Link Utility instalado. Para entrar no Wi-Fi automaticamente, ele precisa de Android 10 ou mais recente.</li>
+      <li>Dados móveis ligados no dispositivo que compartilha. Os dados usados pelo outro dispositivo contam no plano de quem compartilha, então confira as regras de roteamento da sua operadora.</li>
     </ul>
 
     <h2>Como a conexão funciona</h2>
-    <p>Quando você inicia o servidor, o app pede ao Android um <strong>LocalOnlyHotspot</strong>: uma rede Wi-Fi criada pelo sistema, com nome e senha gerados pelo próprio Android. Ao mesmo tempo, o app roda um <strong>proxy SOCKS5</strong> no celular. Os dispositivos que entram nesse Wi-Fi mandam o tráfego para o proxy, e o proxy o encaminha pela conexão de dados móveis do celular.</p>
-    <p>No celular cliente, o app usa o <strong>VpnService</strong> do Android para criar uma interface de VPN local. Essa interface manda o tráfego do celular para o proxy no celular servidor. Não há nenhum servidor remoto no meio: a "VPN" aqui é só um mecanismo de roteamento local, e o tráfego vai do celular cliente para o celular servidor e sai pelos dados móveis dele.</p>
+    <p>Quando você inicia o servidor, o app pede ao Android um <strong>LocalOnlyHotspot</strong>: uma rede Wi-Fi criada pelo sistema, com nome e senha gerados pelo próprio Android. Ao mesmo tempo, o app roda um <strong>proxy SOCKS5</strong> no próprio dispositivo. Os dispositivos que entram nesse Wi-Fi mandam o tráfego para o proxy, e o proxy o encaminha pela conexão de dados móveis dele.</p>
+    <p>No dispositivo que se conecta, o app usa o <strong>VpnService</strong> do Android para criar uma interface de VPN local. Essa interface manda o tráfego dele para o proxy no dispositivo que compartilha. Não há nenhum servidor remoto no meio: a "VPN" aqui é só um mecanismo de roteamento local, e o tráfego vai do dispositivo que se conecta para o que compartilha e sai pelos dados móveis dele.</p>
 
-    <h2>Passos no celular servidor</h2>
+    <h2>Passos no dispositivo que compartilha</h2>
     <ol>
       <li>Abra o Tether Link Utility e toque em <strong>START SHARING</strong>.<!--help:android:start-sharing--></li>
-      <li>Conceda as permissões que o Android pedir. Para iniciar o roteador é preciso a permissão de localização nas versões mais antigas do Android e a permissão de dispositivos Wi-Fi por perto no Android 13 ou mais recente. Na primeira vez, o app também mostra <strong>One permission is needed</strong>: toque em <strong>Allow</strong> e depois em <strong>OK</strong> na janela <strong>Solicitação de conexão</strong> do celular.<!--help:android:start-sharing--></li>
-      <li>Toque em <strong>Show QR code</strong>. A folha mostra <strong>Scan to connect</strong> e um único QR Code. Ao escanear, o celular também entra no Wi-Fi, então não conecte o outro celular manualmente.<!--help:android:start-sharing--></li>
-      <li>O outro celular já tem o Tether Link Utility? Se não tiver, instale primeiro. Não conecte o outro celular ao Wi-Fi deste manualmente.
+      <li>Conceda as permissões que o Android pedir. Para iniciar o roteador é preciso a permissão de localização nas versões mais antigas do Android e a permissão de dispositivos Wi-Fi por perto no Android 13 ou mais recente. Na primeira vez, o app também mostra <strong>One permission is needed</strong>: toque em <strong>Allow</strong> e depois em <strong>OK</strong> na janela <strong>Solicitação de conexão</strong>.<!--help:android:start-sharing--></li>
+      <li>Toque em <strong>Show QR code</strong>. A folha mostra <strong>Scan to connect</strong> e um único QR Code. Ao escanear, o outro dispositivo também entra no Wi-Fi, então não o conecte manualmente.<!--help:android:start-sharing--></li>
+      <li>O outro dispositivo já tem o Tether Link Utility? Se não tiver, instale primeiro. Não conecte o outro dispositivo ao Wi-Fi deste manualmente.
         <ul>
           <li><strong>Já tem:</strong> siga para o próximo passo.</li>
-          <li><strong>Não tem, mas há internet:</strong> toque em <strong>No app on the other phone? Send it</strong>, depois abra a câmera no outro celular e aponte para o código de instalação mostrado. Toque no link que aparecer e depois em <strong>Instalar</strong>.</li>
-          <li><strong>Não tem e não há internet:</strong> este celular pode enviar o app. Deixe os dois celulares próximos. Nos dois celulares, abra a Play Store, toque na sua foto de perfil no canto superior direito e depois em <strong>Gerenciar apps e dispositivo</strong>. Toque em <strong>Compartilhar</strong>. Toque em <strong>Enviar</strong> neste celular e em <strong>Receber</strong> no outro. Neste celular, marque o Tether Link Utility e toque na seta de envio. No outro celular, toque em <strong>Instalar</strong>. Não deu certo? Conecte o outro celular a qualquer outro Wi-Fi por um minuto e instale pela Play Store.</li>
+          <li><strong>Não tem, mas há internet:</strong> toque em <strong>No app on the other phone? Send it</strong>, depois abra a câmera no outro dispositivo e aponte para o código de instalação mostrado. Toque no link que aparecer e depois em <strong>Instalar</strong>.</li>
+          <li><strong>Não tem e não há internet:</strong> este dispositivo pode enviar o app. Deixe os dois aparelhos próximos. Nos dois, abra a Play Store, toque na sua foto de perfil no canto superior direito e depois em <strong>Gerenciar apps e dispositivo</strong>. Toque em <strong>Compartilhar</strong>. Toque em <strong>Enviar</strong> neste dispositivo e em <strong>Receber</strong> no outro. Neste, marque o Tether Link Utility e toque na seta de envio. No outro dispositivo, toque em <strong>Instalar</strong>. Não deu certo? Conecte o outro dispositivo a qualquer outro Wi-Fi por um minuto e instale pela Play Store.</li>
         </ul>
       <!--help:android:start-sharing--></li>
-      <li>Deixe a folha aberta: ela espera sozinha até o outro celular conectar.<!--help:android:scan-qr--></li>
+      <li>Deixe a folha aberta: ela espera sozinha até o outro dispositivo conectar.<!--help:android:scan-qr--></li>
     </ol>
 
-    <h2>Passos no celular cliente</h2>
+    <h2>Passos no dispositivo que se conecta</h2>
     <ol>
       <li>Abra o Tether Link Utility, toque em <strong>Use another phone's internet</strong> e depois em <strong>Scan QR code</strong>.<!--help:android:scan-qr--></li>
-      <li>Aponte a câmera para o QR Code no celular servidor.<!--help:android:scan-qr--></li>
-      <li>O celular entra sozinho no Wi-Fi do servidor. Se ele pedir, toque em <strong>Conectar</strong>. O Wi-Fi pode dizer "Sem internet"; é normal, continue nele.<!--help:android:join-wifi--></li>
-      <li>Na primeira vez, o app mostra <strong>One permission is needed</strong>: toque em <strong>Allow</strong> e depois em <strong>OK</strong> na janela <strong>Solicitação de conexão</strong> do celular. É a conexão local do VpnService descrita acima. Só você pode tocar em OK; se tocar em Cancelar, nada começa e você pode tocar em <strong>Allow again</strong>.<!--help:android:other--></li>
-      <li>Quando o status mostrar que está conectado, os apps do celular cliente passam a usar os dados móveis do celular servidor. Abra um site para conferir.<!--help:android:no-internet--></li>
+      <li>Aponte a câmera para o QR Code no dispositivo que compartilha.<!--help:android:scan-qr--></li>
+      <li>O dispositivo entra sozinho no Wi-Fi do que compartilha. Se ele pedir, toque em <strong>Conectar</strong>. O Wi-Fi pode dizer "Sem internet"; é normal, continue nele.<!--help:android:join-wifi--></li>
+      <li>Na primeira vez, o app mostra <strong>One permission is needed</strong>: toque em <strong>Allow</strong> e depois em <strong>OK</strong> na janela <strong>Solicitação de conexão</strong>. É a conexão local do VpnService descrita acima. Só você pode tocar em OK; se tocar em Cancelar, nada começa e você pode tocar em <strong>Allow again</strong>.<!--help:android:other--></li>
+      <li>Quando o status mostrar que está conectado, os apps do dispositivo que se conectou passam a usar os dados móveis do que compartilha. Abra um site para conferir.<!--help:android:no-internet--></li>
     </ol>
 
     <h2>O que o QR Code contém</h2>
@@ -59,43 +59,43 @@ index:
     <p><strong>socks5://IP:PORT?ssid=NETWORK_NAME&amp;pass=PASSWORD#TetherLink</strong></p>
     <p>Se o roteador usa WPA3, é acrescentado <strong>&amp;sec=wpa3</strong>. O mesmo texto aparece embaixo do QR Code, então você pode ler os valores e digitá-los à mão em um dispositivo que não consegue escanear. Como o QR Code inclui a senha do Wi-Fi, mostre-o só para quem você quer que use a sua conexão.</p>
 
-    <h2>Usando o roteador do próprio celular</h2>
-    <p>Se você mesmo liga o roteador do sistema do celular (Roteador Wi-Fi no Android, Acesso Pessoal no iPhone) em vez de deixar o app criar um, toque em <strong>Add hotspot Wi-Fi details</strong> no app e salve uma vez o nome e a senha dessa rede. Eles ficam guardados só no seu aparelho e o app não altera o seu roteador. Os dados entram no QR Code, então outros dispositivos podem entrar na rede escaneando o código. No iPhone, a senha fica em <strong>Ajustes &gt; Acesso Pessoal</strong>. Quando o app Android cria o próprio roteador automaticamente, você pode pular esta etapa.</p>
+    <h2>Usando o roteador do próprio dispositivo</h2>
+    <p>Se você mesmo liga o roteador do sistema do celular ou tablet (Roteador Wi-Fi no Android, Acesso Pessoal no iPhone) em vez de deixar o app criar um, toque em <strong>Add hotspot Wi-Fi details</strong> no app e salve uma vez o nome e a senha dessa rede. Eles ficam guardados só no seu aparelho e o app não altera o seu roteador. Os dados entram no QR Code, então outros dispositivos podem entrar na rede escaneando o código. No iPhone, a senha fica em <strong>Ajustes &gt; Acesso Pessoal</strong>. Quando o app Android cria o próprio roteador automaticamente, você pode pular esta etapa.</p>
 
     <h2>Ainda não conectou?</h2>
-    <p>Na tela de conexão do celular servidor, toque em <strong>Still not connected?</strong> e escolha o que você vê no outro celular:</p>
+    <p>Na tela de conexão do dispositivo que compartilha, toque em <strong>Still not connected?</strong> e escolha o que você vê no outro dispositivo:</p>
     <ul>
-      <li><strong>It couldn't join the Wi-Fi</strong> (não conseguiu entrar no Wi-Fi): no outro celular, abra as configurações de Wi-Fi, toque no nome da rede mostrado e digite a senha mostrada. Depois escaneie o código de novo.</li>
-      <li><strong>The camera doesn't read the code</strong> (a câmera não lê o código): segure os celulares a mais ou menos um palmo de distância e aumente o brilho da tela do celular servidor.</li>
+      <li><strong>It couldn't join the Wi-Fi</strong> (não conseguiu entrar no Wi-Fi): no outro dispositivo, abra as configurações de Wi-Fi, toque no nome da rede mostrado e digite a senha mostrada. Depois escaneie o código de novo.</li>
+      <li><strong>The camera doesn't read the code</strong> (a câmera não lê o código): segure os dois aparelhos a mais ou menos um palmo de distância e aumente o brilho da tela do dispositivo que compartilha.</li>
       <li><strong>Wi-Fi says "No internet"</strong> (o Wi-Fi diz "Sem internet"): é normal. Continue neste Wi-Fi e volte ao Tether Link Utility.</li>
-      <li><strong>It says connected, but websites don't open</strong> (diz conectado, mas os sites não abrem): veja se os dados móveis estão ligados no celular servidor. Se o outro celular tiver outro app de VPN, desligue-o.</li>
-      <li><strong>Não encontro o app no outro celular:</strong> no celular que compartilha, toque em <strong>No app on the other phone? Send it</strong> e o app mostra como instalar.</li>
+      <li><strong>It says connected, but websites don't open</strong> (diz conectado, mas os sites não abrem): veja se os dados móveis estão ligados no dispositivo que compartilha. Se o outro tiver outro app de VPN, desligue-o.</li>
+      <li><strong>Não encontro o app no outro dispositivo:</strong> no que compartilha, toque em <strong>No app on the other phone? Send it</strong> e o app mostra como instalar.</li>
     </ul>
-    <p><strong>O outro celular não vê o Wi-Fi na lista?</strong> Não precisa: abra o Tether Link Utility nele, toque em <strong>Use another phone's internet</strong>, depois em <strong>Scan QR code</strong>, e escaneie o código do celular servidor. Ele entra no Wi-Fi sozinho. Se ainda não entrar, deixe os celulares perto, com a tela do servidor ligada, e escaneie de novo. Continua sem funcionar? No celular servidor, toque em <strong>STOP</strong>, ligue o roteador do próprio celular nas configurações, toque em <strong>Add hotspot Wi-Fi details</strong>, digite o nome e a senha desse roteador e comece a compartilhar de novo (veja a seção sobre o roteador do próprio celular, acima).<!--help:android:join-wifi--></p>
+    <p><strong>O outro dispositivo não vê o Wi-Fi na lista?</strong> Não precisa: abra o Tether Link Utility nele, toque em <strong>Use another phone's internet</strong>, depois em <strong>Scan QR code</strong>, e escaneie o código do dispositivo que compartilha. Ele entra no Wi-Fi sozinho. Se ainda não entrar, deixe os dois perto, com a tela do que compartilha ligada, e escaneie de novo. Continua sem funcionar? No dispositivo que compartilha, toque em <strong>STOP</strong>, ligue o roteador dele nas configurações, toque em <strong>Add hotspot Wi-Fi details</strong>, digite o nome e a senha desse roteador e comece a compartilhar de novo (veja a seção sobre o roteador do próprio dispositivo, acima).<!--help:android:join-wifi--></p>
 
     <h2>Solução de problemas</h2>
     <ul>
-      <li><strong>O servidor não inicia.</strong> Confira se a permissão de localização (ou de dispositivos Wi-Fi por perto no Android 13 ou mais recente) foi concedida. Se o Roteador Wi-Fi normal do celular já estiver ligado, o app não consegue criar o próprio roteador e passa a rodar o servidor sobre o roteador normal. Desligue o roteador normal e deixe o app criar o dele, ou mantenha-o ligado e salve uma vez o nome e a senha em <strong>Add hotspot Wi-Fi details</strong> para que o QR Code os inclua.</li>
+      <li><strong>O servidor não inicia.</strong> Confira se a permissão de localização (ou de dispositivos Wi-Fi por perto no Android 13 ou mais recente) foi concedida. Se o Roteador Wi-Fi normal do dispositivo já estiver ligado, o app não consegue criar o próprio roteador e passa a rodar o servidor sobre o roteador normal. Desligue o roteador normal e deixe o app criar o dele, ou mantenha-o ligado e salve uma vez o nome e a senha em <strong>Add hotspot Wi-Fi details</strong> para que o QR Code os inclua.</li>
       <li><strong>O cliente não entra no Wi-Fi.</strong> Procure um aviso ou notificação do sistema pedindo para confirmar a rede. Se você fechou o aviso, escaneie o QR Code de novo.</li>
       <li><strong>Cliente com Android 9 ou anterior.</strong> A entrada automática no Wi-Fi não está disponível. Conecte-se à rede Wi-Fi manualmente com o nome e a senha que aparecem no texto do QR Code e depois escaneie o código ou digite o IP e a porta.</li>
-      <li><strong>Funcionava antes, mas parou.</strong> O endereço IP do celular servidor pode mudar quando o roteador reinicia. O app mostra um aviso quando isso acontece. Mostre o novo QR Code e escaneie de novo.</li>
-      <li><strong>Conectado, mas lento.</strong> A velocidade depende do sinal móvel do celular servidor, do seu plano e das condições da rede. Deixar os dois celulares próximos ajuda a ligação Wi-Fi.</li>
+      <li><strong>Funcionava antes, mas parou.</strong> O endereço IP do dispositivo que compartilha pode mudar quando o roteador reinicia. O app mostra um aviso quando isso acontece. Mostre o novo QR Code e escaneie de novo.</li>
+      <li><strong>Conectado, mas lento.</strong> A velocidade depende do sinal móvel do dispositivo que compartilha, do seu plano e das condições da rede. Deixar os dois aparelhos próximos ajuda a ligação Wi-Fi.</li>
     </ul>
 
     <h2>Limites que vale conhecer</h2>
     <ul>
       <li>A versão gratuita permite 1 dispositivo conectado por vez e mostra anúncios. A versão Pro permite até 5 dispositivos e remove os anúncios.</li>
-      <li>Todo o tráfego dos dispositivos conectados usa os dados móveis do celular servidor e conta no plano dele. As operadoras definem suas próprias regras de roteamento, então confira as condições do seu plano.</li>
-      <li>Mantenha o celular servidor carregado. Rodar um roteador e um proxy gasta mais bateria que o uso normal.</li>
+      <li>Todo o tráfego dos dispositivos conectados usa os dados móveis do dispositivo que compartilha e conta no plano dele. As operadoras definem suas próprias regras de roteamento, então confira as condições do seu plano.</li>
+      <li>Mantenha o dispositivo que compartilha carregado. Rodar um roteador e um proxy gasta mais bateria que o uso normal.</li>
     </ul>
 
-    <p>Se quiser conectar outro dispositivo, como um computador ou um iPhone, em vez de um segundo Android, veja <a href="/pt/blog/socks5-proxy-setup-windows-macos-ios.html">Como configurar um proxy SOCKS5 no Windows, macOS e iOS</a>.</p>
+    <p>Se quiser conectar outro dispositivo, como um computador ou um iPhone, em vez de um segundo aparelho Android, veja <a href="/pt/blog/socks5-proxy-setup-windows-macos-ios.html">Como configurar um proxy SOCKS5 no Windows, macOS e iOS</a>.</p>
 
     <!--help-end:android-->
 
     <div class="cta-box">
       <h3>Tether Link Utility</h3>
-      <p>Contorne os limites de roteamento da sua operadora. Um app que compartilha os dados móveis do seu celular com seus outros dispositivos por meio de um proxy SOCKS5 local. Sem root. Sem taxa de roteamento. <span class="cta-ios">Também disponível para iPhone (iOS).</span><br><a href="https://apps.apple.com/app/id6821497184" class="appstore-badge" aria-label="Baixar na App Store"><img src="/assets/badges/app-store-pt.svg" alt="Baixar na App Store" height="40" width="120"></a></p>
+      <p>Contorne os limites de roteamento da sua operadora. Um app que compartilha os dados móveis do seu celular ou tablet com seus outros dispositivos por meio de um proxy SOCKS5 local. Sem root. Sem taxa de roteamento. <span class="cta-ios">Também disponível para iPhone (iOS).</span><br><a href="https://apps.apple.com/app/id6821497184" class="appstore-badge" aria-label="Baixar na App Store"><img src="/assets/badges/app-store-pt.svg" alt="Baixar na App Store" height="40" width="120"></a></p>
       <a class="cta-button" href="/pt/">Veja como funciona</a>
     </div>
 
