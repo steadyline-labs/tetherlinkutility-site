@@ -76,7 +76,6 @@
       "macshort": "Watch the 24-second video"
     },
     "downloads": {
-      "testingNote": "The desktop app is still in testing. We recommend the sing-box setup for your computer:",
       "link": "Downloads",
       "metaTitle": "Downloads for Windows, Mac and Linux: Tether Link Utility",
       "metaDescription": "Download the Tether Link Utility setup file for Windows or the script for Mac and Linux. Every app on your computer then uses your phone's internet. Current versions, what's new and previous versions.",
@@ -141,7 +140,7 @@
         "Quitting or force-closing the app closes the tunnel. Closing the window can leave the app running in the menu bar or system tray (a setting), with the tunnel still open.",
         "The window has a fixed size. The sing-box output shows long lines that scroll sideways, with errors in red.",
         "The app checks for a new version when it starts and once a day. If there is one, it shows a banner with a <strong>Download</strong> button. It does not install updates by itself.",
-        "Version 1.1.8 also opens the tunnel more reliably on busy Windows PCs."
+        "Version 1.1.9 shows that the tunnel is closing until every setting is back, and shows notifications on Windows again."
       ],
       "version": "Version",
       "released": "Released",
@@ -283,7 +282,6 @@
       "mac": "Mac videosunu izle"
     },
     "downloads": {
-      "testingNote": "Masaüstü uygulaması hâlâ test aşamasında. Bilgisayarınız için sing-box kurulumunu öneriyoruz:",
       "link": "İndirmeler",
       "metaTitle": "Windows, Mac ve Linux için İndirmeler: Tether Link Utility",
       "metaDescription": "Windows için Tether Link Utility kurulum dosyasını ya da Mac ve Linux için betiği indir. Böylece bilgisayardaki tüm uygulamalar telefonunun internetini kullanır. Güncel sürümler, yenilikler ve önceki sürümler.",
@@ -348,7 +346,7 @@
         "Uygulamadan çıkınca ya da uygulama zorla kapatılınca tünel kapanır. Pencereyi kapattığınızda ise (ayara bağlı olarak) uygulama menü çubuğunda veya sistem tepsisinde çalışmaya devam edebilir ve tünel açık kalır.",
         "Pencere boyutu sabittir. sing-box çıktısında uzun satırlar yana kaydırılır, hatalar kırmızı gösterilir.",
         "Uygulama açılışta ve günde bir kez yeni sürümü kontrol eder. Yeni sürüm varsa <strong>İndir</strong> düğmeli bir bildirim şeridi gösterir. Güncellemeyi kendisi kurmaz.",
-        "1.1.8 sürümü yoğun çalışan Windows bilgisayarlarda tüneli daha güvenilir açar."
+        "1.1.9 sürümü, her ayar geri gelene kadar tünelin kapatıldığını gösterir ve Windows'ta bildirimleri yeniden gösterir."
       ],
       "version": "Sürüm",
       "released": "Yayın tarihi",
@@ -490,7 +488,6 @@
       "note": "अंग्रेज़ी में"
     },
     "downloads": {
-      "testingNote": "डेस्कटॉप ऐप अभी टेस्टिंग में है। अपने कंप्यूटर के लिए हम sing-box सेटअप की सलाह देते हैं:",
       "link": "डाउनलोड",
       "metaTitle": "Windows, Mac और Linux के लिए डाउनलोड: Tether Link Utility",
       "metaDescription": "Windows के लिए Tether Link Utility की सेटअप फ़ाइल या Mac और Linux के लिए स्क्रिप्ट डाउनलोड करें। फिर आपके कंप्यूटर का हर ऐप आपके फ़ोन का इंटरनेट इस्तेमाल करता है। मौजूदा वर्ज़न, नया क्या है और पिछले वर्ज़न।",
@@ -555,7 +552,7 @@
         "ऐप से बाहर निकलने या उसे ज़बरदस्ती बंद करने पर टनल बंद हो जाती है। सिर्फ़ विंडो बंद करने पर (सेटिंग के अनुसार) ऐप मेन्यू बार या सिस्टम ट्रे में चलता रह सकता है और टनल खुली रहती है।",
         "विंडो का आकार तय है। sing-box आउटपुट की लंबी लाइनें बगल की ओर स्क्रॉल होती हैं और एरर लाल रंग में दिखते हैं।",
         "ऐप शुरू होते समय और दिन में एक बार नया वर्शन जाँचता है। नया वर्शन होने पर <strong>Download</strong> बटन वाला एक बैनर दिखाता है। अपडेट खुद इंस्टॉल नहीं करता।",
-        "वर्शन 1.1.8 व्यस्त Windows PC पर टनल को ज़्यादा भरोसेमंद तरीके से खोलता है।"
+        "वर्शन 1.1.9 हर सेटिंग वापस आने तक दिखाता है कि टनल बंद हो रही है, और Windows पर सूचनाएँ फिर से दिखाता है।"
       ],
       "version": "वर्शन",
       "released": "जारी होने की तारीख",
@@ -701,7 +698,6 @@
       "note": "en inglés"
     },
     "downloads": {
-      "testingNote": "La app de escritorio todavía está en pruebas. Para tu computadora recomendamos la instalación con sing-box:",
       "link": "Descargas",
       "metaTitle": "Descargas para Windows, Mac y Linux: Tether Link Utility",
       "metaDescription": "Descarga el archivo de instalación de Tether Link Utility para Windows o el script para Mac y Linux. Así todas las apps de tu computadora usan el internet de tu teléfono. Versiones actuales, novedades y versiones anteriores.",
@@ -766,7 +762,7 @@
         "Al salir de la app o forzar su cierre, el túnel se cierra. Al cerrar solo la ventana, la app puede seguir en la barra de menús o en la bandeja del sistema (según un ajuste), con el túnel abierto.",
         "La ventana tiene un tamaño fijo. En la salida de sing-box las líneas largas se desplazan de lado y los errores aparecen en rojo.",
         "La app busca una versión nueva al iniciarse y una vez al día. Si la hay, muestra un aviso con el botón <strong>Download</strong>. No instala actualizaciones por sí sola.",
-        "La versión 1.1.8 además abre el túnel de forma más fiable en PC con Windows muy cargados."
+        "La versión 1.1.9 muestra que el túnel se está cerrando hasta que todos los ajustes vuelven, y vuelve a mostrar las notificaciones en Windows."
       ],
       "version": "Versión",
       "released": "Publicada",
@@ -911,7 +907,6 @@
       "note": "em inglês"
     },
     "downloads": {
-      "testingNote": "O app para computador ainda está em fase de testes. Para o seu computador, recomendamos a instalação com sing-box:",
       "link": "Downloads",
       "metaTitle": "Downloads para Windows, Mac e Linux: Tether Link Utility",
       "metaDescription": "Baixe o arquivo de instalação do Tether Link Utility para Windows ou o script para Mac e Linux. Assim todos os apps do seu computador usam a internet do seu celular. Versões atuais, novidades e versões anteriores.",
@@ -976,7 +971,7 @@
         "Ao sair do app ou forçar o encerramento, o túnel é fechado. Ao fechar só a janela, o app pode continuar na barra de menus ou na bandeja do sistema (conforme uma configuração), com o túnel aberto.",
         "A janela tem tamanho fixo. Na saída do sing-box as linhas longas rolam para o lado e os erros aparecem em vermelho.",
         "O app procura uma versão nova ao iniciar e uma vez por dia. Se houver, mostra um aviso com o botão <strong>Download</strong>. Ele não instala atualizações sozinho.",
-        "A versão 1.1.8 também abre o túnel com mais confiabilidade em PCs com Windows sobrecarregados."
+        "A versão 1.1.9 mostra que o túnel está fechando até que todos os ajustes voltem, e volta a mostrar as notificações no Windows."
       ],
       "version": "Versão",
       "released": "Lançada em",
