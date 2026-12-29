@@ -84,5 +84,12 @@
         "pending": false
       }
     ]
+  },
+  "whatsNew": {
+    "en": "Version 1.1.12 checks for a new version once when it opens and adds Check for updates to the menu bar and system tray menu.",
+    "es": "La versión 1.1.12 busca una versión nueva una vez al abrirse y añade Check for updates al menú de la barra de menús y de la bandeja del sistema.",
+    "hi": "वर्शन 1.1.12 खुलते समय एक बार नया वर्शन जाँचता है और मेन्यू बार व सिस्टम ट्रे मेन्यू में Check for updates जोड़ता है।",
+    "pt": "A versão 1.1.12 procura uma versão nova uma vez ao abrir e adiciona Check for updates ao menu da barra de menus e da bandeja do sistema.",
+    "tr": "1.1.12 sürümü yeni sürümü açılışta bir kez kontrol eder ve menü çubuğu ile sistem tepsisi menüsüne Güncellemeleri denetle seçeneğini ekler."
   }
 }

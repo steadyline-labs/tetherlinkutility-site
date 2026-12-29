@@ -82,7 +82,8 @@ const eleventyComputed = {
   <h2>{{ da.factsTitle }}</h2>
   <ul>
 {% for f in da.facts %}    <li>{{ f | safe }}</li>
-{% endfor %}  </ul>
+{% endfor %}    <li>{{ desktopApp.whatsNew[lang] }}</li>
+  </ul>
 
   <p class="dl-meta">{{ da.version }} <span class="dl-version">{{ desktopApp.version }}</span> &middot; {{ da.released }} {{ desktopApp.date | displayDate(lang) }}</p>
 {% for p in desktopApp.platforms %}{% set pt = da.platforms[p.id] %}
