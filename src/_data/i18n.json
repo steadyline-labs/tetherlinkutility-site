@@ -139,8 +139,8 @@
         "If the sharing device goes away and comes back, there is nothing to do: the open tunnel picks it up again. While no saved server answers, traffic stops instead of going out over the computer's own connection.",
         "Quitting or force-closing the app closes the tunnel. Closing the window can leave the app running in the menu bar or system tray (a setting), with the tunnel still open.",
         "The window has a fixed size. The sing-box output shows long lines that scroll sideways, with errors in red.",
-        "The app checks for a new version when it starts and once a day. If there is one, it shows a banner with a <strong>Download</strong> button. It does not install updates by itself.",
-        "Version 1.1.11 keeps sing-box's own log file, sing-box.log, in the app's folder again. It starts empty each time the tunnel opens."
+        "The app checks for a new version when it opens. Check for updates in the menu bar or system tray menu checks again at any time. If there is one, it shows a banner with a <strong>Download</strong> button. It does not install updates by itself.",
+        "Version 1.1.12 checks for a new version once when it opens and adds Check for updates to the menu bar and system tray menu."
       ],
       "version": "Version",
       "released": "Released",
@@ -345,8 +345,8 @@
         "Paylaşan cihaz gidip geri gelirse bir şey yapmanız gerekmez: açık tünel onu yeniden kullanır. Kayıtlı hiçbir server yanıt vermezken trafik bilgisayarın kendi bağlantısından çıkmaz, durur.",
         "Uygulamadan çıkınca ya da uygulama zorla kapatılınca tünel kapanır. Pencereyi kapattığınızda ise (ayara bağlı olarak) uygulama menü çubuğunda veya sistem tepsisinde çalışmaya devam edebilir ve tünel açık kalır.",
         "Pencere boyutu sabittir. sing-box çıktısında uzun satırlar yana kaydırılır, hatalar kırmızı gösterilir.",
-        "Uygulama açılışta ve günde bir kez yeni sürümü kontrol eder. Yeni sürüm varsa <strong>İndir</strong> düğmeli bir bildirim şeridi gösterir. Güncellemeyi kendisi kurmaz.",
-        "1.1.11 sürümü, sing-box'ın kendi günlük dosyası sing-box.log'u yeniden uygulamanın klasöründe tutar. Dosya, tünel her açıldığında boş başlar."
+        "Uygulama açılışta yeni sürümü kontrol eder. Menü çubuğu veya sistem tepsisi menüsündeki Güncellemeleri denetle ile istediğiniz zaman yeniden kontrol edebilirsiniz. Yeni sürüm varsa <strong>İndir</strong> düğmeli bir bildirim şeridi gösterir. Güncellemeyi kendisi kurmaz.",
+        "1.1.12 sürümü yeni sürümü açılışta bir kez kontrol eder ve menü çubuğu ile sistem tepsisi menüsüne Güncellemeleri denetle seçeneğini ekler."
       ],
       "version": "Sürüm",
       "released": "Yayın tarihi",
@@ -551,8 +551,8 @@
         "अगर शेयर करने वाला डिवाइस चला जाए और वापस आए, तो आपको कुछ नहीं करना: खुली टनल उसे फिर इस्तेमाल करने लगती है। जब तक कोई सेव किया गया सर्वर जवाब नहीं देता, ट्रैफ़िक कंप्यूटर के अपने कनेक्शन से बाहर जाने के बजाय रुक जाता है।",
         "ऐप से बाहर निकलने या उसे ज़बरदस्ती बंद करने पर टनल बंद हो जाती है। सिर्फ़ विंडो बंद करने पर (सेटिंग के अनुसार) ऐप मेन्यू बार या सिस्टम ट्रे में चलता रह सकता है और टनल खुली रहती है।",
         "विंडो का आकार तय है। sing-box आउटपुट की लंबी लाइनें बगल की ओर स्क्रॉल होती हैं और एरर लाल रंग में दिखते हैं।",
-        "ऐप शुरू होते समय और दिन में एक बार नया वर्शन जाँचता है। नया वर्शन होने पर <strong>Download</strong> बटन वाला एक बैनर दिखाता है। अपडेट खुद इंस्टॉल नहीं करता।",
-        "वर्शन 1.1.11 sing-box की अपनी लॉग फ़ाइल sing-box.log फिर से ऐप के फ़ोल्डर में रखता है। टनल हर बार खुलने पर यह खाली शुरू होती है।"
+        "ऐप खुलते समय नया वर्शन जाँचता है। मेन्यू बार या सिस्टम ट्रे मेन्यू में Check for updates से आप कभी भी दोबारा जाँच सकते हैं। नया वर्शन होने पर <strong>Download</strong> बटन वाला एक बैनर दिखाता है। अपडेट खुद इंस्टॉल नहीं करता।",
+        "वर्शन 1.1.12 खुलते समय एक बार नया वर्शन जाँचता है और मेन्यू बार व सिस्टम ट्रे मेन्यू में Check for updates जोड़ता है।"
       ],
       "version": "वर्शन",
       "released": "जारी होने की तारीख",
@@ -761,8 +761,8 @@
         "Si el dispositivo que comparte se va y vuelve, no tienes que hacer nada: el túnel abierto lo retoma. Mientras ningún servidor guardado responda, el tráfico se detiene en lugar de salir por la conexión propia de la computadora.",
         "Al salir de la app o forzar su cierre, el túnel se cierra. Al cerrar solo la ventana, la app puede seguir en la barra de menús o en la bandeja del sistema (según un ajuste), con el túnel abierto.",
         "La ventana tiene un tamaño fijo. En la salida de sing-box las líneas largas se desplazan de lado y los errores aparecen en rojo.",
-        "La app busca una versión nueva al iniciarse y una vez al día. Si la hay, muestra un aviso con el botón <strong>Download</strong>. No instala actualizaciones por sí sola.",
-        "La versión 1.1.11 vuelve a guardar el registro propio de sing-box, sing-box.log, en la carpeta de la app. Empieza vacío cada vez que se abre el túnel."
+        "La app busca una versión nueva al abrirse. Check for updates, en el menú de la barra de menús o de la bandeja del sistema, vuelve a buscarla cuando quieras. Si la hay, muestra un aviso con el botón <strong>Download</strong>. No instala actualizaciones por sí sola.",
+        "La versión 1.1.12 busca una versión nueva una vez al abrirse y añade Check for updates al menú de la barra de menús y de la bandeja del sistema."
       ],
       "version": "Versión",
       "released": "Publicada",
@@ -970,8 +970,8 @@
         "Se o dispositivo que compartilha sair e voltar, não é preciso fazer nada: o túnel aberto volta a usá-lo. Enquanto nenhum servidor salvo responder, o tráfego para em vez de sair pela conexão do próprio computador.",
         "Ao sair do app ou forçar o encerramento, o túnel é fechado. Ao fechar só a janela, o app pode continuar na barra de menus ou na bandeja do sistema (conforme uma configuração), com o túnel aberto.",
         "A janela tem tamanho fixo. Na saída do sing-box as linhas longas rolam para o lado e os erros aparecem em vermelho.",
-        "O app procura uma versão nova ao iniciar e uma vez por dia. Se houver, mostra um aviso com o botão <strong>Download</strong>. Ele não instala atualizações sozinho.",
-        "A versão 1.1.11 volta a guardar o registro do próprio sing-box, sing-box.log, na pasta do app. Ele começa vazio cada vez que o túnel é aberto."
+        "O app procura uma versão nova ao abrir. Check for updates, no menu da barra de menus ou da bandeja do sistema, procura de novo quando você quiser. Se houver, mostra um aviso com o botão <strong>Download</strong>. Ele não instala atualizações sozinho.",
+        "A versão 1.1.12 procura uma versão nova uma vez ao abrir e adiciona Check for updates ao menu da barra de menus e da bandeja do sistema."
       ],
       "version": "Versão",
       "released": "Lançada em",
