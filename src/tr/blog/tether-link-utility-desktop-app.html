@@ -12,7 +12,7 @@ quick:
     - { k: "Duyuru", v: "23 Aralık 2026" }
     - { k: "Platformlar", v: "Mac (Apple silicon ve Intel), Windows 10/11, Linux x86_64 (AppImage ve .deb)" }
     - { k: "Fiyat", v: "Ücretsiz" }
-    - { k: "Bağlanma", v: "Paylaşan cihazda yazan IP ve portu gir; uygulama server'ı kaydeder, Tüneli aç yanıt veren bir kayıtlı server'ı seçer ve onda kalır" }
+    - { k: "Bağlanma", v: "Paylaşan cihazda yazan IP ve portu gir; uygulama server'ı kaydeder, Tüneli aç en son girdiğin ya da bulduğun server'ı kullanır ve onda kalır" }
     - { k: "Tüm bilgisayar modu", v: "Bütün uygulamalar paylaşan cihazdan çıkar; tüneli kapatınca ayarlar geri alınır" }
 sitemap:
   order: 2
@@ -29,7 +29,7 @@ index:
 
     <p>Dizüstü bilgisayarda operatörün hotspot limitine takılmak, Tether Link Utility'nin aşmak için yapıldığı sorundur. Şimdiye kadar bilgisayarı bağlamak bir kurulum dosyası, bir betik ya da proxy ayarı demekti. Bugün daha basit bir yol var: bilgisayarını tek tıkla telefonunun veya tabletinin mobil verisine bağlayan, Mac, Windows ve Linux için ücretsiz bilgisayar uygulaması.</p>
     <h2>Nasıl çalışır</h2>
-    <ol><li>Paylaşan cihazda (telefon veya tablet) Tether Link Utility'yi aç ve <strong>PAYLAŞIMI BAŞLAT</strong>'a dokun.</li><li>Bilgisayarda paylaşan cihazın Wi-Fi ağına bağlan ve bilgisayar uygulamasını aç.</li><li>İlk seferde paylaşan cihazda yazan IP ve portu girin. Uygulama server'ı kaydeder (son 10 server).</li><li><strong>Tüneli aç</strong>'a tıkla. Uygulama, yanıt veren bir kayıtlı server'ı seçer (önce en son kullanılanı) ve tünel sen kapatana kadar o cihazda kalır. Başka bir cihaza geçmek için tüneli kapatıp yeniden aç. Paylaşan cihaz gidip geri gelirse bir şey yapman gerekmez: tünel açık kalır, cihaz yanıt vermezken trafik bilgisayarın kendi bağlantısından çıkmaz, durur.</li><li>İşin bitince <strong>Tüneli kapat</strong>'a tıkla. Uygulama bilgisayarının ayarlarını geri alır. Uygulamadan çıkınca ya da uygulama zorla kapatılınca da tünel kapanır.</li></ol>
+    <ol><li>Paylaşan cihazda (telefon veya tablet) Tether Link Utility'yi aç ve <strong>PAYLAŞIMI BAŞLAT</strong>'a dokun.</li><li>Bilgisayarda paylaşan cihazın Wi-Fi ağına bağlan ve bilgisayar uygulamasını aç.</li><li>İlk seferde paylaşan cihazda yazan IP ve portu girin. Uygulama server'ı kaydeder (son 10 server).</li><li><strong>Tüneli aç</strong>'a tıkla. Tünel, en son girdiğin ya da bulduğun server'a açılır ve sen kapatana kadar o cihazda kalır. Başka bir cihaza geçmek için tüneli kapatıp o cihazın IP ve portunu gir. Paylaşan cihaz gidip geri gelirse bir şey yapman gerekmez: tünel açık kalır, cihaz yanıt vermezken trafik bilgisayarın kendi bağlantısından çıkmaz, durur.</li><li>İşin bitince <strong>Tüneli kapat</strong>'a tıkla. Uygulama bilgisayarının ayarlarını geri alır. Uygulamadan çıkınca ya da uygulama zorla kapatılınca da tünel kapanır.</li></ol>
     <h2>Üç bağlanma yolu</h2>
     <ul><li><strong>Tüm bilgisayar</strong>: bilgisayarın bütün trafiği paylaşan cihazdan geçer. Yönlendirme tünele kilitlenir, DNS tünelden gider ve oturum boyunca IPv6 kapatılır. Tüneli kapatınca her şey eski haline döner.</li><li><strong>Tarayıcılar ve çoğu uygulama</strong>: bilgisayarın proxy ayarı bunları paylaşan cihazdan geçirir, şifre gerekmez.</li><li><strong>Sadece yerel port</strong>: uygulama yerel bir port açar, tek bir uygulamayı ya da tarayıcıyı ona yöneltebilirsin.</li></ul>
     <h2>Gerçek cihazla test edildi</h2>

@@ -12,7 +12,7 @@ quick:
     - { k: "Announced", v: "23 December 2026" }
     - { k: "Platforms", v: "Mac (Apple silicon and Intel), Windows 10/11, Linux x86_64 (AppImage and .deb)" }
     - { k: "Price", v: "Free" }
-    - { k: "Connect", v: "Enter the IP and port shown on the sharing device; the app saves the server, and Open tunnel picks a saved server that answers and stays with it" }
+    - { k: "Connect", v: "Enter the IP and port shown on the sharing device; the app saves the server, and Open tunnel uses the one you entered or found last and stays with it" }
     - { k: "Whole computer mode", v: "Every app goes through the sharing device; settings are restored when you close the tunnel" }
 sitemap:
   order: 2
@@ -32,7 +32,7 @@ llms:
 
     <p>Hitting the carrier's hotspot limit on a laptop is the problem Tether Link Utility was built to get past. Until now, connecting a computer meant a setup file, a script or a proxy setting. Today there is a simpler way: a free desktop app for Mac, Windows and Linux that connects your computer to your phone or tablet's mobile data in one click.</p>
     <h2>How it works</h2>
-    <ol><li>On the sharing device, open Tether Link Utility and tap <strong>START SHARING</strong>.</li><li>On the computer, join its Wi-Fi and open the desktop app.</li><li>The first time, enter the IP and port shown on the sharing device. The app saves the server (your last 10).</li><li>Click <strong>Open tunnel</strong>. The app picks a saved server that answers, the most recent one first, and the tunnel stays with that device until you close it. To use another device, close the tunnel and open it again. If the sharing device goes away and comes back, there is nothing to do: the tunnel stays open, and while the device does not answer, traffic stops instead of going out over the computer's own connection.</li><li>Click <strong>Close tunnel</strong> when you are done. The app puts your computer's settings back. Quitting or force-closing the app closes the tunnel too.</li></ol>
+    <ol><li>On the sharing device, open Tether Link Utility and tap <strong>START SHARING</strong>.</li><li>On the computer, join its Wi-Fi and open the desktop app.</li><li>The first time, enter the IP and port shown on the sharing device. The app saves the server (your last 10).</li><li>Click <strong>Open tunnel</strong>. The tunnel opens to the server you entered or found last and stays with that device until you close it. To use another device, close the tunnel and enter its IP and port. If the sharing device goes away and comes back, there is nothing to do: the tunnel stays open, and while the device does not answer, traffic stops instead of going out over the computer's own connection.</li><li>Click <strong>Close tunnel</strong> when you are done. The app puts your computer's settings back. Quitting or force-closing the app closes the tunnel too.</li></ol>
     <h2>Three ways to connect</h2>
     <ul><li><strong>Whole computer</strong>: all of the computer's traffic goes through the sharing device. Routing is locked to the tunnel, DNS goes through the tunnel and IPv6 is turned off during the session. Everything is restored when you close the tunnel.</li><li><strong>Browsers and most apps</strong>: this computer's proxy setting sends them through the sharing device, with no password needed.</li><li><strong>Local port only</strong>: the app opens a local port so you can point one app or browser at it.</li></ul>
     <h2>Tested on a real setup</h2>
