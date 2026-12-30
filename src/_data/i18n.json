@@ -128,7 +128,7 @@
         "On the sharing device, open Tether Link Utility and tap <strong>START SHARING</strong>.",
         "On the computer, join the sharing device's Wi-Fi and open the Tether Link Utility app. The Wi-Fi name and password are under the QR code on the sharing device.",
         "The first time, enter the IP and port shown on the sharing device. The app saves the server (your last 10).",
-        "Click <strong>Open tunnel</strong>. The tunnel opens to the server you entered or found last and stays with that device until you close it. To use another device, close the tunnel and enter its IP and port. In <strong>Whole computer</strong> mode every app on your computer now uses the sharing device's mobile data.",
+        "Click <strong>Open tunnel</strong>. The app finds the saved server that is sharing on this network, and the tunnel stays with that device until you close it. To use another saved device, close the tunnel, join its Wi-Fi and open the tunnel again. In <strong>Whole computer</strong> mode every app on your computer now uses the sharing device's mobile data.",
         "When you are done, click <strong>Close tunnel</strong>. The app puts your computer's settings back the way they were."
       ],
       "factsTitle": "Good to know",
@@ -333,7 +333,7 @@
         "Paylaşan cihazda Tether Link Utility'yi açın ve <strong>PAYLAŞIMI BAŞLAT</strong>'a dokunun.",
         "Bilgisayarda paylaşan cihazın Wi-Fi ağına bağlanın ve Tether Link Utility uygulamasını açın. Ağ adı ve şifresi paylaşan cihazdaki QR kodun altında yazar.",
         "İlk seferde paylaşan cihazda yazan IP ve portu girin. Uygulama server'ı kaydeder (son 10 server).",
-        "<strong>Tüneli aç</strong>'a tıklayın. Tünel, en son girdiğiniz ya da bulduğunuz server'a açılır ve siz kapatana kadar o cihazda kalır. Başka bir cihaza geçmek için tüneli kapatıp o cihazın IP ve portunu girin. <strong>Tüm bilgisayar</strong> modunda bilgisayarınızdaki her uygulama artık paylaşan cihazın mobil verisini kullanır.",
+        "<strong>Tüneli aç</strong>'a tıklayın. Uygulama, bu ağda paylaşım yapan kayıtlı server'ı bulur ve tünel siz kapatana kadar o cihazda kalır. Kayıtlı başka bir cihaza geçmek için tüneli kapatın, o cihazın Wi-Fi ağına bağlanın ve tüneli yeniden açın. <strong>Tüm bilgisayar</strong> modunda bilgisayarınızdaki her uygulama artık paylaşan cihazın mobil verisini kullanır.",
         "İşiniz bitince <strong>Tüneli kapat</strong>'a tıklayın. Uygulama bilgisayarınızın ayarlarını eski haline getirir."
       ],
       "factsTitle": "Bilmeniz gerekenler",
@@ -538,7 +538,7 @@
         "शेयर करने वाले डिवाइस पर Tether Link Utility खोलें और <strong>START SHARING</strong> पर टैप करें।",
         "कंप्यूटर पर शेयर करने वाले डिवाइस के Wi-Fi से जुड़ें और Tether Link Utility ऐप खोलें। Wi-Fi का नाम और पासवर्ड उसी डिवाइस पर QR कोड के नीचे लिखा होता है।",
         "पहली बार शेयर करने वाले डिवाइस पर दिख रहा IP और पोर्ट डालें। ऐप सर्वर को सेव कर लेता है (आख़िरी 10)।",
-        "<strong>Open tunnel</strong> पर क्लिक करें। टनल उस सर्वर से खुलती है जिसे आपने आख़िरी बार डाला या ढूँढा, और जब तक आप टनल बंद नहीं करते, वह उसी डिवाइस के साथ रहती है। दूसरा डिवाइस इस्तेमाल करने के लिए टनल बंद करके उसका IP और पोर्ट डालें। <strong>Whole computer</strong> मोड में अब कंप्यूटर का हर ऐप शेयर करने वाले डिवाइस का मोबाइल डेटा इस्तेमाल करता है।",
+        "<strong>Open tunnel</strong> पर क्लिक करें। ऐप इस नेटवर्क पर शेयर कर रहे सेव सर्वर को ढूँढता है, और जब तक आप टनल बंद नहीं करते, वह उसी डिवाइस के साथ रहती है। दूसरा सेव डिवाइस इस्तेमाल करने के लिए टनल बंद करें, उसके Wi-Fi से जुड़ें और टनल फिर खोलें। <strong>Whole computer</strong> मोड में अब कंप्यूटर का हर ऐप शेयर करने वाले डिवाइस का मोबाइल डेटा इस्तेमाल करता है।",
         "काम पूरा होने पर <strong>Close tunnel</strong> पर क्लिक करें। ऐप आपके कंप्यूटर की सेटिंग वैसी ही कर देता है जैसी पहले थी।"
       ],
       "factsTitle": "जानने लायक बातें",
@@ -747,7 +747,7 @@
         "En el dispositivo que comparte, abre Tether Link Utility y toca <strong>START SHARING</strong>.",
         "En la computadora, únete al Wi-Fi del dispositivo que comparte y abre la app Tether Link Utility. El nombre y la contraseña del Wi-Fi están debajo del código QR en ese dispositivo.",
         "La primera vez, escribe la IP y el puerto que muestra el dispositivo que comparte. La app guarda el servidor (los últimos 10).",
-        "Haz clic en <strong>Open tunnel</strong>. El túnel se abre con el último servidor que escribiste o encontraste y sigue con ese dispositivo hasta que lo cierras. Para usar otro dispositivo, cierra el túnel y escribe su IP y su puerto. En el modo <strong>Whole computer</strong> todas las apps de tu computadora ya usan los datos móviles del dispositivo que comparte.",
+        "Haz clic en <strong>Open tunnel</strong>. La app encuentra el servidor guardado que comparte en esta red y el túnel sigue con ese dispositivo hasta que lo cierras. Para usar otro dispositivo guardado, cierra el túnel, únete a su Wi-Fi y abre el túnel de nuevo. En el modo <strong>Whole computer</strong> todas las apps de tu computadora ya usan los datos móviles del dispositivo que comparte.",
         "Al terminar, haz clic en <strong>Close tunnel</strong>. La app devuelve la configuración de tu computadora a como estaba."
       ],
       "factsTitle": "Conviene saber",
@@ -955,7 +955,7 @@
         "No dispositivo que compartilha, abra o Tether Link Utility e toque em <strong>START SHARING</strong>.",
         "No computador, entre no Wi-Fi do dispositivo que compartilha e abra o app Tether Link Utility. O nome e a senha do Wi-Fi ficam embaixo do código QR nesse dispositivo.",
         "Na primeira vez, digite o IP e a porta que aparecem no dispositivo que compartilha. O app salva o servidor (os últimos 10).",
-        "Clique em <strong>Open tunnel</strong>. O túnel abre com o último servidor que você digitou ou encontrou e continua com esse dispositivo até você fechá-lo. Para usar outro dispositivo, feche o túnel e digite o IP e a porta dele. No modo <strong>Whole computer</strong>, todos os apps do computador passam a usar os dados móveis do dispositivo que compartilha.",
+        "Clique em <strong>Open tunnel</strong>. O app encontra o servidor salvo que está compartilhando nesta rede, e o túnel continua com esse dispositivo até você fechá-lo. Para usar outro dispositivo salvo, feche o túnel, entre no Wi-Fi dele e abra o túnel de novo. No modo <strong>Whole computer</strong>, todos os apps do computador passam a usar os dados móveis do dispositivo que compartilha.",
         "Ao terminar, clique em <strong>Close tunnel</strong>. O app devolve as configurações do computador ao que eram."
       ],
       "factsTitle": "Bom saber",

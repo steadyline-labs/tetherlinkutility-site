@@ -4,7 +4,7 @@ description: "Tether Link Utility ya tiene una app de escritorio gratuita para M
 ogDescription: "Tether Link Utility ya tiene una app de escritorio gratuita para Mac, Windows y Linux. Un clic para conectar tu computadora a los datos de tu teléfono."
 twitterDescription: "Nuevo: app de escritorio gratuita de Tether Link Utility para Mac, Windows y Linux. Un clic, todas las apps por tu teléfono."
 published: "2026-12-23"
-modified: "2026-12-29"
+modified: "2026-12-30"
 iphone: computer
 quick:
   checked: "diciembre de 2026"
@@ -12,7 +12,7 @@ quick:
     - { k: "Anuncio", v: "23 de diciembre de 2026" }
     - { k: "Plataformas", v: "Mac (Apple silicon e Intel), Windows 10/11, Linux x86_64 (AppImage y .deb)" }
     - { k: "Precio", v: "Gratis" }
-    - { k: "Conexión", v: "Escribe la IP y el puerto que muestra el dispositivo que comparte; la app guarda el servidor y Open tunnel usa el último que escribiste o encontraste y sigue con él" }
+    - { k: "Conexión", v: "Escribe la IP y el puerto que muestra el dispositivo que comparte; la app guarda el servidor y Open tunnel encuentra el servidor guardado que comparte en esta red y sigue con él" }
     - { k: "Modo Toda la computadora", v: "Todas las apps salen por el dispositivo que comparte; los ajustes se restauran al cerrar el túnel" }
 sitemap:
   order: 2
@@ -29,7 +29,7 @@ index:
 
     <p>Chocar con el límite de hotspot del operador en una laptop es justo el problema que Tether Link Utility ayuda a superar. Hasta ahora, conectar una computadora significaba un archivo de instalación, un script o un ajuste de proxy. Hoy hay una forma más simple: una app de escritorio gratuita para Mac, Windows y Linux que conecta tu computadora a los datos móviles de tu teléfono o tablet con un clic.</p>
     <h2>Cómo funciona</h2>
-    <ol><li>En el dispositivo que comparte, abre Tether Link Utility y toca <strong>EMPEZAR A COMPARTIR</strong>.</li><li>En la computadora, únete al Wi-Fi de ese dispositivo y abre la app de escritorio.</li><li>La primera vez, escribe la IP y el puerto que muestra el dispositivo que comparte. La app guarda el servidor (los últimos 10).</li><li>Haz clic en <strong>Open tunnel</strong>. El túnel se abre con el último servidor que escribiste o encontraste y sigue con ese dispositivo hasta que lo cierras. Para usar otro dispositivo, cierra el túnel y escribe su IP y su puerto. Si el dispositivo que comparte se va y vuelve, no tienes que hacer nada: el túnel sigue abierto y, mientras el dispositivo no responda, el tráfico se detiene en lugar de salir por la conexión propia de la computadora.</li><li>Cuando termines, haz clic en <strong>Close tunnel</strong>. La app restaura los ajustes de tu computadora. Salir de la app o forzar su cierre también cierra el túnel.</li></ol>
+    <ol><li>En el dispositivo que comparte, abre Tether Link Utility y toca <strong>EMPEZAR A COMPARTIR</strong>.</li><li>En la computadora, únete al Wi-Fi de ese dispositivo y abre la app de escritorio.</li><li>La primera vez, escribe la IP y el puerto que muestra el dispositivo que comparte. La app guarda el servidor (los últimos 10).</li><li>Haz clic en <strong>Open tunnel</strong>. La app encuentra el servidor guardado que comparte en esta red y el túnel sigue con ese dispositivo hasta que lo cierras. Para usar otro dispositivo guardado, cierra el túnel, únete a su Wi-Fi y abre el túnel de nuevo. Si el dispositivo que comparte se va y vuelve, no tienes que hacer nada: el túnel sigue abierto y, mientras el dispositivo no responda, el tráfico se detiene en lugar de salir por la conexión propia de la computadora.</li><li>Cuando termines, haz clic en <strong>Close tunnel</strong>. La app restaura los ajustes de tu computadora. Salir de la app o forzar su cierre también cierra el túnel.</li></ol>
     <h2>Tres formas de conectar</h2>
     <ul><li><strong>Whole computer</strong>: todo el tráfico de la computadora pasa por el dispositivo que comparte. El enrutamiento queda fijado al túnel, el DNS va por el túnel y el IPv6 se apaga durante la sesión. Al cerrar el túnel se restaura todo.</li><li><strong>Browsers and most apps</strong>: el ajuste de proxy de la computadora los envía por el dispositivo que comparte, sin contraseña.</li><li><strong>Local port only</strong>: la app abre un puerto local para que apuntes una sola app o navegador a él.</li></ul>
     <h2>Probado en un equipo real</h2>
