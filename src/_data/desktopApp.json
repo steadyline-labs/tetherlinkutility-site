@@ -1,5 +1,5 @@
 {
-  "version": "1.1.13",
+  "version": "1.1.14",
   "date": "2026-12-30",
   "languages": [
     "en",
@@ -16,10 +16,10 @@
         {
           "type": "dmg",
           "label": ".dmg",
-          "file": "TetherLinkUtility-1.1.13-macos-universal.dmg",
-          "url": "https://github.com/steadyline-labs/tetherlinkutility-site/releases/download/desktop-v1.1.13/TetherLinkUtility-1.1.13-macos-universal.dmg",
-          "size": 75656056,
-          "sha256": "6717fef133d3288771c6cdb20328aac9976b23c613b3db2e707b3fcd0be38b96"
+          "file": "TetherLinkUtility-1.1.14-macos-universal.dmg",
+          "url": "https://github.com/steadyline-labs/tetherlinkutility-site/releases/download/desktop-v1.1.14/TetherLinkUtility-1.1.14-macos-universal.dmg",
+          "size": 75689705,
+          "sha256": "17c6a9cf958bc22598bc56d3f9c61c4a96bd4b58479b3e898b5092fbaaf27d59"
         }
       ]
     },
@@ -30,10 +30,10 @@
         {
           "type": "exe",
           "label": ".exe",
-          "file": "TetherLinkUtility-1.1.13-windows-x64-setup.exe",
-          "url": "https://github.com/steadyline-labs/tetherlinkutility-site/releases/download/desktop-v1.1.13/TetherLinkUtility-1.1.13-windows-x64-setup.exe",
-          "size": 26364194,
-          "sha256": "1d6ca810ef6a00376f3832d065b1ce74649ed80c91dc740af35ab38ecbce5ddb"
+          "file": "TetherLinkUtility-1.1.14-windows-x64-setup.exe",
+          "url": "https://github.com/steadyline-labs/tetherlinkutility-site/releases/download/desktop-v1.1.14/TetherLinkUtility-1.1.14-windows-x64-setup.exe",
+          "size": 26385597,
+          "sha256": "2639b41f3a19ff1bf489afbbc79a562752351a6f70b7f745e416494847de42f0"
         }
       ]
     },
@@ -44,23 +44,23 @@
         {
           "type": "appimage",
           "label": "AppImage",
-          "file": "TetherLinkUtility-1.1.13-linux-x86_64.AppImage",
-          "url": "https://github.com/steadyline-labs/tetherlinkutility-site/releases/download/desktop-v1.1.13/TetherLinkUtility-1.1.13-linux-x86_64.AppImage",
-          "size": 33081848,
-          "sha256": "707b315b330ca9ee223b8e5ac5aa52e03ef8dc0de93eb76d0afa9f1cd8c0a7f3"
+          "file": "TetherLinkUtility-1.1.14-linux-x86_64.AppImage",
+          "url": "https://github.com/steadyline-labs/tetherlinkutility-site/releases/download/desktop-v1.1.14/TetherLinkUtility-1.1.14-linux-x86_64.AppImage",
+          "size": 33094136,
+          "sha256": "1a4b376aea927f5f10349a3a7b842dc0f6eda92b1c795a0d05796f1c9d15a308"
         },
         {
           "type": "deb",
           "label": ".deb",
-          "file": "tetherlinkutility_1.1.13_amd64.deb",
-          "url": "https://github.com/steadyline-labs/tetherlinkutility-site/releases/download/desktop-v1.1.13/tetherlinkutility_1.1.13_amd64.deb",
-          "size": 25781584,
-          "sha256": "91380a6240688621bdd7fd35e5e661d54f7cee0234928f70d54ea0778fe0eb55"
+          "file": "tetherlinkutility_1.1.14_amd64.deb",
+          "url": "https://github.com/steadyline-labs/tetherlinkutility-site/releases/download/desktop-v1.1.14/tetherlinkutility_1.1.14_amd64.deb",
+          "size": 25784180,
+          "sha256": "686dfb21b9a4d9b67a3cdca2fe1ab8ff8177fb6e170c0d82e2736d919ed2ab4e"
         }
       ]
     }
   ],
-  "sumsUrl": "https://github.com/steadyline-labs/tetherlinkutility-site/releases/download/desktop-v1.1.13/SHA256SUMS",
+  "sumsUrl": "https://github.com/steadyline-labs/tetherlinkutility-site/releases/download/desktop-v1.1.14/SHA256SUMS",
   "quick": {
     "macos": [
       {
@@ -76,20 +76,20 @@
     ],
     "linux": [
       {
-        "cmd": "curl -LO https://github.com/steadyline-labs/tetherlinkutility-site/releases/download/desktop-v1.1.13/tetherlinkutility_1.1.13_amd64.deb\nsudo apt install ./tetherlinkutility_1.1.13_amd64.deb",
+        "cmd": "curl -LO https://github.com/steadyline-labs/tetherlinkutility-site/releases/download/desktop-v1.1.14/tetherlinkutility_1.1.14_amd64.deb\nsudo apt install ./tetherlinkutility_1.1.14_amd64.deb",
         "pending": false
       },
       {
-        "cmd": "curl -LO https://github.com/steadyline-labs/tetherlinkutility-site/releases/download/desktop-v1.1.13/TetherLinkUtility-1.1.13-linux-x86_64.AppImage\nchmod +x TetherLinkUtility-1.1.13-linux-x86_64.AppImage\n./TetherLinkUtility-1.1.13-linux-x86_64.AppImage",
+        "cmd": "curl -LO https://github.com/steadyline-labs/tetherlinkutility-site/releases/download/desktop-v1.1.14/TetherLinkUtility-1.1.14-linux-x86_64.AppImage\nchmod +x TetherLinkUtility-1.1.14-linux-x86_64.AppImage\n./TetherLinkUtility-1.1.14-linux-x86_64.AppImage",
         "pending": false
       }
     ]
   },
   "whatsNew": {
-    "en": "New in version 1.1.13: the tunnel stays with the device you opened it to until you close it. If that device stops answering, the tunnel stays open and goes on when it answers again.",
-    "es": "Novedad de la versión 1.1.13: el túnel sigue con el dispositivo con el que lo abriste hasta que lo cierras. Si ese dispositivo deja de responder, el túnel sigue abierto y continúa cuando vuelve a responder.",
-    "hi": "वर्शन 1.1.13 में नया: जब तक आप टनल बंद नहीं करते, वह उसी डिवाइस के साथ रहती है जिससे आपने उसे खोला था। वह डिवाइस जवाब न दे तो टनल खुली रहती है और जवाब मिलते ही आगे चलती है।",
-    "pt": "Novidade da versão 1.1.13: o túnel continua com o dispositivo com que você o abriu até você fechá-lo. Se esse dispositivo parar de responder, o túnel continua aberto e segue quando ele voltar a responder.",
-    "tr": "1.1.13 sürümündeki yenilik: tünel, siz kapatana kadar açtığınız cihazda kalır. Cihaz yanıt vermezse tünel açık kalır, yeniden yanıt verince devam eder."
+    "en": "New in version 1.1.14: Open tunnel finds the saved device that is sharing on this network, so after you move to another device's hotspot there is nothing to enter again. The tunnel then stays with that device until you close it. One click on the button is now always enough.",
+    "es": "Novedad de la versión 1.1.14: Open tunnel encuentra el dispositivo guardado que comparte en esta red, así que al pasar al hotspot de otro dispositivo no tienes que escribir nada de nuevo. Después, el túnel sigue con ese dispositivo hasta que lo cierras. Ahora siempre basta un clic en el botón.",
+    "hi": "वर्शन 1.1.14 में नया: Open tunnel इस नेटवर्क पर शेयर कर रहे सेव डिवाइस को खुद ढूँढता है, इसलिए दूसरे डिवाइस के हॉटस्पॉट पर जाने के बाद कुछ दोबारा नहीं डालना पड़ता। फिर जब तक आप टनल बंद नहीं करते, वह उसी डिवाइस के साथ रहती है। अब बटन पर एक क्लिक हमेशा काफ़ी है।",
+    "pt": "Novidade da versão 1.1.14: Open tunnel encontra o dispositivo salvo que está compartilhando nesta rede, então ao mudar para o hotspot de outro dispositivo não é preciso digitar nada de novo. Depois, o túnel continua com esse dispositivo até você fechá-lo. Agora um clique no botão é sempre suficiente.",
+    "tr": "1.1.14 sürümündeki yenilik: Tüneli aç, bu ağda paylaşım yapan kayıtlı cihazı kendisi bulur; başka bir cihazın hotspot'una geçince yeniden bir şey girmeniz gerekmez. Tünel, siz kapatana kadar o cihazda kalır. Düğmeye tek tıklama artık her zaman yeterli."
   }
 }
