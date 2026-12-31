@@ -141,6 +141,9 @@
     .footer-x { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; margin: -6px -8px -6px -4px; }
     .footer-brand { gap: 6px; }
     .footer-right { gap: 32px; }
+    /* The links and languages wrap to a second line, still at the right end, instead of running past the edge. */
+    .footer-bottom, .footer-right { flex-wrap: wrap; row-gap: 12px; }
+    .footer-right { margin-left: auto; justify-content: flex-end; }
     .footer-links { gap: 24px; }
     .footer-langs { gap: 16px; }
     .footer-langs .is-current { color: var(--text); font-weight: 600; }
@@ -152,8 +155,6 @@
       .footer-contact, .footer-links { gap: 16px; }
       .footer-right { gap: 24px; }
       .footer-langs { gap: 12px; }
-      /* Tablet widths: links and languages wrap instead of running past the edge. */
-      .footer-bottom, .footer-right { flex-wrap: wrap; row-gap: 12px; }
     }
     /* Phone: one left-aligned stack in reading order; Blog, Privacy and X share a line. */
     @media (max-width: 767px) {
