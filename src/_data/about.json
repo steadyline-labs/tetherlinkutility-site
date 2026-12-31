@@ -1,9 +1,9 @@
 {
   "en": {
-    "title": "What is TetherLink? Tether Link Utility by Steadyline Labs",
-    "description": "TetherLink (Tether Link Utility) is the Steadyline Labs app that gets you past carrier hotspot limits. What it is, what it runs on, where to download it and its dates.",
+    "title": "What is TetherLink? The hotspot app by Steadyline Labs",
+    "description": "TetherLink, short for Tether Link Utility, is the Steadyline Labs app that gets you past carrier hotspot limits. What it runs on, where to download it and its dates.",
     "h1": "What is TetherLink?",
-    "intro": "TetherLink is the short name of Tether Link Utility, an app by Steadyline Labs. It shares the mobile data of a phone or tablet with another phone, a tablet or a computer, so you can get past your carrier's hotspot limits. The name TetherLink dates from June 2026.",
+    "intro": "TetherLink is short for Tether Link Utility, an app by Steadyline Labs. It shares the mobile data of a phone or tablet with another phone, a tablet or a computer, so you can get past your carrier's hotspot limits. The name TetherLink dates from June 2026.",
     "how": "It runs a local SOCKS5 proxy on the sharing device, over that device's Wi-Fi hotspot. No root, no account, no remote server. Data comes out of the sharing device's mobile plan, and your carrier's tethering terms still apply.",
     "originTitle": "Phone to phone first",
     "origin": "TetherLink began as a way to share from one phone to another. Computers came later.",
@@ -42,8 +42,8 @@
     ]
   },
   "tr": {
-    "title": "TetherLink nedir? Tether Link Utility, Steadyline Labs",
-    "description": "TetherLink (Tether Link Utility), operatörün hotspot sınırını aşmanı sağlayan Steadyline Labs uygulamasıdır. Ne olduğu, nerede çalıştığı, indirme bağlantıları ve tarihleri.",
+    "title": "TetherLink nedir? Steadyline Labs'in hotspot uygulaması",
+    "description": "Tether Link Utility'nin kısa adı olan TetherLink, operatörün hotspot sınırını aşmanı sağlayan Steadyline Labs uygulamasıdır. Nerede çalıştığı, indirme bağlantıları ve tarihleri.",
     "h1": "TetherLink nedir?",
     "intro": "TetherLink, Steadyline Labs uygulaması Tether Link Utility'nin kısa adıdır. Bir telefonun veya tabletin mobil verisini başka bir telefon, tablet veya bilgisayarla paylaşır; böylece operatörünün hotspot sınırına takılmazsın. TetherLink adı Haziran 2026'dan beri kullanılıyor.",
     "how": "Paylaşan cihazın Wi-Fi hotspot'u üzerinden, o cihazda yerel bir SOCKS5 proxy çalıştırır. Root yok, hesap yok, uzak sunucu yok. Veri paylaşan cihazın mobil tarifesinden düşer ve operatörünün hotspot koşulları geçerli olmaya devam eder.",
@@ -84,8 +84,8 @@
     ]
   },
   "es": {
-    "title": "¿Qué es TetherLink? Tether Link Utility de Steadyline Labs",
-    "description": "TetherLink (Tether Link Utility) es la app de Steadyline Labs para superar los límites de punto de acceso de tu operador. Qué es, dónde funciona, descargas y fechas.",
+    "title": "¿Qué es TetherLink? La app de hotspot de Steadyline Labs",
+    "description": "TetherLink, nombre corto de Tether Link Utility, es la app de Steadyline Labs para superar los límites de punto de acceso de tu operador. Dónde funciona, descargas y fechas.",
     "h1": "¿Qué es TetherLink?",
     "intro": "TetherLink es el nombre corto de Tether Link Utility, una app de Steadyline Labs. Comparte los datos móviles de un celular o una tablet con otro celular, una tablet o una computadora, para que superes el límite de punto de acceso de tu operador. El nombre TetherLink es de junio de 2026.",
     "how": "Ejecuta un proxy SOCKS5 local en el dispositivo que comparte, a través de su punto de acceso Wi-Fi. Sin root, sin cuenta, sin servidor remoto. Los datos salen del plan móvil del dispositivo que comparte y las condiciones de tu operador para compartir internet siguen vigentes.",
@@ -126,8 +126,8 @@
     ]
   },
   "pt": {
-    "title": "O que é o TetherLink? Tether Link Utility da Steadyline Labs",
-    "description": "O TetherLink (Tether Link Utility) é o app da Steadyline Labs para contornar os limites de roteamento da sua operadora. O que é, onde funciona, downloads e datas.",
+    "title": "O que é o TetherLink? O app de hotspot da Steadyline Labs",
+    "description": "O TetherLink, nome curto do Tether Link Utility, é o app da Steadyline Labs para contornar os limites de roteamento da sua operadora. Onde funciona, downloads e datas.",
     "h1": "O que é o TetherLink?",
     "intro": "TetherLink é o nome curto do Tether Link Utility, um app da Steadyline Labs. Ele compartilha os dados móveis de um celular ou tablet com outro celular, um tablet ou um computador, para você contornar o limite de roteamento da sua operadora. O nome TetherLink é de junho de 2026.",
     "how": "Ele roda um proxy SOCKS5 local no aparelho que compartilha, pelo ponto de acesso Wi-Fi dele. Sem root, sem conta, sem servidor remoto. Os dados saem do plano móvel do aparelho que compartilha, e as condições de roteamento da sua operadora continuam valendo.",
@@ -168,8 +168,8 @@
     ]
   },
   "hi": {
-    "title": "TetherLink क्या है? Steadyline Labs का Tether Link Utility",
-    "description": "TetherLink (Tether Link Utility) Steadyline Labs का ऐप है जो कैरियर की हॉटस्पॉट लिमिट बायपास करता है। यह क्या है, कहाँ चलता है, डाउनलोड लिंक और तारीखें।",
+    "title": "TetherLink क्या है? Steadyline Labs का हॉटस्पॉट ऐप",
+    "description": "TetherLink, यानी Tether Link Utility, Steadyline Labs का ऐप है जो कैरियर की हॉटस्पॉट लिमिट बायपास करता है। यह कहाँ चलता है, डाउनलोड लिंक और तारीखें।",
     "h1": "TetherLink क्या है?",
     "intro": "TetherLink, Steadyline Labs के ऐप Tether Link Utility का छोटा नाम है। यह एक फ़ोन या टैबलेट का मोबाइल डेटा दूसरे फ़ोन, टैबलेट या कंप्यूटर के साथ शेयर करता है, ताकि आप अपने कैरियर की हॉटस्पॉट लिमिट बायपास कर सकें। TetherLink नाम जून 2026 से है।",
     "how": "यह शेयर करने वाले डिवाइस के Wi-Fi हॉटस्पॉट पर, उसी डिवाइस में एक लोकल SOCKS5 प्रॉक्सी चलाता है। न root, न अकाउंट, न रिमोट सर्वर। डेटा शेयर करने वाले डिवाइस के मोबाइल प्लान से खर्च होता है और आपके कैरियर की टेदरिंग शर्तें लागू रहती हैं।",
