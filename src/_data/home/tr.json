@@ -1,7 +1,7 @@
 {
-  "title": "Tether Link Utility: TetherLink ile Operatörün Hotspot Sınırlarını Aş",
-  "ogTitle": "Tether Link Utility: TetherLink ile Operatörün Hotspot Sınırlarını Aş",
-  "description": "Tether Link Utility'nin kısa adı olan TetherLink ile operatörün hotspot sınırlarını aş. Telefonunun mobil verisini dizüstü bilgisayarın, tabletin veya başka bir telefonla yerel bir SOCKS5 proxy üzerinden paylaş. Root yok. Ek hotspot ücreti yok. Hesap yok, uzak sunucu yok.",
+  "title": "Tether Link Utility: Operatörün Hotspot Sınırlarını Aş, Mobil Veriyi SOCKS5 ile Paylaş",
+  "ogTitle": "Tether Link Utility: Operatörün Hotspot Sınırlarını Aş, Mobil Veriyi SOCKS5 ile Paylaş",
+  "description": "Operatörün hotspot sınırlarını aş ve telefonunun mobil verisini dizüstü bilgisayarın, tabletin veya başka bir telefonla yerel bir SOCKS5 proxy üzerinden paylaş. Root yok. Ek hotspot ücreti yok. Hesap yok, uzak sunucu yok.",
   "jsonld": [
     {
       "type": "website"
@@ -64,7 +64,7 @@
     "eyebrow": "Artık iPhone'da",
     "h1": "Operatörün hotspot sınırını ",
     "h1Accent": "iPhone'undan aş.",
-    "body": "Jailbreak yok. Ek hotspot ücreti yok. Tether Link Utility'nin kısa adı olan TetherLink, iPhone'unda yerel bir SOCKS5 proxy çalıştırır ve bunu Kişisel Erişim Noktası üzerinden paylaşır; böylece dizüstü bilgisayarın, tabletin veya başka bir cihazın iPhone'unun mobil verisini kullanır. Her şey iPhone'unda çalışır.",
+    "body": "Jailbreak yok. Ek hotspot ücreti yok. Tether Link Utility, iPhone'unda yerel bir SOCKS5 proxy çalıştırır ve bunu Kişisel Erişim Noktası üzerinden paylaşır; böylece dizüstü bilgisayarın, tabletin veya başka bir cihazın iPhone'unun mobil verisini kullanır. Her şey iPhone'unda çalışır.",
     "playLabel": "Google Play'den Hemen İndir",
     "playEyebrow": "GOOGLE PLAY'DE",
     "playWord": "Hemen İndir",

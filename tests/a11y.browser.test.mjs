@@ -13,7 +13,6 @@ const AXE = fs.readFileSync(createRequire(import.meta.url).resolve("axe-core/axe
 const PAGES = [
   ...LANGS.map(prefix),
   "/help.html", "/tr/help.html",
-  "/tetherlink.html", "/tr/tetherlink.html",
   "/downloads/", "/tr/downloads/", "/hi/downloads/",
   "/privacy.html",
   `/blog/${GUIDES[0]}`, `/tr/blog/${GUIDES[0]}`,

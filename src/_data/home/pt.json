@@ -1,7 +1,7 @@
 {
   "title": "Tether Link Utility: contorne os limites de roteamento da sua operadora",
   "ogTitle": "Tether Link Utility: contorne os limites de roteamento da sua operadora",
-  "description": "Contorne os limites de roteamento da sua operadora com o TetherLink, nome curto do Tether Link Utility. Compartilhe os dados móveis do seu celular com outro dispositivo por um proxy SOCKS5 local. Sem root. Sem taxa de roteamento. Conexão por QR, sem conta.",
+  "description": "Contorne os limites de roteamento da sua operadora e compartilhe os dados móveis do seu celular com outro dispositivo por um proxy SOCKS5 local. Sem root. Sem taxa de roteamento. Conexão por QR, sem conta.",
   "inLanguage": "pt-BR",
   "jsonld": [
     {
@@ -63,7 +63,7 @@
     "eyebrow": "Agora no iPhone",
     "h1": "Contorne o limite de roteamento da sua operadora ",
     "h1Accent": "pelo seu iPhone.",
-    "body": "Sem jailbreak. Sem taxa de roteamento. O TetherLink, nome curto do Tether Link Utility, roda um proxy SOCKS5 local no seu iPhone e o compartilha pelo Acesso Pessoal, para que seu computador, seu tablet ou outro celular usem os dados móveis do seu iPhone. Tudo funciona no seu iPhone.",
+    "body": "Sem jailbreak. Sem taxa de roteamento. O Tether Link Utility roda um proxy SOCKS5 local no seu iPhone e o compartilha pelo Acesso Pessoal, para que seu computador, seu tablet ou outro celular usem os dados móveis do seu iPhone. Tudo funciona no seu iPhone.",
     "playLabel": "Disponível no Google Play",
     "playEyebrow": "DISPONÍVEL NO",
     "playWord": "Google Play",
