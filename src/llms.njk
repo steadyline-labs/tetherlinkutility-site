@@ -6,6 +6,8 @@ eleventyExcludeFromCollections: true
 
 Bypass carrier hotspot limits. No root. No tether fees.
 
+Also written TetherLink or Tether Link.
+
 > Tether Link Utility is now on iPhone (App Store: https://apps.apple.com/app/id6821497184 ) and on Android (Google Play). It gets you past carrier hotspot limits: the app shares the mobile data of a phone or tablet with your laptop, tablet or phone through a local SOCKS5 proxy shared over the sharing device's Wi-Fi hotspot. No root, no account, no remote server.
 
 ## Tether Link Utility on iPhone
@@ -41,7 +43,8 @@ Every guide below has a "Now on iPhone too" section with these iPhone steps (Eng
 - Privacy: routed traffic is never sent to our servers or logged by the proxy. The free version shows Google AdMob ads, and the ad provider may collect device identifiers. The app also uses Firebase Analytics, Crashlytics and Remote Config. The privacy policy explains the data types and how to request deletion.
 
 ## Pages
-- Homepage: https://tetherlinkutility.com/ : opens with Tether Link Utility on iPhone (real iPhone screenshots, App Store link; Android on Google Play right below), product overview, pricing, FAQ, download links for Google Play and the App Store, setup instructions for Windows/macOS/Android/iOS
+{% for l in site.languages %}- {{ site.url }}{{ i18n[l].prefix }}tetherlink.html : {{ about[l].title }}
+{% endfor %}- Homepage: https://tetherlinkutility.com/ : opens with Tether Link Utility on iPhone (real iPhone screenshots, App Store link; Android on Google Play right below), product overview, pricing, FAQ, download links for Google Play and the App Store, setup instructions for Windows/macOS/Android/iOS
 - Turkish homepage: https://tetherlinkutility.com/tr/ : same content in Turkish
 - Hindi homepage: https://tetherlinkutility.com/hi/ : same content in Hindi
 - Spanish homepage: https://tetherlinkutility.com/es/ : same content in Spanish

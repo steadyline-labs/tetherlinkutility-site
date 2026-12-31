@@ -21,6 +21,8 @@ export const DATA_DEPS = {
   ...Object.fromEntries(
     languages.map((l) => [l === "en" ? "src/index.njk" : `src/${l}/index.njk`, [`src/_data/home/${l}.json`]]),
   ),
+  // The page about the name TetherLink: texts in about.json.
+  "src/tetherlink.njk": ["src/_data/about.json"],
   // Versions, dates and "what's new" lines of the downloads page; its desktop app card text.
   "src/downloads.njk": ["src/_data/downloads.json", "src/_data/i18n.json"],
   // Desktop app download page: texts in i18n[lang].desktopApp, versions and files in desktopApp.json.
