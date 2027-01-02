@@ -71,7 +71,7 @@
     "windows": [
       {
         "cmd": "winget install SteadylineLabs.TetherLinkUtility",
-        "pending": true
+        "pending": false
       }
     ],
     "linux": [
